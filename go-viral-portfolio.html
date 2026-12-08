@@ -9,7 +9,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Portfólio Go Viral | Sistemas, automação e e-commerce</title>
   <meta name="description" content="Conheça as soluções, projetos e planos da Go Viral para e-commerce, automação, agendamento, veículos, eventos e sistemas personalizados." />
-  <meta name="theme-color" content="#050505" />
+  <meta name="theme-color" content="#ffffff" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Go Viral | E-commerce e sistemas profissionais" />
   <meta property="og:description" content="Tecnologia para vender, automatizar e organizar seu negócio com suporte próximo." />
@@ -189,11 +189,607 @@
     @media(max-width:640px){.tableWrap{border-radius:18px}table{width:100%}th,td{padding:9px 5px;font-size:10px;line-height:1.2;overflow-wrap:anywhere}th:nth-child(2),td:nth-child(2){display:none}th:first-child,td:first-child{width:46%;text-align:left}th:nth-child(n+3),td:nth-child(n+3){width:18%}.yes{width:20px;height:20px;font-size:11px}.no{font-size:18px}}
     @media(max-width:880px){.top .wrap{align-items:center}.sectionHead{align-items:center}.hero{text-align:center}.nav a:nth-child(4){display:inline-flex!important;color:#fff;border-color:rgba(255,24,53,.42)}}
     @media(max-width:560px){.top .wrap{align-items:center;padding-top:30px}.brand{width:100%;text-align:center}.hero{padding-top:22px}.hero h1{font-size:40px}}
+
+
+    /* Identidade Go Viral — branco puro e contrastes inspirados na paleta */
+    :root{
+      --bg:#ffffff;
+      --panel:#ffffff;
+      --panel2:#ffffff;
+      --white:#ffffff;
+      --ink:#212326;
+      --muted:#53565b;
+      --line:#e4e4e7;
+      --red:#b64a00;
+      --red2:#f06408;
+      --orange:#ff6a13;
+      --violet:#5567af;
+      --violet-ink:#3d5096;
+      --pink:#eb1763;
+      --pale-blue:#cfe8ee;
+      --marker:#bfd82b;
+      --green:#bfd82b;
+      --proGreen:#bfd82b;
+      --proGreenSoft:#eff6b8;
+      --soft:#fff2e7;
+      --shadow:0 15px 37px rgba(27,29,34,.065),0 2px 8px rgba(27,29,34,.035);
+    }
+    body{color:var(--ink);background:#fff;font-family:Inter,Arial,Helvetica,sans-serif;letter-spacing:0;text-transform:none}
+    body:before{display:none}
+    .top{background:#fff;border:0}
+    .top .wrap{padding:24px 0 12px;gap:12px}
+    .brandLogoLink{display:flex;align-items:center;justify-content:center}
+    .brandLogo{display:block;width:clamp(180px,21vw,286px);height:auto;object-fit:contain}
+    .brand{color:var(--ink);font-weight:950;font-size:clamp(40px,6.2vw,78px);line-height:.96}
+    .brand span{color:#f06506}
+    .hero{padding:30px 0 22px}
+    .techSection{padding:16px 0 18px}
+    .techHeader{text-align:center;margin:0 auto 14px}
+    .techKicker{font-size:11px!important;letter-spacing:.14em!important;font-weight:900!important;color:var(--violet-ink)!important;margin-bottom:7px!important}
+    .techHeader h2{font-size:clamp(22px,3.1vw,34px);letter-spacing:-.04em;line-height:1.05;margin:0 0 8px;color:var(--ink)}
+    .techHeader h2 span{color:var(--pink)}
+    .techHeader p{font-size:14px;line-height:1.45;margin:0 auto;max-width:740px;color:var(--muted);font-weight:550}
+    .techList{display:flex;gap:9px;align-items:stretch;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;padding:5px 3px 8px;-webkit-overflow-scrolling:touch}
+    .techList::-webkit-scrollbar{display:none}
+    .techItem{flex:1 0 auto;min-width:107px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:#fff;border:1.5px solid var(--orange);border-radius:15px;padding:13px 7px;scroll-snap-align:start;box-shadow:0 3px 9px rgba(39,39,42,.04)}
+    .techItem:nth-child(5n+2){border-color:var(--violet)}.techItem:nth-child(5n+3){border-color:var(--marker)}.techItem:nth-child(5n+4){border-color:var(--pink)}.techItem:nth-child(5n){border-color:var(--pale-blue)}
+    .techLogo{width:49px;height:49px;flex-shrink:0}.techItem:nth-child(-n+2) .techLogo{width:58px;height:58px}
+    .techItem strong{font-size:12px;font-weight:850;color:var(--ink);white-space:nowrap}
+    .techHint{display:none;color:var(--muted);font-size:12px;margin:5px 0 0;font-weight:650}
+    @media(max-width:880px){.techItem{flex:0 0 103px}.techHint{display:block}}
+    @media(max-width:560px){.techSection{padding:14px 0 13px}.techLogo{width:43px;height:43px}.techItem:nth-child(-n+2) .techLogo{width:51px;height:51px}.techItem{flex-basis:94px;min-width:94px;padding:11px 6px}}
+    .red{color:var(--red)}
+    h1 span{color:var(--violet)}
+    .sectionHead h2 .red{color:var(--pink)}
+    .langSwitch{border:1.5px solid var(--violet);background:#fff;box-shadow:0 3px 12px rgba(0,0,0,.045)}
+    .langBtn{color:#4d5054}.langBtn.active{background:var(--marker);color:var(--ink)}
+    .flag{box-shadow:0 0 0 1px rgba(39,39,42,.14)}
+    .nav a,.nav a:nth-child(4){background:#fff;color:var(--ink);border-color:var(--line)}
+    .nav a:hover,.nav a:focus-visible{border-color:var(--violet);background:#fff}
+    .lead,.promise p,.sectionHead p,.projectInfo p,.box p,.promo p{color:var(--muted)}
+    .lead{font-weight:650}
+    .badge{color:var(--ink);background:var(--marker);border-color:var(--marker)}
+    .btn{background:var(--orange);color:var(--ink);box-shadow:0 6px 14px rgba(39,39,42,.10);transition:transform .18s ease,background .18s ease}
+    .btn:hover{background:#ff8f42;transform:translateY(-2px)}
+    .btn.dark,.btn.white{background:#fff;color:var(--violet-ink);border:1.5px solid var(--violet);box-shadow:none}
+    .btn.dark:hover,.btn.white:hover{background:#f0f3ff}
+    .btn:focus-visible,.langBtn:focus-visible,.galleryControl:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+    .promise,.showcase,.solutionItem,.box,.card,.promo{background:#fff;border:1.5px solid var(--line);box-shadow:var(--shadow);backdrop-filter:none;color:var(--ink)}
+    .promise{border-color:var(--marker)}
+    .mini{background:#fff;border-color:var(--line)}
+    .mini strong{color:var(--violet-ink)}.mini span{color:var(--muted)}
+    .sectionHead h2{color:var(--ink)}
+    .showcase{border:2px solid var(--violet);box-shadow:0 16px 42px rgba(54,36,71,.075)}
+    .projectSelector{display:grid;grid-template-columns:34px minmax(0,1fr) 34px;align-items:center;gap:8px;margin:2px 0 22px}
+    .projectTabs{display:flex;flex-wrap:nowrap;justify-content:flex-start;align-items:flex-start;gap:14px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth;overscroll-behavior-inline:contain;padding:8px 6px 12px;min-width:0;cursor:grab;-webkit-overflow-scrolling:touch}
+    .projectTabs::-webkit-scrollbar{display:none}
+    .projectTabs.dragging{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto;user-select:none}
+    .projectTabs.dragging .projectTab{cursor:grabbing}
+    .projectRailControl{width:34px;height:34px;border-radius:50%;background:#fff;border:1.5px solid var(--violet);color:var(--violet-ink);font-size:21px;line-height:1;display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 11px rgba(39,39,42,.07)}
+    .projectRailControl:hover{background:var(--pale-blue)}.projectRailControl:focus-visible{outline:3px solid var(--violet);outline-offset:2px}.projectRailControl:disabled{opacity:.38;box-shadow:none;cursor:default}
+    .projectTab{flex:0 0 90px;min-height:106px;scroll-snap-align:start;color:var(--ink);animation:none;touch-action:pan-x pan-y;user-select:none}
+    .projectTab img{pointer-events:none}
+    .projectTab span{color:#484a4e;font-weight:850;font-size:11px}
+    .projectTab.active span{color:var(--violet-ink);font-weight:950}
+    .projectTab img{background:#fff;border:2px solid #dedee2;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+    .projectTab:hover img,.projectTab.active img{border-color:var(--marker);box-shadow:0 0 0 5px rgba(191,216,43,.28),0 8px 16px rgba(39,39,42,.11)}
+    .projectTab[data-project="craic"] img{box-shadow:0 4px 12px rgba(0,0,0,.08)}
+    .projectTab[data-project="craic"]:hover img,.projectTab[data-project="craic"].active img{border-color:var(--marker);box-shadow:0 0 0 5px rgba(191,216,43,.28),0 8px 16px rgba(39,39,42,.11)}
+    .projectTab:focus-visible img{outline-color:var(--violet)}
+    .projectTab[data-project="realbrazil"] img{object-fit:cover;background:#ffda36;padding:0}
+    .projectStage{align-items:center}
+    .projectVisual{background:#fff;border:1.5px solid var(--pink)}
+    .projectVisual img{filter:none}
+    .galleryControl{background:#fff;color:var(--violet-ink);border:1.5px solid var(--violet);box-shadow:0 3px 13px rgba(39,39,42,.10);z-index:1}
+    .galleryControl:hover{background:#f0f3ff}
+    .projectKicker{color:var(--violet-ink)}
+    /* Functional highlights: colourful, readable, non-interactive badges. */
+    .featureChips{gap:9px 8px;margin:20px 0}
+    .featureChips span{
+      --chip-start:#dbfa68;--chip-end:#a9d929;--chip-text:#213d0a;
+      display:inline-flex;align-items:center;justify-content:center;gap:7px;
+      max-width:100%;padding:9px 13px;border:1px solid rgba(20,25,45,.09);border-radius:999px;
+      background:linear-gradient(135deg,var(--chip-start),var(--chip-end));
+      color:var(--chip-text);font-size:12px;font-weight:850;line-height:1.3;
+      box-shadow:inset 0 1px 0 rgba(255,255,255,.42),0 3px 9px rgba(31,48,71,.12);
+      overflow-wrap:anywhere
+    }
+    .featureChips span::before{content:"";width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:currentColor;opacity:.65}
+    .featureChips span:nth-child(7n+2){--chip-start:#ffbd62;--chip-end:#ff8e35;--chip-text:#40220a}
+    .featureChips span:nth-child(7n+3){--chip-start:#8651cd;--chip-end:#6131a8;--chip-text:#fff}
+    .featureChips span:nth-child(7n+4){--chip-start:#eb387d;--chip-end:#c21a64;--chip-text:#fff}
+    .featureChips span:nth-child(7n+5){--chip-start:#b9f1f6;--chip-end:#77d9e5;--chip-text:#103d4a}
+    .featureChips span:nth-child(7n+6){--chip-start:#4b72ce;--chip-end:#304eaa;--chip-text:#fff}
+    .featureChips span:nth-child(7n+7){--chip-start:#0e8e75;--chip-end:#096450;--chip-text:#fff}
+    .slideCounter{color:#55585c}
+    .solutionItem{box-shadow:0 5px 16px rgba(39,39,42,.045);border-width:1.5px}
+    .solutionItem:nth-child(3n+1){border-color:var(--orange)}
+    .solutionItem:nth-child(3n+2){border-color:var(--marker)}
+    .solutionItem:nth-child(3n){border-color:var(--violet)}
+    .solutionItem .icon{background:var(--orange);color:var(--ink)}
+    .solutionItem:nth-child(3n+2) .icon{background:var(--marker);color:var(--ink)}
+    .solutionItem:nth-child(3n) .icon{background:var(--violet);color:#fff}
+    .solutionItem:nth-child(4){border-color:var(--pink)}.solutionItem:nth-child(4) .icon{background:var(--pink);color:var(--ink)}
+    .solutionItem:nth-child(5){border-color:var(--pale-blue)}.solutionItem:nth-child(5) .icon{background:var(--pale-blue);color:var(--ink)}
+    .solutionItem p,.caseItem span{color:var(--muted)}
+    .caseItem{background:#fff;border-color:var(--orange)}
+    .marketingSection{border:2px solid var(--pink);border-radius:28px;margin:44px 0 28px;padding:29px 24px;background:#fff;box-shadow:var(--shadow)}
+    .marketingIntro{margin:0 auto 25px;max-width:800px}
+    .marketingIntro .marketingKicker{margin:0 0 9px;font-size:12px;font-weight:950;letter-spacing:.13em;color:var(--violet-ink)}
+    .marketingIntro h2{font-size:clamp(29px,4.4vw,53px);letter-spacing:-.047em;line-height:.99;margin:0 auto 12px}
+    .marketingIntro h2 span{color:var(--pink)}
+    .marketingIntro p,.marketingCard p,.marketingAction p{color:var(--muted);font-size:16px;line-height:1.55;margin:0 auto}
+    .marketingGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+    .marketingCard{background:#fff;border:1.5px solid var(--orange);border-radius:21px;padding:22px 16px;min-width:0}
+    .marketingCard:nth-child(2){border-color:var(--marker)}.marketingCard:nth-child(3){border-color:var(--violet)}
+    .marketingIcon{display:grid;place-items:center;width:64px;height:64px;margin:0 auto 14px;border-radius:16px;background:var(--orange);color:var(--ink)}
+    .marketingCard:nth-child(2) .marketingIcon{background:var(--marker)}.marketingCard:nth-child(3) .marketingIcon{background:var(--violet);color:#fff}
+    .marketingIcon svg{width:39px;height:39px}
+    .marketingCard h3{font-size:20px;letter-spacing:-.025em;line-height:1.15;margin:0 0 10px;color:var(--ink)}
+    .marketingCard p{font-size:14px}
+    .marketingAction{margin:21px auto 0;display:flex;flex-direction:column;align-items:center;gap:12px;max-width:720px}
+    .marketingAction p{font-weight:750}.marketingAction small{font-size:12px;color:var(--muted);line-height:1.4}
+    @media(max-width:760px){.marketingSection{padding:23px 14px}.marketingGrid{grid-template-columns:1fr}.marketingCard{padding:16px}.marketingIntro h2{font-size:35px}}
+    .step{background:#fff;border:1.5px solid var(--orange);color:var(--muted)}
+    .step:before{background:var(--orange);color:var(--ink);font-weight:900}
+    .step:nth-child(2n){border-color:var(--marker)}.step:nth-child(2n):before{background:var(--marker)}
+    .step:nth-child(3n){border-color:var(--violet)}.step:nth-child(3n):before{background:var(--violet);color:#fff}
+    .step:last-child{border-color:var(--pink)}.step:last-child:before{background:#fff;border:2px solid var(--pink);color:var(--ink)}
+    .card{box-shadow:0 6px 18px rgba(39,39,42,.05);border-color:var(--orange);display:flex;flex-direction:column;align-items:center}
+    .card ul{width:100%;margin-bottom:22px}.card .btn{margin-top:auto;align-self:center}
+    @media(min-width:881px){.card:not(.featured):not(.black) .for{margin-top:37px}}
+    .card.featured{background:#fff;border-color:var(--violet)}
+    .card.featured h3,.card.featured .big,.card.featured .price strong,.featured .big span{color:var(--violet-ink)}
+    .card.black{background:#fff;border-color:var(--marker);box-shadow:0 6px 18px rgba(39,39,42,.05)}
+    .card.black h3,.card.black .big span,.card.black .price strong{color:var(--ink)}
+    .card .for,.price small{color:#55585c}
+    .card li,.plainList li{color:#424448}
+    .tick,.featured .tick,.card.black .tick{background:var(--marker);color:var(--ink);border:1px solid var(--marker)}
+    .tick:after{content:"✓";font-size:13px;font-weight:900}
+    .tag{position:static;display:inline-block;margin:0 auto 10px;background:var(--violet);border:1px solid var(--violet);color:#fff}
+    .card.black .tag{background:var(--marker);color:var(--ink);border-color:var(--marker)}
+    .card.black .btn{background:var(--marker);color:var(--ink);box-shadow:0 5px 14px rgba(39,39,42,.07)}
+    .card.black .btn:hover{background:#d7e75e}
+    .card.featured .btn.white{background:var(--violet);color:#fff}
+    .card.featured .btn.white:hover{background:var(--violet-ink)}
+    .price{border-color:var(--line)}
+    .priceOld{color:#62656a}
+    .launchTag{background:var(--marker);border-color:var(--marker);color:var(--ink)}
+    .tableWrap{border:1.5px solid var(--orange);box-shadow:0 5px 18px rgba(39,39,42,.055)}
+    table{color:var(--ink);background:#fff}
+    th{background:#fff;color:var(--ink);border-color:var(--line)}
+    th:nth-child(3){background:var(--orange);color:var(--ink)}
+    th.elite{background:var(--violet);color:#fff}
+    th:nth-child(5){background:var(--marker);color:var(--ink)}
+    td{border-color:var(--line)}
+    td:nth-child(4),td:nth-child(5){background:#fff}
+    .yes,.yes.redDot,td:nth-child(5) .yes{background:var(--marker);color:var(--ink);border:1px solid var(--marker);box-shadow:none}
+    .no{color:var(--violet-ink)}
+    .box:first-child{border-color:var(--orange)}
+    .box:nth-child(2){border-color:var(--pink)}
+    .promo{background:#fff;border-color:var(--violet)}
+    .trust,.footer{color:#55585c}
+    .footer strong{color:var(--violet-ink)}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+    @media(max-width:880px){
+      .nav a:nth-child(4){color:var(--violet-ink);border-color:var(--violet)}
+      .projectVisual{position:relative;display:block;min-width:0;aspect-ratio:4/5;padding:0}
+      .projectVisual img{display:block;position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px);max-width:none;max-height:none;object-fit:contain}
+      .projectInfo{min-width:0;overflow-wrap:anywhere}.projectStage{grid-template-columns:minmax(0,1fr)}
+    }
+    @media(max-width:560px){
+      .top .wrap{padding:22px 0 8px;gap:9px}
+      .brandLogo{width:clamp(150px,43vw,205px)}
+      .brand{font-size:clamp(28px,8vw,42px);line-height:.98}
+      .showcase{padding:15px}
+      .projectSelector{grid-template-columns:28px minmax(0,1fr) 28px;gap:5px;margin:1px 0 14px}
+      .projectRailControl{width:28px;height:28px;font-size:19px}
+      .projectTabs{gap:9px;padding:7px 5px 12px}
+      .projectTab{flex:0 0 76px;min-height:94px}.hero h1{font-size:clamp(34px,9vw,40px)}
+      .card .for{padding-top:0}
+    }
+
+    /* Galeria bilíngue de materiais Go Viral */
+    .serviceGallery{padding:30px 0 34px}
+    .serviceShell{display:grid;grid-template-columns:38px minmax(0,1fr) 38px;gap:9px;align-items:center;padding:13px 8px 10px;border:1.5px solid var(--pale-blue);border-radius:25px;background:#fff;box-shadow:var(--shadow)}
+    .serviceRail{display:flex;align-items:stretch;flex-wrap:nowrap;gap:15px;min-width:0;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth;overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch;padding:6px 6px 15px;cursor:grab}
+    .serviceRail::-webkit-scrollbar{display:none}
+    .serviceRail.dragging{scroll-snap-type:none;scroll-behavior:auto;cursor:grabbing;user-select:none}.serviceRail.dragging *{cursor:grabbing!important}
+    .serviceCard{position:relative;flex:0 0 calc((100% - 30px)/3);display:flex;flex-direction:column;align-items:center;min-width:0;overflow:hidden;scroll-snap-align:start;touch-action:pan-x pan-y;color:#fff;text-align:center;background:radial-gradient(ellipse at 50% 30%,#004775 0%,#07315a 38%,#0d1639 77%,#080c27 100%);border:1.5px solid #16c4ed;border-radius:20px;box-shadow:0 7px 15px #11284a36;padding:11px clamp(13px,2vw,21px) 18px;isolation:isolate;transition:border-color .2s,box-shadow .2s}
+    .serviceCard::before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(#0dc5e810 1px,transparent 1px),linear-gradient(90deg,#0dc5e810 1px,transparent 1px);background-size:24px 24px;mask-image:linear-gradient(transparent,#0009 36%,#0004 91%,transparent)}
+    .serviceCard:hover,.serviceCard:focus-within{border-color:#93f7ff;box-shadow:0 7px 15px #11284a36,inset 0 0 15px #00cde918}
+    .serviceBrand{width:100%;aspect-ratio:1.95;max-height:154px;overflow:hidden;position:relative;margin-bottom:11px;background-image:url(assets/portfolio/goviral-services/01-sites-pt.webp);background-repeat:no-repeat;background-position:center top;background-size:100% auto;mix-blend-mode:lighten;mask-image:linear-gradient(black 97%,transparent 100%)}
+    .serviceCard h3{font-size:clamp(19px,2vw,29px);line-height:1.02;letter-spacing:-.026em;text-transform:uppercase;font-weight:950;color:white;text-wrap:balance;margin:1px 0 10px;min-height:2.05em;display:flex;flex-direction:column;justify-content:center;align-items:center;text-shadow:0 2px 2px #061129}
+    .serviceCard h3 .serviceColor{color:#02efff}
+    .serviceCard .serviceLead{font-size:12px;font-weight:850;line-height:1.27;letter-spacing:.02em;color:#05f0ff;text-transform:uppercase;margin:0 0 10px;text-wrap:balance;min-height:2.5em}
+    .serviceLine{display:block;width:83%;height:2px;margin:0 auto 10px;background:linear-gradient(90deg,transparent,#09f1ff 48%,transparent);box-shadow:0 0 8px #23d8ff80}
+    .serviceCopy{font-size:14px;line-height:1.47;font-weight:570;color:#fff;letter-spacing:0;margin:0 0 14px;text-wrap:pretty;flex:1;display:flex;flex-direction:column;justify-content:center;min-height:88px}
+    .serviceCopy strong{font-weight:820;color:#03efff;display:block;margin-top:9px;line-height:1.28}
+    .serviceCta{display:flex;justify-content:center;align-items:center;gap:6px;width:100%;min-height:43px;padding:9px 8px;background:linear-gradient(#f7ff36,#9afa06 55%,#6ddb00);border:1.5px solid #dbff36;border-radius:50px;box-shadow:0 0 13px #87fe3a65;color:#07152d!important;text-decoration:none!important;font-size:clamp(11px,1.1vw,13px);text-transform:uppercase;font-weight:950;text-align:center;line-height:1.15;transition:transform .15s,filter .15s;cursor:pointer;touch-action:manipulation}
+    .serviceCta svg{width:15px;height:15px;flex:0 0 15px}.serviceCta:hover{filter:brightness(1.1);transform:translateY(-1px)}.serviceCta:focus-visible{outline:3px solid white;outline-offset:3px}
+    .serviceSite{font-size:10px;font-weight:780;margin:13px 0 -1px;color:#dbedff;line-height:1.1;letter-spacing:.015em;white-space:normal;overflow-wrap:anywhere;max-width:100%}.serviceSite a{color:#fff;text-decoration:none;white-space:nowrap}.serviceSite .serviceSocial{color:#02efff}
+    .serviceRailControl{width:38px;height:38px;border-radius:50%;background:#fff;color:var(--violet-ink);border:1.5px solid var(--violet);font-size:24px;line-height:1;display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 11px rgba(39,39,42,.07)}
+    .serviceRailControl:disabled{opacity:.38;box-shadow:none;cursor:default}.serviceRailControl:hover:not(:disabled){background:var(--pale-blue)}
+    .serviceHint{margin:10px 0 0;color:var(--muted);font-size:12px;font-weight:650}
+    @media(max-width:880px){.serviceCard{flex:0 0 calc((100% - 15px)/2)}}
+    @media(max-width:560px){.serviceShell{grid-template-columns:28px minmax(0,1fr) 28px;gap:4px;padding:8px 4px 6px}.serviceRailControl{width:28px;height:28px;font-size:19px}.serviceRail{gap:10px;padding:4px 5px 10px}.serviceCard{flex:0 0 90%;padding:10px 15px 15px}.serviceBrand{max-height:none}.serviceCard h3{font-size:23px}.serviceCard .serviceLead{font-size:11px}.serviceCopy{font-size:13px;min-height:95px}.serviceCta{font-size:12px}}
+
+    /* Decorative data links: white page stays white; only the narrow traces move. */
+    body{position:relative;isolation:isolate;background:#fff}
+    .top{background:transparent}
+    .portfolioCircuits{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;overflow:hidden;display:block;color:#a6b8c2}
+    .portfolioCircuits .circuitTrack{fill:none;stroke:#8aa7b7;stroke-opacity:.105;stroke-width:.9;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+    .portfolioCircuits .circuitNode{fill:#fff;stroke:#8ca9bc;stroke-opacity:.22;stroke-width:1;vector-effect:non-scaling-stroke}
+    .portfolioCircuits .packetTrail,.portfolioCircuits .packetHead{fill:none;stroke:var(--packet,#75cf21);stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;animation:circuitTravel var(--duration,22s) linear infinite;animation-delay:var(--delay,-9s)}
+    .portfolioCircuits .packetTrail{stroke-width:2.4;stroke-opacity:.16;stroke-dasharray:48 1002;--start:65;--end:-985}
+    .portfolioCircuits .packetHead{stroke-width:1.6;stroke-opacity:.40;stroke-dasharray:5 1045;--start:22;--end:-1028}
+    @keyframes circuitTravel{from{stroke-dashoffset:var(--start)}to{stroke-dashoffset:var(--end)}}
+    @media(max-width:560px){.portfolioCircuits .circuitTrack{stroke-opacity:.086}.portfolioCircuits .packetTrail{stroke-opacity:.13}.portfolioCircuits .packetHead{stroke-opacity:.33}}
+    @media(prefers-reduced-motion:reduce){.portfolioCircuits .packetHead,.portfolioCircuits .packetTrail{display:none;animation:none!important}}
+
+    /* Project logo navigation belongs to a dedicated card, separate from the actual presentation. */
+    #portfolio-interativo{padding-top:26px;padding-bottom:28px}
+    .projectSelector{display:block;margin:0 0 15px;min-width:0;padding:12px 20px 8px;background:#fff;border:1.5px solid var(--violet);border-radius:24px;box-shadow:0 9px 25px rgba(54,36,71,.055)}
+    .projectTabs{width:100%;padding:9px 6px 13px;box-sizing:border-box;justify-content:safe center;touch-action:pan-x pan-y}
+    .projectTabs.isScrollable{justify-content:flex-start}
+    .projectRailHint{font-size:11px;line-height:1.25;font-weight:650;color:var(--muted);margin:0 0 4px;display:block;letter-spacing:0}
+    .projectRailHint[hidden]{display:none!important}
+    .projectGallery{min-width:0;display:flex;flex-direction:column;justify-content:center;align-items:stretch}
+    .projectVisual{cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+    .projectVisual.swiping{cursor:grabbing}
+    .projectVisual:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+    .projectVisual img{user-select:none;-webkit-user-drag:none;pointer-events:none;}
+    .galleryNav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin:13px 2px 0}
+    .galleryNav .galleryControl{position:static;transform:none;width:auto;height:32px;padding:0 10px;background:#fff;border:1px solid var(--line);border-radius:999px;display:inline-flex;align-items:center;justify-content:center;gap:6px;font-size:11px;font-weight:800;color:var(--violet-ink);box-shadow:none;white-space:nowrap;z-index:auto;text-transform:none;line-height:1;max-width:100%}
+    .galleryNav .galleryControl span[aria-hidden]{font-size:22px;font-weight:550;line-height:.8}
+    .galleryNav .galleryControl.prev{justify-self:start}.galleryNav .galleryControl.next{justify-self:end}
+    .galleryNav .galleryControl:hover{background:#f0f3ff;border-color:var(--violet)}
+    .galleryNav .slideCounter{font-size:12px;font-weight:850;color:var(--violet-ink);margin:0;line-height:1;text-align:center;letter-spacing:.1em;white-space:nowrap}
+    .slideHint{font-size:11px;font-weight:620;color:var(--muted);margin:8px 0 0;line-height:1.3;letter-spacing:0}
+    .techSection{padding-top:16px;padding-bottom:28px}
+    @media(max-width:560px){#portfolio-interativo{padding-top:22px;padding-bottom:16px}.projectSelector{padding:9px 9px 5px;border-radius:19px;margin-bottom:11px}.projectTabs{padding:8px 4px 10px;gap:9px}.galleryNav{gap:8px;margin:11px 2px 0}.galleryNav .galleryControl{height:32px;padding:0 11px}.slideHint{font-size:10.5px}.projectGallery{gap:0}.projectStage{gap:14px}.techSection{padding-top:16px}}
+
+    /* Four campaign formats: bold individual card palettes with accessible text. */
+    .marketingGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;align-items:stretch}
+    .marketingCard,.marketingCard:nth-child(2),.marketingCard:nth-child(3){isolation:isolate;position:relative;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;overflow:hidden;min-width:0;border:1px solid #ffffff3d;border-radius:22px;padding:21px 23px 25px;color:var(--campaignText,#fff);box-shadow:0 9px 20px #17213e21;transition:transform .2s ease,box-shadow .2s ease}
+    .marketingCard:after{content:'';position:absolute;top:-60px;right:-75px;width:225px;height:225px;z-index:-1;border-radius:50%;border:1px solid #ffffff20;box-shadow:0 0 0 24px #ffffff0c,0 0 0 53px #ffffff0a;pointer-events:none}
+    .marketingCard:hover{transform:translateY(-2px);box-shadow:0 15px 26px #17213e2c}
+    .marketingCard.creativeCard{background:linear-gradient(140deg,#6624af,#8935cb 53%,#bf2267);--campaignText:#fff}
+    .marketingCard.seoCard{background:linear-gradient(140deg,#096c58,#08775d 52%,#08614b);--campaignText:#fff}
+    .marketingCard.socialCard{background:linear-gradient(143deg,#ffae24,#ff8c1a 58%,#ff6e20);--campaignText:#24160d}
+    .marketingCard.googleAdsCard{background:linear-gradient(144deg,#2343b3,#2856c4 56%,#3442a8);--campaignText:#fff}
+    .marketingVisual{height:94px;display:flex;justify-content:center;align-items:center;margin-bottom:16px;width:100%;position:relative}
+    .platformVisual{gap:12px}
+    .platformBadge{width:72px;height:72px;flex:0 0 72px;border-radius:20px;display:grid;place-items:center;background:#fff;box-shadow:0 7px 16px #10214a27;border:1px solid #ffffffaa}
+    .platformBadge svg{width:45px;height:45px;display:block}
+    .platformBadge:nth-child(2){transform:translateY(-4px)}.platformBadge:nth-child(3){transform:translateY(1px)}
+    .googleAdsBadge{width:86px;flex-basis:86px}.googleAdsBadge svg{width:55px;height:55px}
+    .marketingCardBody{display:flex;flex-direction:column;align-items:center;gap:10px;max-width:440px;flex:1}
+    .marketingLabel{font-size:10px;line-height:1.2;font-weight:900;letter-spacing:.13em;padding:7px 12px;border-radius:40px;border:1px solid #ffffff90;background:#ffffff1b;color:var(--campaignText);white-space:normal}
+    .socialCard .marketingLabel{background:#fff5;border-color:#3f1e1140}
+    .marketingCard h3{color:var(--campaignText);font-size:24px;line-height:1.05;letter-spacing:-.032em;margin:0;font-weight:900;text-wrap:balance}
+    .marketingCard p{color:var(--campaignText);line-height:1.5;font-size:14px;font-weight:560;margin:0;text-wrap:pretty}
+    .creativeVisual{height:94px}
+    .miniCampaign{position:absolute;border:1.5px solid #ffeefd99;border-radius:9px;box-shadow:0 7px 13px #25144842;overflow:hidden}
+    .promoBack{width:66px;height:78px;transform:translate(-48px,5px) rotate(-12deg);background:#f6faff;text-align:left;padding:9px}
+    .promoBack span{display:block;width:100%;height:7px;background:#ad45bf;border-radius:3px;margin-bottom:5px}.promoBack span:nth-child(2){width:70%;background:#3ce4b6}.promoBack strong{display:block;color:#7544b6;font-size:10px;font-weight:950;margin-top:13px;line-height:1}
+    .promoFront{z-index:2;width:82px;height:87px;transform:translate(-3px,-1px) rotate(-3deg);background:#081833;padding:6px;display:flex;flex-direction:column;gap:5px;align-items:center}
+    .promoFront .promoBrand{width:66px;height:39px;background:url(assets/portfolio/goviral-services/01-sites-pt.webp) center top/100% auto no-repeat;mix-blend-mode:lighten}
+    .promoHeadline,.promoText{height:5px;border-radius:4px;display:block;background:#00eafa;width:77%}.promoText{height:4px;width:55%;background:#fff}.promoFront i{display:block;width:54px;height:6px;border-radius:15px;background:#c5ff27}
+    .promoStory{width:48px;height:84px;transform:translate(47px,4px) rotate(12deg);background:linear-gradient(#ffb92d,#ff7669 55%,#dc389d);padding:8px 5px;display:flex;flex-direction:column;gap:5px;align-items:center}
+    .promoStory div{width:29px;height:29px;border-radius:50%;background:linear-gradient(130deg,#fff,#ffe39c);margin:1px auto 4px}.promoStory span{width:100%;height:5px;border-radius:4px;background:#fff9}.promoStory span:nth-child(3){width:72%}.promoStory i{width:30px;height:5px;border-radius:10px;background:#fff}
+    @media(max-width:760px){.marketingGrid{grid-template-columns:1fr;gap:12px}.marketingCard,.marketingCard:nth-child(2),.marketingCard:nth-child(3){padding:19px 19px 23px;min-height:0}.marketingCard h3{font-size:23px}.marketingCard p{font-size:14px}.marketingVisual{margin-bottom:10px}.platformBadge{width:68px;height:68px;flex-basis:68px}.googleAdsBadge{width:80px;flex-basis:80px}}
+
+    /* Process and packages share the vibrant campaign palette; the comparison table is untouched. */
+    #processo .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+    #processo .step{display:flex;flex-direction:column;min-width:0;position:relative;isolation:isolate;overflow:hidden;border:1px solid #ffffff60;border-radius:22px;padding:17px 17px 22px;text-align:center;align-items:center;color:var(--stepText,#fff);box-shadow:0 9px 18px #26303924}
+    #processo .step:before{content:none}
+    #processo .step:after{content:'';position:absolute;right:-42px;top:-47px;width:140px;height:140px;z-index:-1;pointer-events:none;border-radius:50%;border:1px solid #ffffff28;box-shadow:0 0 0 25px #ffffff12;}
+    #processo .step:nth-child(1){background:linear-gradient(140deg,#ffb025,#ff731a);--stepText:#26170d}
+    #processo .step:nth-child(2){background:linear-gradient(140deg,#2446ba,#344bac);--stepText:#fff}
+    #processo .step:nth-child(3){background:linear-gradient(140deg,#6928b0,#ab2d81);--stepText:#fff}
+    #processo .step:nth-child(4){background:linear-gradient(140deg,#0b755e,#075d49);--stepText:#fff}
+    .stepTop{display:flex;align-items:center;justify-content:space-between;width:100%;margin-bottom:15px}
+    .stepNum{height:39px;width:39px;border-radius:13px;display:grid;place-items:center;background:#fff;color:#282741;font-weight:950;font-size:16px;box-shadow:0 4px 12px #18213126}
+    .stepIcon{width:49px;height:49px;color:var(--stepText);padding:8px;border-radius:15px;background:#ffffff21;border:1px solid #ffffff4f}
+    #processo .step h3{font-size:20px;font-weight:900;letter-spacing:-.025em;line-height:1.03;margin:0 0 10px;color:var(--stepText);text-wrap:balance}
+    #processo .step .stepText{font-size:14px;font-weight:570;line-height:1.46;margin:0;color:var(--stepText);text-wrap:pretty}
+    #pt .cards,#en .cards{gap:16px;align-items:stretch}
+    #pt .card,#en .card{display:flex;flex-direction:column;align-items:center;isolation:isolate;overflow:hidden;min-width:0;position:relative;color:var(--planText);background:linear-gradient(146deg,#ffaf23,#ff7919 66%,#ed5515);--planText:#281a0b;--planAccent:#9b3808;--planButtonText:#2c1c0d;--planTick:#ffe6a5;border:1.5px solid #ffb840;border-radius:25px;box-shadow:0 13px 27px #25304922;padding:22px 19px 26px;transition:transform .2s,box-shadow .2s}
+    #pt .card.featured,#en .card.featured{background:linear-gradient(144deg,#6324b0,#7e39c1 58%,#a52e86);--planText:#fff;--planAccent:#ffe8ff;--planButtonText:#6c28a6;--planTick:#eddcff;border-color:#9850d4}
+    #pt .card.black,#en .card.black{background:linear-gradient(144deg,#0a7560,#096852 62%,#064938);--planText:#fff;--planAccent:#dbff77;--planButtonText:#103e31;--planTick:#d8f767;border-color:#1a9c75}
+    #pt .card:after,#en .card:after{content:'';position:absolute;right:-68px;top:-90px;width:220px;height:220px;border-radius:50%;border:1px solid #ffffff20;box-shadow:0 0 0 24px #ffffff0f,0 0 0 54px #ffffff0b;z-index:-1;pointer-events:none}
+    #pt .card:hover,#en .card:hover{transform:translateY(-3px);box-shadow:0 16px 31px #2530492c}
+    #pt .card .tag,#en .card .tag{border:1px solid #ffffff63;background:#ffffff20;color:var(--planText);font-weight:850;letter-spacing:.1em;font-size:10px;padding:7px 13px;margin:0 auto 12px;border-radius:40px;box-shadow:none}
+    #pt .card.black .tag,#en .card.black .tag{border:1px solid #deff7f;background:#c4ee68;color:#173725}
+    #pt .card .for,#en .card .for{font-size:11px;font-weight:800;letter-spacing:.075em;color:var(--planText);margin:0 0 11px}
+    .planIcon{width:65px;height:65px;border-radius:18px;background:#fff;display:grid;place-items:center;color:var(--planAccent);margin:0 auto 11px;box-shadow:0 6px 13px #10192a24}
+    .planIcon svg{width:42px;height:42px}
+    #pt .card.featured .planIcon,#en .card.featured .planIcon{color:#7838b8}
+    #pt .card.black .planIcon,#en .card.black .planIcon{color:#11866b}
+    #pt .card h3,#en .card h3{font-size:36px!important;font-weight:950;color:var(--planText);line-height:1;margin:0 0 9px}
+    #pt .card .big,#en .card .big{font-size:23px;font-weight:850;color:var(--planText);line-height:1.12;margin-bottom:18px;letter-spacing:-.035em}
+    #pt .card .big span,#en .card .big span{color:var(--planText)}
+    #pt .card ul,#en .card ul{display:flex;flex-direction:column;align-items:stretch;flex:1;gap:8px;margin:0 0 24px;padding:15px 12px;min-width:0;border-top:1px solid #ffffff52;border-bottom:1px solid #ffffff52;border-radius:15px;background:#ffffff14}
+    #pt .card li,#en .card li{justify-content:flex-start;align-items:center;text-align:left;font-size:14px;font-weight:560;color:var(--planText);margin:0;padding:2px 0;line-height:1.36;gap:9px;min-width:0}
+    #pt .card .tick,#en .card .tick{flex:0 0 17px;width:17px;height:17px;color:#191f2c;background:var(--planTick);border-color:var(--planTick)}
+    #pt .card .btn,#en .card .btn{width:100%;min-height:46px;font-size:13px;font-weight:920;color:var(--planButtonText);background:#fff;border:1.5px solid #fff;border-radius:50px;margin-top:auto;box-shadow:0 5px 12px #1b24352b}
+    #pt .card.black .btn,#en .card.black .btn{background:#d9f86d;border-color:#d9f86d;color:#143d28}
+    #pt .card .btn:hover,#en .card .btn:hover{background:#f6f3ff;transform:translateY(-1px)}
+    #pt .card.black .btn:hover,#en .card.black .btn:hover{background:#eeff9a}
+    @media(max-width:880px){#processo .steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}#pt .cards,#en .cards{grid-template-columns:1fr;gap:14px}#pt .card,#en .card{padding:22px 23px 24px}.planIcon{width:61px;height:61px}}
+    @media(max-width:440px){#processo .steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#processo .step{padding:12px 10px 15px}.stepTop{margin-bottom:9px}.stepNum{width:32px;height:32px;font-size:13px}.stepIcon{width:40px;height:40px;padding:7px}#processo .step h3{font-size:17px}#processo .step .stepText{font-size:12.5px}#pt .card,#en .card{padding:21px 18px 23px}}
+    /* Action buttons have the same polished pill shape; navigation controls are intentionally unchanged. */
+    .btn{border-radius:999px;background:linear-gradient(180deg,#ffb547 0%,#ff8b29 48%,#f36a10 100%);border:1px solid #f6942f;color:#281a0d;box-shadow:inset 0 1px 0 #fff9,0 6px 15px #d8581524;transition:filter .18s,transform .18s,box-shadow .18s}
+    .btn:hover{background:linear-gradient(180deg,#ffbe58 0%,#ff982e 48%,#f87318 100%);color:#281a0d;box-shadow:inset 0 1px 0 #fff9,0 8px 17px #d8581530;transform:translateY(-1px)}
+    .btn.dark,.btn.white{background:linear-gradient(180deg,#fff,#f2f4ff);border:1.5px solid var(--violet);color:var(--violet-ink);box-shadow:inset 0 1px 0 #fff,0 3px 9px #3f4f9110}
+    .btn.dark:hover,.btn.white:hover{background:linear-gradient(180deg,#fff,#e5e9ff);color:var(--violet-ink);box-shadow:inset 0 1px 0 #fff,0 4px 11px #3f4f911e}
+    .btn.instagramCta{color:#fff;border:1px solid #c44a80;background:linear-gradient(120deg,#5440be 0%,#8a32a9 34%,#bf3073 66%,#c04923 100%);box-shadow:inset 0 1px 0 #ffffff77,0 5px 14px #bc30742b}
+    .btn.instagramCta:hover{color:#fff;background:linear-gradient(120deg,#654bc7 0%,#9a3ab9 34%,#c83080 66%,#c54d25 100%);box-shadow:inset 0 1px 0 #ffffff77,0 7px 17px #bc307437}
+    #pt .card .btn,#en .card .btn{background:linear-gradient(#fff,#fff2dc);border-color:#fff;color:var(--planButtonText);box-shadow:inset 0 1px 0 #fff,0 5px 13px #1b24352c}
+    #pt .card.featured .btn,#en .card.featured .btn{background:linear-gradient(#fff,#f1deff);border-color:#ffe7ff;color:#6722a0}
+    #pt .card.black .btn,#en .card.black .btn{background:linear-gradient(#eaff93,#bfec4c);border-color:#eaff93;color:#163722;box-shadow:inset 0 1px 0 #fff9,0 5px 13px #1b24352c}
+    #pt .card .btn:hover,#en .card .btn:hover{background:linear-gradient(#fff,#f7e5c5)}
+    #pt .card.featured .btn:hover,#en .card.featured .btn:hover{background:linear-gradient(#fff,#f1d3ff)}
+    #pt .card.black .btn:hover,#en .card.black .btn:hover{background:linear-gradient(#f4ffb1,#d3f477)}
+    .btn:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+
+    /* Floating project badges, each with its own low-key animated data ring. */
+    .projectSelector{padding:4px 12px 9px;background:transparent;border:0;border-radius:0;box-shadow:none;margin:0 0 13px}
+    .projectTabs{padding:9px 6px 12px;gap:14px}
+    .projectTab{--orbitA:#69d51c;--orbitB:#15c8ec;--orbitTime:11.5s;--orbitDelay:-3s;--orbitDir:normal;gap:7px}
+    .projectTab:nth-child(2n){--orbitDir:reverse;--orbitTime:13s;--orbitDelay:-6s}
+    .projectTab:nth-child(3n+2){--orbitA:#f02a80;--orbitB:#ff861f;--orbitDelay:-7s}
+    .projectTab:nth-child(3n){--orbitA:#7457dc;--orbitB:#04c9ef;--orbitDelay:-4s}
+    .projectTab:nth-child(4n){--orbitA:#ff7518;--orbitB:#79d52e;--orbitTime:12s}
+    .projectTab .projectLogoOrbit{position:relative;display:grid;place-items:center;width:89px;height:89px;flex:0 0 89px;isolation:isolate;color:inherit}
+    .projectTab .projectLogoOrbit img{width:75px;height:75px;position:relative;z-index:0;transition:box-shadow .25s,border-color .25s;transform:none}
+    .projectTab:hover .projectLogoOrbit img,.projectTab.active .projectLogoOrbit img{transform:none;border-color:#b8df3c;box-shadow:0 0 0 2px #b8df3c50,0 5px 13px #2626381b}
+    .projectOrbit{position:absolute;width:100%;height:100%;inset:0;z-index:1;overflow:visible;pointer-events:none;fill:none;stroke-linecap:round}
+    .orbitTrack{stroke:#92a5b5;stroke-width:1;stroke-opacity:.18}
+    .orbitPackets{transform-origin:48px 48px;animation:orbitData var(--orbitTime) linear infinite var(--orbitDelay) var(--orbitDir)}
+    .orbitTrail{stroke:var(--orbitA);stroke-width:1.4;stroke-dasharray:11 89;stroke-dashoffset:1;opacity:.36}
+    .orbitHead{stroke:var(--orbitA);stroke-width:1.75;stroke-dasharray:3 97;stroke-dashoffset:-7;opacity:.90;filter:drop-shadow(0 0 1.2px var(--orbitA))}
+    .orbitAccent{stroke:var(--orbitB);stroke-width:1.45;stroke-dasharray:5 95;stroke-dashoffset:-53;opacity:.74}
+    .projectTab.active .orbitTrack{stroke:var(--marker);stroke-width:1.15;stroke-opacity:.52}
+    .projectTab.active .orbitTrail,.projectTab.active .orbitAccent{opacity:.8}
+    @keyframes orbitData{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @media(max-width:560px){.projectSelector{padding:2px 0 5px;margin:0 0 9px}.projectTabs{padding:9px 6px 12px;gap:9px}.projectTab .projectLogoOrbit{width:75px;height:75px;flex-basis:75px}.projectTab .projectLogoOrbit img{width:63px;height:63px}.projectTab{gap:6px}}
+    @media(prefers-reduced-motion:reduce){.orbitPackets{animation:none!important}}
+
+    /* A focused visual hierarchy: a primary colour per section, on the approved white canvas. */
+    .heroActions{display:flex;align-items:center;justify-content:center;gap:11px;flex-wrap:wrap;margin:24px auto 0}
+    .heroActions .btn{min-width:142px;padding:13px 22px;font-size:14px;line-height:1.25}
+    #portfolio-interativo{scroll-margin-top:20px;--sectionAccent:var(--violet-ink);--sectionBorder:var(--violet)}
+    #portfolio-interativo .sectionHead h2 .red,#portfolio-interativo .projectKicker{color:var(--sectionAccent)}
+    #portfolio-interativo .showcase{border-color:var(--sectionBorder)}
+    #portfolio-interativo .projectVisual{border-color:#a9b5e4}
+    #tecnologias .techKicker,#tecnologias .techHeader h2 span{color:#ba4407}
+    #servicos-publicidade .sectionHead h2 .red{color:#3656b6}
+    #processo .sectionHead h2 .red{color:#7534b6}
+    #pt .sectionHead h2 .red,#en .sectionHead h2 .red{color:#107460}
+    #recursos-pt .sectionHead h2 .red,#recursos-en .sectionHead h2 .red{color:#107460}
+    .galleryExtra{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 12px;margin:9px 0 0}
+    .galleryExtra .slideHint{margin:0}
+    .enlargeSlide{display:inline-flex;gap:6px;align-items:center;justify-content:center;min-height:32px;padding:5px 9px;border:1px solid #b9c2e4;border-radius:999px;background:linear-gradient(#fff,#f2f4ff);color:#4059a8;font-size:11.5px;font-weight:850;font-family:inherit;cursor:pointer;transition:background .18s}
+    .enlargeSlide:hover{background:#eaf0ff}.enlargeSlide:focus-visible{outline:3px solid var(--violet);outline-offset:2px}
+    .projectModal{padding:0;width:min(96vw,1070px);max-width:96vw;height:min(94dvh,1000px);max-height:94dvh;overflow:hidden;border:1.5px solid #8094c6;border-radius:22px;background:#fff;color:var(--ink);box-shadow:0 25px 100px #0d183d70}
+    .projectModal::backdrop{background:#0c163bd2;backdrop-filter:blur(3px)}
+    .modalFrame{box-sizing:border-box;display:flex;flex-direction:column;gap:9px;padding:12px 15px 10px;width:100%;height:100%;min-height:0}
+    .modalHeader{display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;min-width:0}
+    .modalHeadText{min-width:0}.modalKicker{color:#40569b;font-size:9.5px;letter-spacing:.12em;font-weight:950;margin:0 0 3px;line-height:1.1}
+    .modalHeader h2{font-size:clamp(18px,3vw,28px);line-height:1.05;letter-spacing:-.035em;margin:0;color:var(--ink);overflow-wrap:anywhere}
+    .modalIconButton{display:flex;gap:5px;align-items:center;justify-content:center;height:38px;flex-shrink:0;padding:7px 12px;border:1px solid #ced7e7;border-radius:11px;background:#f4f6fb;color:#283d84;font-size:12px;font-weight:850;cursor:pointer}
+    .modalIconButton svg{width:18px;height:18px}
+    .modalViewport{width:100%;min-height:0;flex:1 1 auto;overflow:hidden;position:relative;background:#f2f4fa;border-radius:14px;display:flex;align-items:center;justify-content:center;touch-action:pan-y;cursor:grab;overscroll-behavior:contain;padding:6px;box-sizing:border-box}
+    .modalViewport img{display:block;flex:0 1 auto;min-width:0;min-height:0;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;pointer-events:none;user-select:none;-webkit-user-drag:none;}
+    .modalViewport.isZoomed{overflow:auto;display:block;touch-action:pan-x pan-y pinch-zoom;cursor:zoom-out}
+    .modalViewport.isZoomed img{width:max(175%,1000px);height:auto;max-width:none;max-height:none;object-fit:contain;margin:auto;}
+    .modalFooter{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;min-width:0}
+    .modalNavButton,.modalZoom{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid #9faed8;background:linear-gradient(#fff,#eef1fe);border-radius:999px;min-height:36px;padding:6px 12px;font-family:inherit;font-size:12px;font-weight:850;color:#3c53a0;cursor:pointer;white-space:nowrap}
+    .modalNavButton span[aria-hidden="true"]{font-size:25px;line-height:.8;font-weight:600}
+    #modalPrev{justify-self:start}#modalNext{justify-self:end}.modalCenter{display:flex;gap:9px;align-items:center;justify-content:center}
+    #modalCounter{font-size:12px;line-height:1;font-weight:900;white-space:nowrap;color:#40559b;letter-spacing:.05em}
+    .modalZoom{border-color:#b0d13b;background:linear-gradient(#ecff9b,#c8ed59);color:#27390a;padding:6px 9px}.modalZoom svg{width:17px;height:17px}.modalZoom[aria-pressed="true"]{background:linear-gradient(#fff,#ecf4da)}
+    .modalTips{font-size:11px;line-height:1.25;color:var(--muted);margin:0 auto 2px;text-align:center}
+    .modalNavButton:focus-visible,.modalZoom:focus-visible,.modalIconButton:focus-visible,.modalViewport:focus-visible{outline:3px solid var(--violet);outline-offset:2px}
+    .modalNavButton:hover,.modalIconButton:hover{background:#e8edff}.modalZoom:hover{filter:brightness(1.05)}
+    body:has(.projectModal[open]){overflow:hidden}
+    @media(max-width:560px){.heroActions{margin-top:19px;gap:8px}.heroActions .btn{min-width:0;font-size:13px;padding:12px 17px}.galleryExtra{gap:6px}.galleryExtra .slideHint{flex:0 0 100%;margin:0}.projectModal{width:100%;max-width:100%;height:100dvh;max-height:100dvh;border-radius:0;border:0}.modalFrame{padding:10px 8px;gap:8px}.modalHeader{padding:0 3px}.modalIconButton{height:35px;padding:6px 9px}.modalFooter{gap:4px}.modalNavButton,.modalZoom{font-size:11px;min-height:36px;padding:6px 9px;gap:4px}.modalCenter{gap:5px}#modalCounter{font-size:10.5px;letter-spacing:0}.modalZoom svg{width:14px;height:14px}.modalViewport{padding:2px;border-radius:10px}.modalTips{font-size:10px}}
+    @media(max-width:345px){.modalNavButton{padding:6px 7px}.modalNavButton span[aria-hidden="true"]{font-size:20px}.modalZoom svg{display:none}.heroActions .btn{padding:12px 14px}}
+    .techList{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:16px;overflow:visible;scroll-snap-type:none;max-width:100%;margin:15px auto 4px;padding:6px;box-sizing:border-box}
+    .techItem{flex:0 1 calc((100% - 64px)/5);max-width:178px;min-width:0;gap:10px;padding:18px 9px 15px;background:#fff;border-radius:24px;box-shadow:0 8px 21px #252e4810;transition:box-shadow .2s,transform .2s}
+    .techItem:hover{box-shadow:0 11px 23px #252e481f;transform:translateY(-2px)}
+    .techLogo,.techItem:nth-child(-n+2) .techLogo{width:64px;height:64px}
+    .techItem strong{white-space:normal;overflow-wrap:anywhere;font-size:14px;line-height:1.1}
+    .techHint{display:none!important}
+    @media(max-width:760px){.techList{gap:13px}.techItem{flex-basis:calc((100% - 39px)/4);max-width:145px;padding:16px 8px 13px;border-radius:20px}.techLogo,.techItem:nth-child(-n+2) .techLogo{width:55px;height:55px}.techItem strong{font-size:13px}}
+    @media(max-width:560px){.techList{gap:11px;padding:4px 2px;margin:12px auto 2px}.techItem{flex-basis:calc((100% - 22px)/3);max-width:138px;padding:15px 5px 13px;gap:8px;border-radius:19px}.techLogo,.techItem:nth-child(-n+2) .techLogo{width:53px;height:53px}.techItem strong{font-size:12px}}
+    @media(max-width:345px){.techList{gap:8px}.techItem{flex-basis:calc((100% - 16px)/3);padding:11px 3px 10px}.techLogo,.techItem:nth-child(-n+2) .techLogo{width:45px;height:45px}.techItem strong{font-size:11px}}
+    .creativeVisual{height:126px;--sampleWidth:81px}
+    .campaignExample{width:var(--sampleWidth);height:calc(var(--sampleWidth) * 1.21);position:absolute;left:50%;top:50%;border:1.4px solid #ffe9ffe0;border-radius:10px;display:flex;overflow:hidden;isolation:isolate;align-items:flex-end;justify-content:center;box-shadow:0 9px 15px #200e534e;background:#451f68;transform:translate(calc(-50% + var(--sampleWidth) * var(--offset)),calc(-50% + var(--lower))) rotate(var(--rotate))}
+    .campaignExample img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+    .campaignExample::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 56%,#100b1a18 67%,#100b1ae8 100%)}
+    .campaignExample span{width:100%;font-size:8px;font-weight:950;color:#fff;white-space:nowrap;text-align:center;letter-spacing:.025em;margin:0 auto;padding:7px 1px 6px;text-shadow:0 1px 3px #0008}
+    .fitnessExample{--offset:-1.6;--lower:6px;--rotate:-11deg;z-index:1}
+    .clothingExample{--offset:-.81;--lower:1px;--rotate:-6deg;z-index:2}
+    .crochetExample{--offset:0;--lower:-5px;--rotate:0deg;z-index:4}
+    .fashionExample{--offset:.81;--lower:1px;--rotate:5deg;z-index:3}
+    .makeupExample{--offset:1.6;--lower:6px;--rotate:11deg;z-index:1}
+    .makeupExample span{font-size:7px;letter-spacing:0}
+    @media(max-width:560px){.creativeVisual{--sampleWidth:73px;height:117px}}
+    @media(max-width:390px){.creativeVisual{--sampleWidth:57px;height:100px}.campaignExample{border-radius:8px}.campaignExample span{font-size:6.7px}.makeupExample span{font-size:5.7px}}
+
+    /* The design itself is the tap target; controls are deliberately silent and minimal. */
+    .projectVisual{cursor:zoom-in}
+    .projectVisual.swiping{cursor:grabbing}
+    .galleryNav{gap:8px;margin:10px 2px 0}
+    .galleryNav .galleryControl{width:42px;height:36px;border:1px solid #dce1ee;border-radius:999px;padding:0;background:#fff;display:grid;place-items:center}
+    .galleryNav .galleryControl svg,.modalNavButton svg{width:21px;height:21px;display:block}
+    .galleryNav .galleryControl:hover{background:#f0f3ff}
+    .modalIconButton,.modalNavButton,.modalZoom{width:42px;height:39px;min-height:39px;padding:0;display:grid;place-items:center;border-radius:999px}
+    .modalIconButton svg,.modalZoom svg{width:20px;height:20px}
+    .modalFrame{gap:11px}
+    .creativeVisual{--sampleWidth:78px}
+    .fitnessExample{--offset:-1.89}.clothingExample{--offset:-.945}.fashionExample{--offset:.945}.makeupExample{--offset:1.89}
+    @media(max-width:560px){.galleryNav .galleryControl{width:40px;height:36px}.modalIconButton,.modalNavButton,.modalZoom{width:43px;height:43px;min-height:43px}.modalIconButton svg,.modalZoom svg{width:20px;height:20px}.modalFrame{gap:7px}.creativeVisual{--sampleWidth:70px}}
+    @media(max-width:390px){.creativeVisual{--sampleWidth:55px}.modalCenter{gap:5px}.modalZoom svg{display:block}}
+
+    /* Small real flyer examples — typography, product photography, mini CTA & brand palette. */
+    .creativeVisual{height:210px;--sampleWidth:75px;--sampleGap:77px}
+    .creativeVisual .campaignExample{position:absolute;top:7px;left:50%;width:var(--sampleWidth);height:calc(var(--sampleWidth) * 1.49);padding:0;border:1.4px solid #ffffffb8;border-radius:8px;display:grid;grid-template-rows:auto minmax(0,1fr) auto;align-items:stretch;justify-items:stretch;overflow:hidden;isolation:isolate;box-shadow:0 6px 12px #14083966;transform:translate(calc(-50% + var(--sampleGap)*var(--offset)),var(--lower)) rotate(var(--rotate));background:var(--flyerBg);color:var(--flyerInk);}
+    .creativeVisual .campaignExample::after{content:none}
+    .creativeVisual .campaignExample img{width:100%;height:100%;display:block;object-fit:cover;position:static;z-index:auto;min-height:0;border-radius:0;}
+    .creativeVisual .flyerHeader{display:flex;flex-direction:column;justify-content:center;min-height:36px;padding:4px 3px 3px;gap:1.5px;overflow:hidden;text-align:center}
+    .creativeVisual .campaignExample .flyerCategory{display:block;padding:0;margin:0;color:var(--flyerInk);font-size:4.8px;font-weight:850;line-height:1;letter-spacing:.01em;white-space:nowrap;text-shadow:none}
+    .creativeVisual .flyerHeader strong{display:block;font-size:8px;font-weight:950;line-height:1.03;text-transform:uppercase;overflow-wrap:normal;text-wrap:balance;letter-spacing:0;color:var(--flyerInk)}
+    .creativeVisual .campaignExample .flyerCTA{margin:4px auto;display:grid;place-items:center;width:86%;min-height:12px;padding:2px;line-height:1.05;font-size:5.9px;color:var(--flyerButtonInk);background:var(--flyerButton);border-radius:20px;white-space:nowrap;text-shadow:none;font-weight:900}
+    .snackbarExample{--offset:-2;--lower:10px;--rotate:-8deg;--flyerBg:#ff7008;--flyerInk:#281509;--flyerButton:#ffe15e;--flyerButtonInk:#291609;z-index:2}
+    .marketExample{--offset:-1;--lower:3px;--rotate:-4deg;--flyerBg:#116f43;--flyerInk:#fff;--flyerButton:#e6f790;--flyerButtonInk:#21401d;z-index:3}
+    .clothingExample{--offset:1;--lower:3px;--rotate:4deg;--flyerBg:#ffe2be;--flyerInk:#603320;--flyerButton:#78492c;--flyerButtonInk:#fff;z-index:3}
+    .makeupExample{--offset:2;--lower:10px;--rotate:8deg;--flyerBg:#f6b6d7;--flyerInk:#671d48;--flyerButton:#7f2860;--flyerButtonInk:#fff;z-index:2}
+    .brandExample.promoFront{left:50%;top:auto;bottom:1px;width:95px;height:92px;transform:translateX(-50%) rotate(-1deg);z-index:8;gap:4px;padding:7px 5px 6px;border-radius:9px;border-color:#b5f3ff;background:#081b3b;box-shadow:0 8px 16px #170a4880}
+    .brandExample .promoBrand{width:77px;height:40px;background-size:100% auto;flex-shrink:0}
+    .brandHeadline{color:#fff;font-size:7.8px;font-weight:900;letter-spacing:.04em;line-height:1;margin:0}
+    .brandExample .promoHeadline{width:62px;height:4px}.brandExample .promoText{height:3px;width:43px}.brandExample i{width:53px;height:5px}
+    @media(max-width:560px){.creativeVisual{height:190px;--sampleWidth:64px;--sampleGap:65px}.creativeVisual .flyerHeader{min-height:31px;padding:3px 2px 2px}.creativeVisual .flyerHeader strong{font-size:7px}.creativeVisual .campaignExample .flyerCategory{font-size:4.2px}.creativeVisual .campaignExample .flyerCTA{font-size:5.3px;min-height:11px;margin:3px auto}.brandExample.promoFront{height:83px;width:85px}.brandExample .promoBrand{width:67px;height:35px}.brandHeadline{font-size:7px}}
+    @media(max-width:390px){.creativeVisual{height:166px;--sampleWidth:51px;--sampleGap:52px}.creativeVisual .campaignExample{border-radius:6px}.creativeVisual .flyerHeader{min-height:28px;padding:2px 1px}.creativeVisual .flyerHeader strong{font-size:6px}.creativeVisual .campaignExample .flyerCategory{font-size:3.6px}.creativeVisual .campaignExample .flyerCTA{font-size:4.3px;min-height:9px;margin:2px auto}.brandExample.promoFront{height:76px;width:75px;padding:5px;gap:3px}.brandExample .promoBrand{width:57px;height:30px}.brandHeadline{font-size:6.5px}.brandExample .promoHeadline{width:52px}.brandExample i{width:46px}}
+
+    .humanStory{padding:35px 0 18px}
+    .storyMain{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(220px,.75fr);align-items:center;min-width:0;position:relative;border:1.5px solid #e79d48;border-radius:28px;overflow:hidden;box-shadow:0 12px 24px #382d1815;background:#fff;text-align:left}
+    .storyText{padding:35px clamp(24px,3.5vw,44px);min-width:0}
+    .storyKicker{color:#ac440d;font-weight:950;letter-spacing:.13em;font-size:11px;line-height:1.15;margin:0 0 13px}
+    .storyText h2{color:var(--ink);font-size:clamp(30px,4.2vw,50px);letter-spacing:-.052em;line-height:1.01;margin:0 0 19px;text-wrap:balance}
+    .storyText h2 span{color:#ad450c}
+    .storyText>p:last-child{font-size:16px;line-height:1.68;color:#444c56;margin:0;max-width:640px;font-weight:550;}
+    .storyVisual{position:relative;width:100%;height:100%;min-height:270px;display:flex;align-items:center;justify-content:center;flex-direction:column;isolation:isolate;overflow:hidden;gap:12px;padding:30px 20px;background:linear-gradient(138deg,#bc4c14,#e87715 58%,#ab4314)}
+    .storyVisual:after{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 48% 40%,#f9d79445,transparent 48%);pointer-events:none}
+    .storyClock{width:175px;height:175px;z-index:1;filter:drop-shadow(0 6px 14px #73310560)}
+    .storyVisual p{font-size:12px;font-weight:900;line-height:1.2;color:#fff;text-align:center;letter-spacing:.08em;margin:0}
+    .storySignal{width:6px;height:6px;position:absolute;background:#d9f97a;box-shadow:0 0 14px #eefca3a0;border-radius:50%;z-index:-1}
+    .signalOne{left:19%;top:31%}.signalTwo{right:15%;bottom:34%;background:#f2ce80}.signalThree{left:27%;bottom:21%;background:#fff8}
+    .storyConcrete{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:14px}
+    .storyBenefit{display:flex;gap:13px;align-items:flex-start;padding:21px 19px;min-width:0;text-align:left;background:#fff;border:1.5px solid #c4dc7c;border-radius:23px;box-shadow:0 5px 17px #2531220d}
+    .storyBenefitSecond{border-color:#b9c9f0}
+    .storyBenefitIcon{width:54px;height:54px;display:grid;place-items:center;flex:0 0 54px;border-radius:15px;background:linear-gradient(#e6f8a2,#ccea65);color:#294015;box-shadow:0 5px 8px #25312212}
+    .storyBenefitSecond .storyBenefitIcon{background:linear-gradient(#e2e9ff,#c2d2fa);color:#3654a9}
+    .storyBenefitIcon svg{width:35px;height:35px}
+    .storyBenefit h3{font-size:19px;color:#23252c;line-height:1.05;font-weight:900;letter-spacing:-.026em;margin:0 0 8px}
+    .storyBenefit p{font-size:14px;line-height:1.5;letter-spacing:0;color:#49515a;margin:0;font-weight:550}
+    @media(max-width:760px){.storyMain{grid-template-columns:1fr;align-items:stretch}.storyText{padding:24px 20px;text-align:center}.storyText h2{font-size:36px;margin:0 0 14px}.storyText>p:last-child{font-size:15px;line-height:1.55;max-width:none}.storyVisual{min-height:210px;padding:20px}.storyClock{width:131px;height:131px}.storyConcrete{grid-template-columns:1fr;gap:11px}.storyBenefit{padding:16px 14px;gap:12px}.storyBenefit h3{font-size:18px}}
+    .tierOpportunity{padding:16px 0 6px}
+    .tierNotice{min-width:0;display:flex;align-items:flex-start;gap:18px;padding:21px 24px;border:1px solid #b4cbbb;border-left:4px solid #448c65;border-radius:18px;background:#f7fbf8;box-shadow:0 5px 17px #304d3820;text-align:left}
+    .tierNoticeIcon{display:grid;place-items:center;width:53px;height:53px;flex:0 0 53px;border-radius:13px;border:1px solid #a6c4ac;background:#fff;color:#286041}
+    .tierNoticeIcon svg{width:33px;height:33px}
+    .tierNoticeText{min-width:0;flex:1;display:flex;flex-direction:column;gap:8px}
+    .tierNoticeLabel{display:flex;align-items:center;gap:6px;font-size:10px;font-weight:900;letter-spacing:.11em;color:#316343;line-height:1.1}
+    .tierNoticeLabel i{width:7px;height:7px;background:#72bd61;border:1px solid #458f43;border-radius:50%}
+    .tierNoticeText h3{font-size:22px;letter-spacing:-.025em;line-height:1.05;margin:0;color:#20392d;font-weight:900}
+    .tierNoticeText p{font-size:14px;line-height:1.65;margin:0;color:#414e46;font-weight:540;letter-spacing:0;max-width:940px}
+    @media(max-width:560px){.tierOpportunity{padding-top:10px}.tierNotice{gap:12px;padding:15px 12px;border-radius:15px}.tierNoticeIcon{width:40px;height:40px;flex-basis:40px;border-radius:10px}.tierNoticeIcon svg{width:27px;height:27px}.tierNoticeText h3{font-size:19px}.tierNoticeText p{font-size:13px;line-height:1.56}}
+    /* Equal-sized central Go Viral flyer on white, and visibly rounded presentation artwork. */
+    .creativeVisual{height:145px}
+    .brandExample.promoFront{left:50%;top:6px;bottom:auto;width:var(--sampleWidth);height:calc(var(--sampleWidth) * 1.49);background:#fff;border:1.4px solid #ffffffc9;padding:7px 4px 6px;gap:5px;justify-content:center;box-shadow:0 8px 15px #170a4870;transform:translateX(-50%) rotate(0);z-index:8}
+    .brandExample .promoBrand{width:100%;aspect-ratio:1;height:auto;flex:0 0 auto;background:url(assets/portfolio/logo-go-viral-original.png) center/contain no-repeat;mix-blend-mode:normal}
+    .brandExample .brandHeadline{font-size:7.2px;color:#252327}
+    .brandExample .promoHeadline{width:75%;height:3px;background:linear-gradient(90deg,#68d222,#10bfe7,#8244d6,#f82592,#ff8a13)}
+    .brandExample .promoText,.brandExample i{display:none}
+    .projectVisual #projectImage{border-radius:20px;overflow:hidden}
+    .modalViewport:not(.isZoomed) #modalProjectImage{border-radius:12px}
+    @media(max-width:560px){.creativeVisual{height:127px}.brandExample.promoFront{padding:6px 3px 5px;gap:4px}.brandExample .brandHeadline{font-size:6.5px}.projectVisual #projectImage{border-radius:16px}.modalViewport:not(.isZoomed) #modalProjectImage{border-radius:9px}}
+    @media(max-width:390px){.creativeVisual{height:108px}.brandExample.promoFront{padding:4px 3px;gap:4px}.brandExample .brandHeadline{font-size:5.7px}}
+
+    /* Terminal-inspired brand story: decorative typing, no command input or execution. */
+    .storyTerminal{background:#121416;color:#f9fafb;overflow:hidden;border:1px solid #343c3d;border-radius:16px;box-shadow:0 10px 24px #141c2a25;font-family:Consolas,"Cascadia Mono","SFMono-Regular",monospace;text-align:left}
+    .terminalChrome{display:grid;grid-template-columns:55px minmax(0,1fr) 55px;align-items:center;gap:4px;min-height:42px;padding:8px 16px;border-bottom:1px solid #353b3b;background:#1d2123}
+    .terminalDots{display:flex;align-items:center;gap:6px}.terminalDots i{display:block;width:8px;height:8px;border-radius:50%;background:#676d70}.terminalDots i:first-child{background:#9b797b}.terminalDots i:nth-child(2){background:#a79868}.terminalDots i:last-child{background:#719776}
+    .terminalChrome h3{font-family:inherit;font-size:12.5px;line-height:1.1;font-weight:650;color:#e9f1e8;text-align:center;margin:0;white-space:normal;letter-spacing:.02em}
+    .terminalWindow{font-size:15px;font-weight:700;text-align:right;color:#a1db90;line-height:1.1}
+    .terminalContent{display:grid;grid-template-columns:14px minmax(0,1fr);gap:11px;padding:22px 24px 26px;min-width:0}
+    .terminalPrompt{font-size:17px;font-weight:750;line-height:1.75;color:#a5e68c}
+    .terminalCopy{position:relative;min-width:0;padding-right:.7em}
+    .terminalCopy p{font-family:inherit;color:#f7f8f8;font-size:14px;line-height:1.76;font-weight:400;text-align:left;letter-spacing:0;word-break:normal;overflow-wrap:anywhere;margin:0}
+    .terminalFullText{display:block}
+    .terminalOutput{display:none;position:absolute;inset:0 .7em auto 0;pointer-events:none}
+    .storyTerminal.isTyping .terminalFullText{color:transparent;user-select:none}
+    .storyTerminal.isTyping .terminalOutput{display:block}
+    .terminalCursor{display:inline-block;width:.52em;height:1em;margin-left:2px;vertical-align:-.1em;background:#9be88c;animation:terminalCursorPulse 1.05s step-end infinite}
+    .storyTerminal.isTyped .terminalFullText::after{content:'';display:inline-block;width:.52em;height:1em;margin-left:2px;vertical-align:-.1em;background:#9be88c;animation:terminalCursorPulse 1.05s step-end infinite;}
+    @keyframes terminalCursorPulse{0%,50%{opacity:1}51%,100%{opacity:0}}
+    @media(max-width:560px){.storyTerminal{border-radius:13px}.terminalChrome{min-height:38px;padding:8px 11px;grid-template-columns:46px minmax(0,1fr) 46px}.terminalDots{gap:5px}.terminalDots i{width:7px;height:7px}.terminalContent{padding:16px 14px 20px;grid-template-columns:10px minmax(0,1fr);gap:7px}.terminalPrompt{font-size:15px}.terminalCopy p{font-size:12.5px;line-height:1.67}.terminalChrome h3{font-size:12px}}
+    @media(prefers-reduced-motion:reduce){.terminalCursor,.storyTerminal.isTyped .terminalFullText::after{display:none;animation:none!important}.storyTerminal.isTyping .terminalFullText{color:#f7f8f8}.storyTerminal.isTyping .terminalOutput{display:none}}
+    .promo{background:linear-gradient(140deg,#e5ff67 0%,#b3ef35 55%,#8bd929 100%);color:#17220c;border:1.5px solid #92cc2f;box-shadow:0 11px 24px #567e2525}
+    .promo h2,.promo p{color:#17220c}
+    .promo .actions{gap:11px;margin:24px auto 0}
+
+    /* The comparison retains exactly the same table content and responsive column rules. */
+    #recursos-pt,#recursos-en{background:linear-gradient(145deg,#f7fbff 0%,#eaf5ff 50%,#f6fcff 100%);border:1px solid #d9e8f4;border-radius:25px;margin-top:12px;padding:26px 22px 24px;box-shadow:0 8px 22px #304e7b0b}
+    #recursos-pt .sectionHead h2 .red,#recursos-en .sectionHead h2 .red{color:#2f549f}
+    #recursos-pt .tableWrap,#recursos-en .tableWrap{border-color:#b9d2eb;background:#fdfefe;box-shadow:0 4px 14px #31527f0d}
+    #recursos-pt table,#recursos-en table{background:#fdfefe}
+    #recursos-pt th:first-child,#recursos-pt th:nth-child(2),#recursos-en th:first-child,#recursos-en th:nth-child(2){background:#ddecfa;color:#173654}
+    #recursos-pt th:nth-child(3),#recursos-en th:nth-child(3){background:linear-gradient(#ffc88d,#ffab55);color:#29190c}
+    #recursos-pt th.elite,#recursos-en th.elite{background:linear-gradient(#6575bc,#4f60a9);color:#fff}
+    #recursos-pt th:nth-child(5),#recursos-en th:nth-child(5){background:linear-gradient(#e4f287,#cfe36e);color:#223319}
+    #recursos-pt tbody tr:nth-child(2n+1),#recursos-en tbody tr:nth-child(2n+1){background:#fbfdff}
+    #recursos-pt tbody tr:nth-child(2n),#recursos-en tbody tr:nth-child(2n){background:#eef6fd}
+    #recursos-pt tbody td,#recursos-en tbody td{border-bottom-color:#dce9f5;background:transparent}
+    #recursos-pt tbody td:nth-child(4),#recursos-en tbody td:nth-child(4){background:#efeffb45}
+    #recursos-pt tbody td:nth-child(5),#recursos-en tbody td:nth-child(5){background:#e8f4be35}
+    /* A single flyer takes the full scroll viewport at every breakpoint. */
+    .serviceShell{max-width:550px;width:100%;margin:0 auto;grid-template-columns:35px minmax(0,1fr) 35px;gap:10px;padding:12px 10px 9px}
+    .serviceRail{gap:0;padding:0 0 7px;scroll-padding:0;scroll-snap-type:x mandatory;overflow:hidden auto;overflow-x:auto;overflow-y:hidden}
+    .serviceCard{flex:0 0 100%;width:100%;max-width:100%;margin:0;padding:15px clamp(16px,3vw,27px) 21px;scroll-snap-align:start;scroll-snap-stop:always;border-radius:20px}
+    .serviceBrand{width:100%;max-width:352px;max-height:180px;aspect-ratio:1.95;background-size:100% auto;margin-bottom:12px}
+    .serviceCard h3{font-size:clamp(24px,2.2vw,31px);min-height:2.15em}
+    .serviceCard .serviceLead{font-size:12.5px;margin-bottom:11px;text-wrap:balance;min-height:2.4em}
+    .serviceCopy{font-size:15px;min-height:95px}
+    .serviceCta{font-size:13px;min-height:46px}
+    .serviceRailControl{width:35px;height:35px;font-size:21px;box-shadow:0 4px 11px #27272a12}
+    @media(max-width:640px){#recursos-pt,#recursos-en{padding:19px 8px 12px;border-radius:20px}.serviceShell{max-width:500px}}
+    @media(max-width:560px){.serviceShell{grid-template-columns:27px minmax(0,1fr) 27px;gap:5px;padding:8px 5px 5px}.serviceRail{gap:0;padding:0 0 4px}.serviceCard{flex-basis:100%;padding:12px 15px 16px;border-radius:18px}.serviceBrand{max-width:300px;max-height:154px}.serviceRailControl{width:27px;height:27px;font-size:18px}.serviceCard h3{font-size:23px;min-height:2.1em}.serviceCard .serviceLead{font-size:11.5px}.serviceCopy{font-size:13.5px}.serviceCta{font-size:12px;min-height:44px}}
+    .marketingAction .marketingTagline{font-weight:950;font-size:clamp(18px,2.4vw,24px);color:#20242b;line-height:1.2;letter-spacing:-.02em}
   </style>
 </head>
 <body>
+    <svg class="portfolioCircuits" aria-hidden="true" focusable="false" viewBox="0 0 1440 900" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <defs><pattern id="portfolioCircuitGrid" width="58" height="58" patternUnits="userSpaceOnUse"><path d="M0 58V0H58" fill="none" stroke="#9cb5bf" stroke-opacity=".047" stroke-width=".8"/></pattern></defs>
+      <rect width="1440" height="900" fill="url(#portfolioCircuitGrid)"/>
+      <g style="--packet:#71cf1c;--duration:22s;--delay:-6s"><path class="circuitTrack" d="M-65 72H132L208 148H374L426 200H1022L1084 138H1320L1388 70H1510"/><path class="packetTrail" pathLength="1000" d="M-65 72H132L208 148H374L426 200H1022L1084 138H1320L1388 70H1510"/><path class="packetHead" pathLength="1000" d="M-65 72H132L208 148H374L426 200H1022L1084 138H1320L1388 70H1510"/></g>
+      <g style="--packet:#ff7017;--duration:26s;--delay:-17s"><path class="circuitTrack" d="M-60 164H92L154 226H270L336 292H745L846 191H1034L1082 239H1500"/><path class="packetTrail" pathLength="1000" d="M-60 164H92L154 226H270L336 292H745L846 191H1034L1082 239H1500"/><path class="packetHead" pathLength="1000" d="M-60 164H92L154 226H270L336 292H745L846 191H1034L1082 239H1500"/></g>
+      <g style="--packet:#68cb22;--duration:20s;--delay:-11s"><path class="circuitTrack" d="M-55 316H142L212 386H366L406 426H955L1031 350H1156L1200 306H1495"/><path class="packetTrail" pathLength="1000" d="M-55 316H142L212 386H366L406 426H955L1031 350H1156L1200 306H1495"/><path class="packetHead" pathLength="1000" d="M-55 316H142L212 386H366L406 426H955L1031 350H1156L1200 306H1495"/></g>
+      <g style="--packet:#00b9e5;--duration:27s;--delay:-14s"><path class="circuitTrack" d="M-60 475H92L171 396H318L381 459H614L666 511H970L1031 450H1500"/><path class="packetTrail" pathLength="1000" d="M-60 475H92L171 396H318L381 459H614L666 511H970L1031 450H1500"/><path class="packetHead" pathLength="1000" d="M-60 475H92L171 396H318L381 459H614L666 511H970L1031 450H1500"/></g>
+      <g style="--packet:#e72c7a;--duration:28s;--delay:-8s"><path class="circuitTrack" d="M1500 510H1370L1304 576H1170L1098 504H819L758 565H456L390 631H-65"/><path class="packetTrail" pathLength="1000" d="M1500 510H1370L1304 576H1170L1098 504H819L758 565H456L390 631H-65"/><path class="packetHead" pathLength="1000" d="M1500 510H1370L1304 576H1170L1098 504H819L758 565H456L390 631H-65"/></g>
+      <g style="--packet:#69c922;--duration:23s;--delay:-19s"><path class="circuitTrack" d="M-70 684H135L184 733H413L492 654H1039L1092 707H1224L1289 642H1495"/><path class="packetTrail" pathLength="1000" d="M-70 684H135L184 733H413L492 654H1039L1092 707H1224L1289 642H1495"/><path class="packetHead" pathLength="1000" d="M-70 684H135L184 733H413L492 654H1039L1092 707H1224L1289 642H1495"/></g>
+      <g style="--packet:#7764bf;--duration:26s;--delay:-5s"><path class="circuitTrack" d="M-70 815H92L156 751H310L366 807H630L680 757H1007L1068 818H1490"/><path class="packetTrail" pathLength="1000" d="M-70 815H92L156 751H310L366 807H630L680 757H1007L1068 818H1490"/><path class="packetHead" pathLength="1000" d="M-70 815H92L156 751H310L366 807H630L680 757H1007L1068 818H1490"/></g>
+      <g style="--packet:#77d51b;--duration:24s;--delay:-17s"><path class="circuitTrack" d="M1490 878H1326L1269 821H1099L1030 890H744L685 831H460L404 887H-50"/><path class="packetTrail" pathLength="1000" d="M1490 878H1326L1269 821H1099L1030 890H744L685 831H460L404 887H-50"/><path class="packetHead" pathLength="1000" d="M1490 878H1326L1269 821H1099L1030 890H744L685 831H460L404 887H-50"/></g>
+      <circle class="circuitNode" cx="132" cy="72" r="2.2"/>
+      <circle class="circuitNode" cx="374" cy="148" r="2.2"/>
+      <circle class="circuitNode" cx="1084" cy="138" r="2.2"/>
+      <circle class="circuitNode" cx="154" cy="226" r="2.2"/>
+      <circle class="circuitNode" cx="336" cy="292" r="2.2"/>
+      <circle class="circuitNode" cx="1034" cy="191" r="2.2"/>
+      <circle class="circuitNode" cx="212" cy="386" r="2.2"/>
+      <circle class="circuitNode" cx="406" cy="426" r="2.2"/>
+      <circle class="circuitNode" cx="1156" cy="350" r="2.2"/>
+      <circle class="circuitNode" cx="171" cy="396" r="2.2"/>
+      <circle class="circuitNode" cx="666" cy="511" r="2.2"/>
+      <circle class="circuitNode" cx="1370" cy="510" r="2.2"/>
+      <circle class="circuitNode" cx="819" cy="504" r="2.2"/>
+      <circle class="circuitNode" cx="390" cy="631" r="2.2"/>
+      <circle class="circuitNode" cx="184" cy="733" r="2.2"/>
+      <circle class="circuitNode" cx="492" cy="654" r="2.2"/>
+      <circle class="circuitNode" cx="1224" cy="707" r="2.2"/>
+      <circle class="circuitNode" cx="156" cy="751" r="2.2"/>
+      <circle class="circuitNode" cx="680" cy="757" r="2.2"/>
+      <circle class="circuitNode" cx="1068" cy="818" r="2.2"/>
+      <circle class="circuitNode" cx="1269" cy="821" r="2.2"/>
+      <circle class="circuitNode" cx="744" cy="890" r="2.2"/>
+      <circle class="circuitNode" cx="404" cy="887" r="2.2"/>
+    </svg>
   <nav class="top">
     <div class="wrap">
+      <a class="brandLogoLink" href="index.html" aria-label="Go Viral"><img class="brandLogo" src="assets/portfolio/logo-go-viral-original.png" alt="Go Viral Digital Solution" width="2048" height="2048"></a>
       <a class="brand" href="index.html">GO <span>VIRAL</span> PORTFOLIO</a>
       <div class="langSwitch" role="group" aria-label="Selecionar idioma">
         <button class="langBtn active" type="button" data-lang="pt"><span class="flag flagBrazil" aria-hidden="true"></span> PT</button>
@@ -206,7 +802,11 @@
     <section class="hero">
       <div>
         <h1 data-html-pt="Tecnologia para seu negócio crescer com <span>estrutura.</span>" data-html-en="Technology built to help your business grow with <span>structure.</span>">Tecnologia para seu negócio crescer com <span>estrutura.</span></h1>
-        <p class="lead" data-pt="Conheça projetos reais, explore funcionalidades e descubra quais sistemas podem transformar sua operação." data-en="Explore real projects, interact with their features and discover which systems can transform your operation.">Conheça projetos reais, explore funcionalidades e descubra quais sistemas podem transformar sua operação.</p>
+        <div class="heroActions">
+          <a class="btn heroPrimary" href="#portfolio-interativo" data-pt="Ver projetos" data-en="View projects">Ver projetos</a>
+          <a class="btn dark heroSecondary" id="heroContact" href="https://wa.me/353877954824?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20proposta%20da%20Go%20Viral." target="_blank" rel="noopener noreferrer" data-pt="Solicitar proposta" data-en="Request a quote">Solicitar proposta</a>
+        </div>
+
       </div>
     </section>
 
@@ -215,48 +815,213 @@
         <h2 data-html-pt="Explore os projetos <span class='red'>por dentro</span>" data-html-en="Explore the projects <span class='red'>from the inside</span>">Explore os projetos <span class="red">por dentro</span></h2>
         <p data-pt="Escolha um projeto, navegue pelas apresentações e entenda as funcionalidades como se estivesse usando o sistema." data-en="Choose a project, browse its presentation and understand the features as if you were using the system.">Escolha um projeto, navegue pelas apresentações e entenda as funcionalidades como se estivesse usando o sistema.</p>
       </div>
+      <div class="projectSelector">
+          <div class="projectTabs" id="projectTabs" role="tablist" aria-label="Projetos Go Viral">
+          <button class="projectTab active" type="button" role="tab" aria-selected="true" tabindex="0" data-project="realbrazil"><span class="projectLogoOrbit"><img src="assets/portfolio/logo-real-brazil.png" alt="Logo Real Brasil Foods"><svg class="projectOrbit" viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle class="orbitTrack" cx="48" cy="48" r="45"/><g class="orbitPackets"><circle class="orbitTrail" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitHead" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitAccent" cx="48" cy="48" r="45" pathLength="100"/></g></svg></span><span>Real Brasil Foods</span></button>
+          <button class="projectTab" type="button" role="tab" aria-selected="false" tabindex="-1" data-project="brazilian"><span class="projectLogoOrbit"><img src="assets/portfolio/logo-brazilian-day.png" alt="Logo Brazilian Day Gort"><svg class="projectOrbit" viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle class="orbitTrack" cx="48" cy="48" r="45"/><g class="orbitPackets"><circle class="orbitTrail" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitHead" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitAccent" cx="48" cy="48" r="45" pathLength="100"/></g></svg></span><span>Brazilian Day</span></button>
+          <button class="projectTab" type="button" role="tab" aria-selected="false" tabindex="-1" data-project="craic"><span class="projectLogoOrbit"><img src="assets/portfolio/logo-craic-central-final-v3.png" alt="Logo Craic Barber Shop"><svg class="projectOrbit" viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle class="orbitTrack" cx="48" cy="48" r="45"/><g class="orbitPackets"><circle class="orbitTrail" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitHead" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitAccent" cx="48" cy="48" r="45" pathLength="100"/></g></svg></span><span>Craic Barber</span></button>
+          <button class="projectTab" type="button" role="tab" aria-selected="false" tabindex="-1" data-project="nextride"><span class="projectLogoOrbit"><img src="assets/portfolio/logo-nextride.jpg" alt="Logo NextRide"><svg class="projectOrbit" viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle class="orbitTrack" cx="48" cy="48" r="45"/><g class="orbitPackets"><circle class="orbitTrail" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitHead" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitAccent" cx="48" cy="48" r="45" pathLength="100"/></g></svg></span><span>NextRide</span></button>
+          <button class="projectTab" type="button" role="tab" aria-selected="false" tabindex="-1" data-project="marluy"><span class="projectLogoOrbit"><img src="assets/portfolio/logo-marluy-contraste.png" alt="Logo Marluy Lavecchia"><svg class="projectOrbit" viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle class="orbitTrack" cx="48" cy="48" r="45"/><g class="orbitPackets"><circle class="orbitTrail" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitHead" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitAccent" cx="48" cy="48" r="45" pathLength="100"/></g></svg></span><span>Marluy Lavecchia</span></button>
+          <button class="projectTab" type="button" role="tab" aria-selected="false" tabindex="-1" data-project="faella"><span class="projectLogoOrbit"><img src="assets/portfolio/logo-faella.png" alt="Logo Faella Crafts"><svg class="projectOrbit" viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle class="orbitTrack" cx="48" cy="48" r="45"/><g class="orbitPackets"><circle class="orbitTrail" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitHead" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitAccent" cx="48" cy="48" r="45" pathLength="100"/></g></svg></span><span>Faella Crafts</span></button>
+          <button class="projectTab" type="button" role="tab" aria-selected="false" tabindex="-1" data-project="hs"><span class="projectLogoOrbit"><img src="assets/portfolio/logo-hs-nutrition.png" alt="Logo HS Nutrition"><svg class="projectOrbit" viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle class="orbitTrack" cx="48" cy="48" r="45"/><g class="orbitPackets"><circle class="orbitTrail" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitHead" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitAccent" cx="48" cy="48" r="45" pathLength="100"/></g></svg></span><span>HS Nutrition</span></button>
+          <button class="projectTab" type="button" role="tab" aria-selected="false" tabindex="-1" data-project="vintage"><span class="projectLogoOrbit"><img src="assets/portfolio/logo-vintage-oficial.png" alt="Logo Vintage Clothes Shop"><svg class="projectOrbit" viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle class="orbitTrack" cx="48" cy="48" r="45"/><g class="orbitPackets"><circle class="orbitTrail" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitHead" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitAccent" cx="48" cy="48" r="45" pathLength="100"/></g></svg></span><span>Vintage</span></button>
+          <button class="projectTab" type="button" role="tab" aria-selected="false" tabindex="-1" data-project="caetano"><span class="projectLogoOrbit"><img src="assets/portfolio/logo-caetano-instagram.png" alt="Projeto Caetano.exe"><svg class="projectOrbit" viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle class="orbitTrack" cx="48" cy="48" r="45"/><g class="orbitPackets"><circle class="orbitTrail" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitHead" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitAccent" cx="48" cy="48" r="45" pathLength="100"/></g></svg></span><span>Caetano.exe</span></button>
+          </div>
+          <p id="projectRailHint" class="projectRailHint" data-pt="Deslize para explorar os projetos" data-en="Swipe to explore the projects">Deslize para explorar os projetos</p>
+      </div>
       <div class="showcase">
-        <div class="projectTabs" role="tablist" aria-label="Projetos Go Viral">
-          <button class="projectTab active" type="button" data-project="brazilian"><img src="assets/portfolio/logo-brazilian-day.png" alt="Logo Brazilian Day Gort"><span>Brazilian Day</span></button>
-          <button class="projectTab" type="button" data-project="craic"><img src="assets/portfolio/logo-craic-central-final-v3.png" alt="Logo Craic Barber Shop"><span>Craic Barber</span></button>
-          <button class="projectTab" type="button" data-project="nextride"><img src="assets/portfolio/logo-nextride.jpg" alt="Logo NextRide"><span>NextRide</span></button>
-          <button class="projectTab" type="button" data-project="marluy"><img src="assets/portfolio/logo-marluy-contraste.png" alt="Logo Marluy Lavecchia"><span>Marluy Lavecchia</span></button>
-          <button class="projectTab" type="button" data-project="faella"><img src="assets/portfolio/logo-faella.png" alt="Logo Faella Crafts"><span>Faella Crafts</span></button>
-          <button class="projectTab" type="button" data-project="hs"><img src="assets/portfolio/logo-hs-nutrition.png" alt="Logo HS Nutrition"><span>HS Nutrition</span></button>
-          <button class="projectTab" type="button" data-project="vintage"><img src="assets/portfolio/logo-vintage-oficial.png" alt="Logo Vintage Clothes Shop"><span>Vintage</span></button>
-          <button class="projectTab" type="button" data-project="caetano"><img src="assets/portfolio/logo-caetano-instagram.png" alt="Projeto Caetano.exe"><span>Caetano.exe</span></button>
-        </div>
-        <div class="projectStage">
-          <div class="projectVisual">
-            <button class="galleryControl prev" type="button" aria-label="Tela anterior">‹</button>
-            <img id="projectImage" src="assets/portfolio/brazilian-day-cover.png" alt="Apresentação Brazilian Day Gort">
-            <button class="galleryControl next" type="button" aria-label="Próxima tela">›</button>
+        <div class="projectStage" role="tabpanel" aria-label="Apresentação do projeto">
+          <div class="projectGallery">
+            <div class="projectVisual" tabindex="0" role="button" aria-label="Abrir apresentação ampliada" aria-describedby="slideCounter">
+              <img id="projectImage" src="assets/portfolio/real-brazil-portfolio/01-capa-real-brazil.png" alt="Apresentação Real Brasil Foods" draggable="false">
+            </div>
+            <div class="galleryNav" role="group" aria-label="Navegação da apresentação">
+              <button class="galleryControl prev" type="button" aria-label="Tela anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+              <div class="slideCounter" id="slideCounter" role="status" aria-live="polite">01 / 01</div>
+              <button class="galleryControl next" type="button" aria-label="Próxima tela"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+            </div>
           </div>
           <div class="projectInfo">
-            <div class="projectKicker" id="projectType">PLATAFORMA DE EVENTOS</div>
-            <h3 id="projectTitle">Brazilian Day Gort</h3>
-            <p id="projectDescription">Gestão completa para evento multicultural, conectando organização, artistas, expositores, pagamentos e público.</p>
+            <div class="projectKicker" id="projectType">E-COMMERCE, APLICATIVO E LOGÍSTICA</div>
+            <h3 id="projectTitle">Real Brasil Foods</h3>
+            <p id="projectDescription">E-commerce e aplicativo de produtos brasileiros na Irlanda com catálogo bilíngue, gestão de produtos, pedidos, clientes e logística em um painel administrativo. Os dados operacionais da apresentação são fictícios.</p>
             <div class="featureChips" id="projectFeatures"></div>
-            <div class="slideCounter" id="slideCounter">01 / 01</div>
-            <div class="actions"><a class="btn" id="projectCta" href="https://wa.me/353877954824?text=Ol%C3%A1%2C%20quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20uma%20plataforma%20Go%20Viral." target="_blank" rel="noopener" data-pt="Quero algo parecido" data-en="I want something similar">Quero algo parecido</a></div>
+            <div class="actions"><a class="btn dark" id="projectSiteLink" href="https://www.realbrasilfoods.ie/" target="_blank" rel="noopener noreferrer" data-pt="Visitar loja online" data-en="Visit the online store">Visitar loja online</a><a class="btn" id="projectCta" href="https://wa.me/353877954824?text=Ol%C3%A1%2C%20quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20uma%20plataforma%20Go%20Viral." target="_blank" rel="noopener" data-pt="Quero algo parecido" data-en="I want something similar">Quero algo parecido</a></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="solucoes">
+    <section id="tecnologias" class="techSection" aria-labelledby="techTitle">
+      <div class="techHeader">
+        <p class="techKicker" data-pt="POR TRÁS DOS PROJETOS" data-en="BEHIND THE PROJECTS">POR TRÁS DOS PROJETOS</p>
+        <h2 id="techTitle" data-html-pt="Tecnologias que <span>constroem</span> soluções." data-html-en="Technology that <span>builds</span> solutions.">Tecnologias que <span>constroem</span> soluções.</h2>
+        <p data-pt="Ferramentas de desenvolvimento, infraestrutura, dados e comunicação utilizadas nos nossos projetos." data-en="Development, infrastructure, data and communication tools used across our projects.">Ferramentas de desenvolvimento, infraestrutura, dados e comunicação utilizadas nos nossos projetos.</p>
+      </div>
+      <div class="techList" aria-label="Tecnologias Go Viral">
+        <div class="techItem"><svg viewBox="0 0 24 24" aria-hidden="true" class="techLogo"><path fill="#0b0d0e" d="M.113 10.27A13.026 13.026 0 000 11.48h18.23c-.064-.125-.15-.237-.235-.347-3.117-4.027-4.793-3.677-7.19-3.78-.8-.034-1.34-.048-4.524-.048-1.704 0-3.555.005-5.358.01-.234.63-.459 1.24-.567 1.737h9.342v1.216H.113v.002zm18.26 2.426H.009c.02.326.05.645.094.961h16.955c.754 0 1.179-.429 1.315-.96zm-17.318 4.28s2.81 6.902 10.93 7.024c4.855 0 9.027-2.883 10.92-7.024H1.056zM11.988 0C7.5 0 3.593 2.466 1.531 6.108l4.75-.005v-.002c3.71 0 3.849.016 4.573.047l.448.016c1.563.052 3.485.22 4.996 1.364.82.621 2.007 1.99 2.712 2.965.654.902.842 1.94.396 2.934-.408.914-1.289 1.458-2.353 1.458H.391s.099.42.249.886h22.748A12.026 12.026 0 0024 12.005C24 5.377 18.621 0 11.988 0z"/></svg><strong>Railway</strong></div>
+        <div class="techItem"><svg viewBox="0 0 24 24" aria-hidden="true" class="techLogo"><path fill="#181717" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.87 10.91c.57.1.79-.25.79-.55v-2.14c-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.27-1.68-1.27-1.68-1.04-.72.08-.71.08-.71 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.67 1.25 3.32.95.1-.74.4-1.25.73-1.53-2.56-.29-5.25-1.28-5.25-5.69 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.97 10.97 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.73.8 1.18 1.83 1.18 3.08 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.05.78 2.12v3.17c0 .3.21.66.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg><strong>GitHub</strong></div>
+        <div class="techItem"><svg viewBox="0 0 64 64" aria-hidden="true" class="techLogo"><rect x="3" y="3" width="58" height="58" rx="4" fill="#f7df1e"/><text x="55" y="51" text-anchor="end" font-size="29" font-family="Arial,sans-serif" font-weight="900" fill="#141414">JS</text></svg><strong>JavaScript</strong></div>
+        <div class="techItem"><svg viewBox="0 0 64 64" aria-hidden="true" class="techLogo"><path fill="#e44d26" d="m7 4 5 49 20 7 20-7 5-49z"/><path fill="#f16529" d="M32 9h19l-4 40-15 5z"/><path fill="#fff" d="M17 15h31l-.6 7H25l.5 6h21l-1.8 17-12.7 4.5L19 45l-.8-9h7l.4 4.2 6.5 2.2 6.6-2.2.5-5.2H18.7z"/></svg><strong>HTML5</strong></div>
+        <div class="techItem"><svg viewBox="0 0 64 64" aria-hidden="true" class="techLogo"><path fill="#1673b6" d="m7 4 5 49 20 7 20-7 5-49z"/><path fill="#33a9dc" d="M32 9h19l-4 40-15 5z"/><path fill="#fff" d="M17 15h31l-.7 7-13.5 6h12.9l-2 17-12.7 4.5L19 45l-.8-8h7l.4 3.8 6.5 2.1 6.7-2.1.5-5.1H18.8l-.6-6.7 14.6-7H17.6z"/></svg><strong>CSS3</strong></div>
+        <div class="techItem"><svg viewBox="0 0 64 64" aria-hidden="true" class="techLogo"><path fill="#3776ab" d="M32 4c-14 0-14 5-14 11v8h15v3H12c-6 0-9 4-9 14s5 13 11 13h7V41c0-7 4-11 11-11h14c5 0 8-3 8-9V14c0-6-5-10-22-10z"/><circle cx="25" cy="12" r="2" fill="#fff"/><path fill="#ffd343" d="M32 60c14 0 14-5 14-11v-8H31v-3h21c6 0 9-4 9-14s-5-13-11-13h-7v12c0 7-4 11-11 11H18c-5 0-8 3-8 9v7c0 6 5 10 22 10z"/><circle cx="39" cy="52" r="2" fill="#fff"/></svg><strong>Python</strong></div>
+        <div class="techItem"><svg viewBox="0 0 64 64" aria-hidden="true" class="techLogo"><path fill="#5ca72c" d="m32 2 28 16v28L32 62 4 46V18z"/><text x="32" y="39" text-anchor="middle" fill="#fff" font-size="16" font-family="Arial,sans-serif" font-weight="800">NODE</text></svg><strong>Node.js</strong></div>
+        <div class="techItem"><svg viewBox="0 0 64 64" aria-hidden="true" class="techLogo"><path fill="none" stroke="#3448c5" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" d="M9 46a12 12 0 0 1-1-23 16 16 0 0 1 30-6 14 14 0 0 1 12 15 8 8 0 0 1-1 15H15z"/><path d="M23 38l9-10 13 11M32 28v15" fill="none" stroke="#3448c5" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>Cloudinary</strong></div>
+        <div class="techItem"><svg viewBox="0 0 64 64" aria-hidden="true" class="techLogo"><rect x="4" y="4" width="56" height="56" rx="11" fill="#151515"/><text x="32" y="45" font-family="Arial,sans-serif" font-size="40" text-anchor="middle" font-weight="900" fill="#fff">R</text></svg><strong>Resend</strong></div>
+      </div>
+    </section>
+
+
+
+    <section id="marketing" class="marketingSection" aria-labelledby="marketingTitle">
+      <div class="marketingIntro">
+        <p class="marketingKicker" data-pt="PUBLICIDADE E PRESENÇA DIGITAL" data-en="ADVERTISING AND DIGITAL PRESENCE">PUBLICIDADE E PRESENÇA DIGITAL</p>
+        <h2 id="marketingTitle" data-html-pt="Seu sistema pronto. Sua marca <span>em movimento.</span>" data-html-en="Your system is ready. Your brand <span>in motion.</span>">Seu sistema pronto. Sua marca <span>em movimento.</span></h2>
+        <p data-pt="A Go Viral também pode preparar a comunicação para apresentar seu site, produtos e serviços ao público certo." data-en="Go Viral can also prepare the communication that introduces your website, products and services to the right audience.">A Go Viral também pode preparar a comunicação para apresentar seu site, produtos e serviços ao público certo.</p>
+      </div>
+      <div class="marketingGrid">
+        <article class="marketingCard creativeCard">
+          <div class="marketingVisual creativeVisual" aria-hidden="true">
+            <div class="campaignExample snackbarExample"><div class="flyerHeader"><span class="flyerCategory" data-pt="LANCHONETE" data-en="SNACK BAR">LANCHONETE</span><strong data-pt="SABOR QUE CONQUISTA" data-en="TASTE TO LOVE">SABOR QUE CONQUISTA</strong></div><img src="assets/portfolio/promo-samples/snackbar.webp" alt="" loading="lazy" decoding="async"><span class="flyerCTA" data-pt="Ver menu" data-en="View menu">Ver menu</span></div>
+            <div class="campaignExample marketExample"><div class="flyerHeader"><span class="flyerCategory" data-pt="MERCADO" data-en="MARKET">MERCADO</span><strong data-pt="FRESCURA TODO O DIA" data-en="FRESH EVERY DAY">FRESCURA TODO O DIA</strong></div><img src="assets/portfolio/promo-samples/market.webp" alt="" loading="lazy" decoding="async"><span class="flyerCTA" data-pt="Ver seleção" data-en="View selection">Ver seleção</span></div>
+
+            <div class="miniCampaign promoFront brandExample"><div class="promoBrand"></div><span class="brandHeadline" data-pt="A TUA MARCA" data-en="YOUR BRAND">A TUA MARCA</span><span class="promoHeadline"></span><span class="promoText"></span><i></i></div>
+            <div class="campaignExample clothingExample"><div class="flyerHeader"><span class="flyerCategory" data-pt="LOJA DE ROUPA" data-en="CLOTHING SHOP">LOJA DE ROUPA</span><strong data-pt="A TUA MODA" data-en="YOUR STYLE">A TUA MODA</strong></div><img src="assets/portfolio/promo-samples/clothing.webp" alt="" loading="lazy" decoding="async"><span class="flyerCTA" data-pt="Descobre" data-en="Explore">Descobre</span></div>
+            <div class="campaignExample makeupExample"><div class="flyerHeader"><span class="flyerCategory" data-pt="MAQUILHAGEM" data-en="MAKEUP SHOP">MAQUILHAGEM</span><strong data-pt="BELEZA & COR" data-en="BEAUTY & COLOUR">BELEZA & COR</strong></div><img src="assets/portfolio/promo-samples/makeup.webp" alt="" loading="lazy" decoding="async"><span class="flyerCTA" data-pt="Descobre" data-en="Explore">Descobre</span></div>
+          </div>
+          <div class="marketingCardBody"><span class="marketingLabel" data-pt="DESIGN E CONTEÚDO" data-en="DESIGN & CONTENT">DESIGN E CONTEÚDO</span>
+          <h3 data-pt="Criação de materiais promocionais" data-en="Promotional creative">Criação de materiais promocionais</h3>
+          <p data-pt="Artes, carrosséis, conteúdos para redes sociais e anúncios para apresentar a sua marca, o seu site, os seus produtos ou serviços de forma profissional." data-en="Visual assets, carousels, social content and ads that present your brand, website, products or services professionally.">Artes, carrosséis, conteúdos para redes sociais e anúncios para apresentar a sua marca, o seu site, os seus produtos ou serviços de forma profissional.</p></div>
+        </article>
+        <article class="marketingCard seoCard">
+          <div class="marketingVisual platformVisual">
+            <div class="platformBadge" role="img" aria-label="Google Search"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285f4" d="M44.5 24.5c0-1.4-.1-2.7-.4-4H24v7.6h11.5c-.5 2.5-1.9 4.7-4 6.1v5h6.6c3.9-3.6 6.4-8.8 6.4-14.7z"/><path fill="#34a853" d="M24 45c5.6 0 10.3-1.9 13.7-5.2l-6.6-5.1c-1.8 1.2-4.2 2-7.1 2-5.4 0-10-3.7-11.6-8.6H5.6v5.3C9 40.2 15.9 45 24 45z"/><path fill="#fbbc05" d="M12.4 28.1a13 13 0 0 1 0-8.2v-5.3H5.6a20.6 20.6 0 0 0 0 18.8z"/><path fill="#ea4335" d="M24 11.3c3 0 5.8 1.1 8 3.1l6-6C34.4 5 29.7 3 24 3 15.9 3 9 7.8 5.6 14.6l6.8 5.3c1.6-5 6.2-8.6 11.6-8.6z"/></svg></div>
+            <div class="platformBadge" role="img" aria-label="Google Maps"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3a16 16 0 0 0-16 16c0 11 16 26 16 26s16-15 16-26A16 16 0 0 0 24 3z" fill="#34a853"/><path d="M24 3A16 16 0 0 0 8 19c0 4.4 2.5 9.6 5.6 13.8L33.8 6.3A16 16 0 0 0 24 3z" fill="#4285f4"/><path d="M24 45S40 30 40 19a16 16 0 0 0-6.3-12.7L16.2 29.4z" fill="#fbbc05"/><path d="M12 8.8A16 16 0 0 0 8 19c0 4.1 2 8.7 5.6 13.8l10.6-14z" fill="#ea4335"/><circle cx="24" cy="19" r="6.6" fill="#fff"/></svg></div>
+            <div class="platformBadge searchBadge" role="img" aria-label="Pesquisa local / Local search"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="21" cy="21" r="13" stroke="#08765c" stroke-width="3.7"/><path d="m30.5 30.5 10 10M14 21h14M21 14v14" stroke="#08765c" stroke-linecap="round" stroke-width="3.7"/></svg></div>
+          </div>
+          <div class="marketingCardBody"><span class="marketingLabel" data-pt="PRESENÇA DIGITAL" data-en="DIGITAL PRESENCE">PRESENÇA DIGITAL</span>
+          <h3 data-pt="SEO e pesquisa local" data-en="SEO and local search">SEO e pesquisa local</h3>
+          <p data-pt="Estrutura do site, conteúdo e otimizações on-page para facilitar a indexação no Google e melhorar a presença nas pesquisas relevantes da sua região." data-en="Website structure, content and on-page optimisation to support Google indexing and visibility in relevant local searches.">Estrutura do site, conteúdo e otimizações on-page para facilitar a indexação no Google e melhorar a presença nas pesquisas relevantes da sua região.</p></div>
+        </article>
+        <article class="marketingCard socialCard">
+          <div class="marketingVisual platformVisual">
+            <div class="platformBadge" role="img" aria-label="Instagram"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="instagramMarketing" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#ffcc59"/><stop offset=".33" stop-color="#f84b43"/><stop offset=".7" stop-color="#c5299c"/><stop offset="1" stop-color="#5547cb"/></linearGradient></defs><rect x="3" y="3" width="42" height="42" rx="12" fill="url(#instagramMarketing)"/><rect x="11" y="11" width="26" height="26" rx="8" fill="none" stroke="#fff" stroke-width="2.8"/><circle cx="24" cy="24" r="6.7" fill="none" stroke="#fff" stroke-width="2.8"/><circle cx="32.4" cy="15.8" r="2" fill="#fff"/></svg></div>
+            <div class="platformBadge" role="img" aria-label="Facebook"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#0866ff"/><path fill="#fff" d="M27 43V29h5l.8-6.5H27v-4c0-1.8.6-3.1 3.2-3.1h3.1V9.7c-.5-.1-2.6-.3-4.6-.3-4.8 0-8 2.7-8 8v5.1h-5.5V29h5.5v14z"/></svg></div>
+            <div class="platformBadge" role="img" aria-label="Meta"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 25c-4-6-7-12-13-12-6.2 0-8.7 8-8.7 14.3 0 5 2.9 8 6.5 8 6.8 0 11.1-11.6 15.2-16.6 4.9-5.9 9.3-7.1 13.1-3.2 4.4 4.5 6.2 15 2 18.5-4.5 3.8-9.2-3-15.1-9z" stroke="#0866ff" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          </div>
+          <div class="marketingCardBody"><span class="marketingLabel" data-pt="CAMPANHAS NAS REDES" data-en="SOCIAL CAMPAIGNS">CAMPANHAS NAS REDES</span>
+          <h3 data-pt="Anúncios no Instagram e Facebook" data-en="Instagram and Facebook ads">Anúncios no Instagram e Facebook</h3>
+          <p data-pt="Planeamento de campanhas por objetivo, região, público e interesses relevantes, com criativos alinhados ao seu negócio e acompanhamento de resultados." data-en="Campaign planning by objective, region, relevant audiences and interests, with creatives aligned to your business and performance monitoring.">Planeamento de campanhas por objetivo, região, público e interesses relevantes, com criativos alinhados ao seu negócio e acompanhamento de resultados.</p></div>
+        </article>
+        <article class="marketingCard googleAdsCard">
+          <div class="marketingVisual platformVisual">
+            <div class="platformBadge googleAdsBadge" role="img" aria-label="Google Ads"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M30.5 7a8 8 0 0 1 10.9 3l11 19.3-13.9 8L27.5 18a8 8 0 0 1 3-11z" fill="#4285f4" transform="translate(-8 0)"/><path d="M9 34.6 23.5 10a8 8 0 0 1 13.8 8L22.7 42.6z" fill="#fbbc04"/><circle cx="15.7" cy="38.2" r="8" fill="#34a853"/></svg></div>
+            <div class="platformBadge searchBadge" role="img" aria-label="Anúncios de pesquisa / Search advertising"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="7" width="36" height="34" rx="5" stroke="#2854c2" stroke-width="3"/><path d="M12 18h14M12 25h23M12 32h18" stroke="#2854c2" stroke-width="3" stroke-linecap="round"/><rect x="31" y="12" width="5" height="7" rx="2" fill="#34a853"/></svg></div>
+          </div>
+          <div class="marketingCardBody"><span class="marketingLabel" data-pt="TRÁFEGO DE PESQUISA" data-en="SEARCH ADVERTISING">TRÁFEGO DE PESQUISA</span>
+          <h3 data-pt="Google Ads" data-en="Google Ads">Google Ads</h3>
+          <p data-pt="Campanhas de pesquisa para apresentar os seus serviços quando pessoas procuram soluções semelhantes no Google, com páginas de destino e acompanhamento de desempenho." data-en="Search campaigns to present your services when people look for similar solutions on Google, with landing pages and performance monitoring.">Campanhas de pesquisa para apresentar os seus serviços quando pessoas procuram soluções semelhantes no Google, com páginas de destino e acompanhamento de desempenho.</p></div>
+        </article>
+      </div>
+      <div class="marketingAction">
+        <p class="marketingTagline" data-pt="Viralizar não é sorte, é estratégia." data-en="Going viral is not luck, it is strategy.">Viralizar não é sorte, é estratégia.</p>
+        <a class="btn" href="https://wa.me/353877954824?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20proposta%20de%20divulga%C3%A7%C3%A3o%20com%20a%20Go%20Viral." target="_blank" rel="noopener" data-pt="Solicitar proposta de publicidade" data-en="Request a marketing proposal">Solicitar proposta de publicidade</a>
+      </div>
+    </section>
+
+    <section id="servicos-publicidade" class="serviceGallery" aria-labelledby="serviceTitle">
       <div class="sectionHead">
-        <h2>Soluções <span class="red">Go Viral</span></h2>
-        <p>Desenvolvimento completo de plataformas, automações e sistemas para diferentes modelos de negócio.</p>
+        <h2 id="serviceTitle" data-html-pt="Conheça os nossos <span class='red'>serviços</span>" data-html-en="Explore our <span class='red'>services</span>">Conheça os nossos <span class="red">serviços</span></h2>
+        <p data-pt="Descubra soluções digitais para o seu negócio. Deslize os cartões e fale diretamente connosco sobre o serviço de que precisa." data-en="Discover digital solutions for your business. Swipe through the cards and contact us directly about the service you need.">Descubra soluções digitais para o seu negócio. Deslize os cartões e fale diretamente connosco sobre o serviço de que precisa.</p>
       </div>
-      <div class="solutionGrid">
-        <article class="solutionItem"><div class="icon">A</div><h3>Go Viral Auto</h3><p>Vitrine profissional para carros e motos, estoque organizado, detalhes dos veículos e contato direto com compradores.</p></article>
-        <article class="solutionItem"><div class="icon">AG</div><h3>Go Viral Agenda</h3><p>Agendamentos e gestão para barbeiros, tatuadores, salões, estética e profissionais autônomos.</p></article>
-        <article class="solutionItem"><div class="icon">S</div><h3>Go Viral Shop</h3><p>E-commerce com catálogo, pedidos, pagamentos, estoque e painel administrativo.</p></article>
-        <article class="solutionItem"><div class="icon">E</div><h3>Go Viral Events</h3><p>Cadastros de expositores e artistas, mapa, pagamentos, logística e administração de eventos.</p></article>
-        <article class="solutionItem"><div class="icon">DM</div><h3>Automação Instagram</h3><p>Comentários e palavras-chave que iniciam conversas e fluxos automáticos no Direct.</p></article>
-        <article class="solutionItem"><div class="icon">{ }</div><h3>Sistemas personalizados</h3><p>Logística, marketplaces, painéis e software desenvolvido conforme a operação de cada empresa.</p></article>
+      <div class="serviceShell">
+        <button class="serviceRailControl servicePrev" type="button" aria-label="Serviços anteriores">‹</button>
+        <div class="serviceRail" id="serviceRail" aria-label="Serviços Go Viral" tabindex="0">
+          <article class="serviceCard" data-service-pt="desenvolvimento de website" data-service-en="website development">
+            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solution"></div>
+            <h3><span data-pt="Website desenvolvido" data-en="Websites built">Website desenvolvido</span><span class="serviceColor" data-pt="à medida" data-en="for your business">à medida</span></h3>
+            <p class="serviceLead" data-pt="Desenvolvimento personalizado em código" data-en="Custom-coded web development">Desenvolvimento personalizado em código</p>
+            <span class="serviceLine" aria-hidden="true"></span>
+            <div class="serviceCopy"><span data-pt="Criamos o seu website de raiz, com uma estrutura adaptada ao seu negócio e acompanhamento profissional." data-en="We build your website from the ground up around your business, with professional guidance.">Criamos o seu website de raiz, com uma estrutura adaptada ao seu negócio e acompanhamento profissional.</span><strong data-pt="Loja online · Portefólio · Site institucional" data-en="Online shop · Portfolio · Company website">Loja online · Portefólio · Site institucional</strong></div>
+            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20desenvolvimento%20de%20website%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Peça um orçamento" data-en="Request a quote">Peça um orçamento</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <p class="serviceSite"><a href="https://matheus-caetano.com/">matheus-caetano.com</a> · <a class="serviceSocial" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener noreferrer">@goviral.ie</a></p>
+          </article>
+          <article class="serviceCard" data-service-pt="desenvolvimento de aplicativos à medida" data-service-en="custom app development">
+            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solution"></div>
+            <h3><span data-pt="Desenvolvimento" data-en="Custom app">Desenvolvimento</span><span class="serviceColor" data-pt="de aplicativos" data-en="development">de aplicativos</span></h3>
+            <p class="serviceLead" data-pt="Apps à medida para o seu negócio" data-en="Apps designed around your business">Apps à medida para o seu negócio</p>
+            <span class="serviceLine" aria-hidden="true"></span>
+            <div class="serviceCopy"><span data-pt="Desenvolvemos aplicações personalizadas, com experiências adaptadas ao telemóvel e integrações relevantes para a sua operação." data-en="We develop custom applications with mobile-friendly experiences and integrations tailored to your operations.">Desenvolvemos aplicações personalizadas, com experiências adaptadas ao telemóvel e integrações relevantes para a sua operação.</span><strong data-pt="Apps móveis · PWA · Integrações" data-en="Mobile apps · PWA · Integrations">Apps móveis · PWA · Integrações</strong></div>
+            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20desenvolvimento%20de%20aplicativos%20%C3%A0%20medida%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Desenvolva a sua app" data-en="Build your app">Desenvolva a sua app</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <p class="serviceSite"><a href="https://matheus-caetano.com/">matheus-caetano.com</a> · <a class="serviceSocial" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener noreferrer">@goviral.ie</a></p>
+          </article>
+          <article class="serviceCard" data-service-pt="tráfego pago" data-service-en="paid advertising">
+            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solution"></div>
+            <h3><span data-pt="Tráfego" data-en="Paid">Tráfego</span><span class="serviceColor" data-pt="pago" data-en="advertising">pago</span></h3>
+            <p class="serviceLead" data-pt="Mostre o seu negócio ao público certo" data-en="Reach the right audience">Mostre o seu negócio ao público certo</p>
+            <span class="serviceLine" aria-hidden="true"></span>
+            <div class="serviceCopy"><span data-pt="Planeamento de anúncios no Google, Instagram e Facebook, com segmentação por região e interesses." data-en="Campaign planning for Google, Instagram and Facebook, targeted by location and interests.">Planeamento de anúncios no Google, Instagram e Facebook, com segmentação por região e interesses.</span><strong data-pt="Estratégia · Campanha · Análise" data-en="Strategy · Campaigns · Analysis">Estratégia · Campanha · Análise</strong></div>
+            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20tr%C3%A1fego%20pago%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Planeie a sua campanha" data-en="Plan your campaign">Planeie a sua campanha</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <p class="serviceSite"><a href="https://matheus-caetano.com/">matheus-caetano.com</a> · <a class="serviceSocial" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener noreferrer">@goviral.ie</a></p>
+          </article>
+          <article class="serviceCard" data-service-pt="configuração de dispositivos" data-service-en="device setup">
+            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solution"></div>
+            <h3><span data-pt="Computador ou" data-en="Computer or">Computador ou</span><span class="serviceColor" data-pt="telemóvel lento?" data-en="phone running slow?">telemóvel lento?</span></h3>
+            <p class="serviceLead" data-pt="Mais praticidade no dia a dia" data-en="Make everyday technology easier">Mais praticidade no dia a dia</p>
+            <span class="serviceLine" aria-hidden="true"></span>
+            <div class="serviceCopy"><span data-pt="Formatação, configuração e organização de computadores, portáteis e telemóveis." data-en="Formatting, setup and organisation of computers, laptops and mobile devices.">Formatação, configuração e organização de computadores, portáteis e telemóveis.</span><strong data-pt="Configuração · Sistema · Desempenho" data-en="Setup · System · Performance">Configuração · Sistema · Desempenho</strong></div>
+            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20configura%C3%A7%C3%A3o%20de%20dispositivos%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Fale com a Go Viral" data-en="Talk to Go Viral">Fale com a Go Viral</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <p class="serviceSite"><a href="https://matheus-caetano.com/">matheus-caetano.com</a> · <a class="serviceSocial" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener noreferrer">@goviral.ie</a></p>
+          </article>
+          <article class="serviceCard" data-service-pt="nuvem própria" data-service-en="a private cloud">
+            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solution"></div>
+            <h3><span data-pt="A sua própria" data-en="Your own">A sua própria</span><span class="serviceColor" data-pt="nuvem" data-en="cloud">nuvem</span></h3>
+            <p class="serviceLead" data-pt="Os seus ficheiros. Mais controlo." data-en="Your files. More control.">Os seus ficheiros. Mais controlo.</p>
+            <span class="serviceLine" aria-hidden="true"></span>
+            <div class="serviceCopy"><span data-pt="Configure armazenamento privado para fotografias, vídeos e documentos, com acesso pelos seus dispositivos." data-en="Set up private storage for photos, videos and documents, accessible from your devices.">Configure armazenamento privado para fotografias, vídeos e documentos, com acesso pelos seus dispositivos.</span><strong data-pt="Telemóvel · Computador · Tablet" data-en="Mobile · Computer · Tablet">Telemóvel · Computador · Tablet</strong></div>
+            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20nuvem%20pr%C3%B3pria%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Conheça a sua nuvem" data-en="Explore your private cloud">Conheça a sua nuvem</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <p class="serviceSite"><a href="https://matheus-caetano.com/">matheus-caetano.com</a> · <a class="serviceSocial" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener noreferrer">@goviral.ie</a></p>
+          </article>
+          <article class="serviceCard" data-service-pt="design e criação visual" data-service-en="design and visual creation">
+            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solution"></div>
+            <h3><span data-pt="A sua marca" data-en="Make your">A sua marca</span><span class="serviceColor" data-pt="merece destaque" data-en="brand stand out">merece destaque</span></h3>
+            <p class="serviceLead" data-pt="Design e criação visual" data-en="Design and visual creation">Design e criação visual</p>
+            <span class="serviceLine" aria-hidden="true"></span>
+            <div class="serviceCopy"><span data-pt="Criamos materiais de comunicação pensados para apresentar o seu negócio de forma profissional." data-en="We create visual materials that present your business professionally.">Criamos materiais de comunicação pensados para apresentar o seu negócio de forma profissional.</span><strong data-pt="Publicações · Anúncios · Logótipos · Identidade" data-en="Posts · Ads · Logos · Brand identity">Publicações · Anúncios · Logótipos · Identidade</strong></div>
+            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20design%20e%20cria%C3%A7%C3%A3o%20visual%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Crie com a Go Viral" data-en="Create with Go Viral">Crie com a Go Viral</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <p class="serviceSite"><a href="https://matheus-caetano.com/">matheus-caetano.com</a> · <a class="serviceSocial" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener noreferrer">@goviral.ie</a></p>
+          </article>
+          <article class="serviceCard" data-service-pt="avaliação defensiva de exposição digital" data-service-en="a defensive digital exposure review">
+            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solution"></div>
+            <h3><span data-pt="Conheça a sua" data-en="Understand your">Conheça a sua</span><span class="serviceColor" data-pt="exposição digital" data-en="digital exposure">exposição digital</span></h3>
+            <p class="serviceLead" data-pt="OSINT · Análise defensiva de presença digital" data-en="OSINT · Defensive digital exposure review">OSINT · Análise defensiva de presença digital</p>
+            <span class="serviceLine" aria-hidden="true"></span>
+            <div class="serviceCopy"><span data-pt="Análise autorizada das informações públicas da sua própria organização e recomendações para reduzir a exposição." data-en="Authorised review of your own organisation’s public information, with recommendations to reduce exposure.">Análise autorizada das informações públicas da sua própria organização e recomendações para reduzir a exposição.</span><strong data-pt="Relatório · Riscos · Recomendações" data-en="Report · Risks · Recommendations">Relatório · Riscos · Recomendações</strong></div>
+            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20avalia%C3%A7%C3%A3o%20defensiva%20de%20exposi%C3%A7%C3%A3o%20digital%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Conheça a sua exposição" data-en="Review your exposure">Conheça a sua exposição</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <p class="serviceSite"><a href="https://matheus-caetano.com/">matheus-caetano.com</a> · <a class="serviceSocial" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener noreferrer">@goviral.ie</a></p>
+          </article>
+          <article class="serviceCard" data-service-pt="avaliação de segurança autorizada" data-service-en="an authorised security assessment">
+            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solution"></div>
+            <h3><span data-pt="Segurança" data-en="Improve your">Segurança</span><span class="serviceColor" data-pt="das aplicações" data-en="application security">das aplicações</span></h3>
+            <p class="serviceLead" data-pt="Avaliação de segurança autorizada" data-en="Authorised security assessment">Avaliação de segurança autorizada</p>
+            <span class="serviceLine" aria-hidden="true"></span>
+            <div class="serviceCopy"><span data-pt="Avaliação defensiva de sites, aplicações e APIs, com âmbito previamente acordado e recomendações de correção." data-en="Defensive assessment of websites, applications and APIs, with agreed scope and remediation recommendations.">Avaliação defensiva de sites, aplicações e APIs, com âmbito previamente acordado e recomendações de correção.</span><strong data-pt="Âmbito autorizado · Relatório técnico" data-en="Authorised scope · Technical report">Âmbito autorizado · Relatório técnico</strong></div>
+            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20avalia%C3%A7%C3%A3o%20de%20seguran%C3%A7a%20autorizada%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Solicite uma avaliação" data-en="Request an assessment">Solicite uma avaliação</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <p class="serviceSite"><a href="https://matheus-caetano.com/">matheus-caetano.com</a> · <a class="serviceSocial" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener noreferrer">@goviral.ie</a></p>
+          </article>
+          <article class="serviceCard" data-service-pt="diagnóstico de sistemas" data-service-en="system diagnostics">
+            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solution"></div>
+            <h3><span data-pt="O seu sistema" data-en="Is your system">O seu sistema</span><span class="serviceColor" data-pt="deu problemas?" data-en="having issues?">deu problemas?</span></h3>
+            <p class="serviceLead" data-pt="Descubra o que precisa de atenção" data-en="Find out what needs attention">Descubra o que precisa de atenção</p>
+            <span class="serviceLine" aria-hidden="true"></span>
+            <div class="serviceCopy"><span data-pt="Diagnóstico de aplicações e integrações, análise de registos e configurações para orientar a correção." data-en="Application and integration diagnostics, with log and configuration reviews to guide fixes.">Diagnóstico de aplicações e integrações, análise de registos e configurações para orientar a correção.</span><strong data-pt="Registos · Código · Recomendações" data-en="Logs · Code · Recommendations">Registos · Código · Recomendações</strong></div>
+            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20diagn%C3%B3stico%20de%20sistemas%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Solicite um diagnóstico" data-en="Request diagnostics">Solicite um diagnóstico</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <p class="serviceSite"><a href="https://matheus-caetano.com/">matheus-caetano.com</a> · <a class="serviceSocial" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener noreferrer">@goviral.ie</a></p>
+          </article>
+        </div>
+        <button class="serviceRailControl serviceNext" type="button" aria-label="Próximos serviços">›</button>
       </div>
+      <p class="serviceHint" data-pt="Deslize para explorar ou use as setas. Os botões abrem uma conversa no WhatsApp." data-en="Swipe to explore or use the arrows. Each button opens a WhatsApp conversation.">Deslize para explorar ou use as setas. Os botões abrem uma conversa no WhatsApp.</p>
     </section>
 
     <section id="processo">
@@ -265,22 +1030,23 @@
         <p>Um processo claro desde a primeira conversa até a entrega da solução.</p>
       </div>
       <div class="steps">
-        <div class="step">Você apresenta seu negócio, sua necessidade e o objetivo.</div>
-        <div class="step">A Go Viral demonstra a solução adequada ou desenha um projeto personalizado.</div>
-        <div class="step">Escopo, prazo e investimento são definidos antes do desenvolvimento.</div>
-        <div class="step">O sistema é entregue com orientação para sua equipe começar a usar.</div>
+        <article class="step"><div class="stepTop"><span class="stepNum" aria-hidden="true">01</span><svg class="stepIcon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9h24a5 5 0 0 1 5 5v12a5 5 0 0 1-5 5H19l-8 6v-6H7a5 5 0 0 1-5-5V14a5 5 0 0 1 5-5z"/><path d="M11 20h16M11 25h10"/></svg></div><h3 data-pt="Descoberta" data-en="Discovery">Descoberta</h3><p class="stepText">Você apresenta seu negócio, sua necessidade e o objetivo.</p></article>
+        <article class="step"><div class="stepTop"><span class="stepNum" aria-hidden="true">02</span><svg class="stepIcon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="6" width="34" height="26" rx="3"/><path d="M5 12h34M15 38h14M22 32v6M12 19h8M12 24h13M30 17v10"/></svg></div><h3 data-pt="Demonstração" data-en="Demonstration">Demonstração</h3><p class="stepText">A Go Viral demonstra a solução adequada ou desenha um projeto personalizado.</p></article>
+        <article class="step"><div class="stepTop"><span class="stepNum" aria-hidden="true">03</span><svg class="stepIcon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="8" width="30" height="34" rx="4"/><path d="M16 5v7M29 5v7M13 18h18M13 25l3 3 6-6M26 27h5M13 35h18"/></svg></div><h3 data-pt="Planeamento" data-en="Planning">Planeamento</h3><p class="stepText">Escopo, prazo e investimento são definidos antes do desenvolvimento.</p></article>
+        <article class="step"><div class="stepTop"><span class="stepNum" aria-hidden="true">04</span><svg class="stepIcon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 5 16 9v13l-16 13-16-13V14zM6 14l16 9 16-9M22 23v17M14 9l16 9"/><path d="m27 32 3 3 6-6"/></svg></div><h3 data-pt="Entrega" data-en="Delivery">Entrega</h3><p class="stepText">O sistema é entregue com orientação para sua equipe começar a usar.</p></article>
       </div>
     </section>
 
     <section id="pt">
       <div class="sectionHead">
-        <h2>Planos em <span class="red">Português</span></h2>
+        <h2>Níveis de <span class="red">projeto</span></h2>
         <p>Escolha o nível certo para a fase do seu negócio: começar, organizar ou automatizar.</p>
       </div>
       <div class="cards">
         <article class="card">
+          <span class="tag">ESSENCIAL</span>
           <div class="for">Ideal para quem quer</div>
-          <h3>Basic</h3>
+          <span class="planIcon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m7 12 4-7h26l4 7v4c0 4-3 6-6 6s-5-2-5-5c0 3-3 5-6 5s-6-2-6-5c0 3-2 5-5 5s-6-2-6-6zM10 22v17h28V22M20 39V28h9v11"/></svg></span><h3>Basic</h3>
           <div class="big"><span>Começar</span><br>a vender online</div>
           <ul>
             <li><span class="tick"></span>Loja online profissional</li>
@@ -289,13 +1055,13 @@
             <li><span class="tick"></span>Painel administrativo</li>
             <li><span class="tick"></span>Checkout básico</li>
           </ul>
-          <div class="price"><small>VALOR DE DESENVOLVIMENTO</small><span class="priceOld">R$ 5.000</span><span class="launchTag">Condição de lançamento</span><strong>R$ 2.000</strong><small>MENSALIDADE • R$ 250/mês</small></div>
-          <a class="btn" href="https://wa.me/353877954824?text=Ol%C3%A1%2C%20quero%20contratar%20o%20plano%20Basic%20Go%20Viral." target="_blank" rel="noopener">Contratar Basic</a>
+
+          <a class="btn" href="https://wa.me/353877954824?text=Ol%C3%A1%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%20o%20plano%20Basic%20Go%20Viral." target="_blank" rel="noopener">Solicitar proposta Basic</a>
         </article>
         <article class="card featured">
           <span class="tag">MAIS VENDIDO</span>
           <div class="for">Ideal para quem quer</div>
-          <h3>Elite</h3>
+          <span class="planIcon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="7" width="36" height="34" rx="5"/><path d="M6 14h36M12 22v12h23M17 30l6-6 5 3 7-8M31 19h4v4"/><circle cx="12" cy="10.5" r="1" fill="currentColor" stroke="none"/><circle cx="17" cy="10.5" r="1" fill="currentColor" stroke="none"/></svg></span><h3>Elite</h3>
           <div class="big">Organizar<br>e escalar vendas</div>
           <ul>
             <li><span class="tick"></span>Tudo do Basic</li>
@@ -305,13 +1071,13 @@
             <li><span class="tick"></span>Controle de estoque</li>
             <li><span class="tick"></span>E-mails automáticos</li>
           </ul>
-          <div class="price"><small>SETUP</small><strong>R$ 45.000</strong><small>MENSALIDADE • R$ 3.000/mês</small></div>
-          <a class="btn white" href="https://wa.me/353877954824?text=Ol%C3%A1%2C%20quero%20contratar%20o%20plano%20Elite%20Go%20Viral." target="_blank" rel="noopener">Contratar Elite</a>
+
+          <a class="btn white" href="https://wa.me/353877954824?text=Ol%C3%A1%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%20o%20plano%20Elite%20Go%20Viral." target="_blank" rel="noopener">Solicitar proposta Elite</a>
         </article>
         <article class="card black">
           <span class="tag">MAIS COMPLETO</span>
           <div class="for">Ideal para quem quer</div>
-          <h3>Pro</h3>
+          <span class="planIcon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 9 7 9-13 9 13 9-7-5 22H11zM15 41h18"/><circle cx="6" cy="12" r="2.4" fill="currentColor" stroke="none"/><circle cx="24" cy="6" r="2.4" fill="currentColor" stroke="none"/><circle cx="42" cy="12" r="2.4" fill="currentColor" stroke="none"/><path d="m24 23 3 4-3 4-3-4z"/></svg></span><h3>Pro</h3>
           <div class="big"><span>Automatizar</span><br>e fidelizar clientes</div>
           <ul>
             <li><span class="tick"></span>Tudo do Elite</li>
@@ -321,8 +1087,8 @@
             <li><span class="tick"></span>Roleta, pontos e níveis</li>
             <li><span class="tick"></span>Avaliações de produtos</li>
           </ul>
-          <div class="price"><small>SETUP</small><strong>R$ 90.000</strong><small>MENSALIDADE • R$ 5.000/mês</small></div>
-          <a class="btn" href="https://wa.me/353877954824?text=Ol%C3%A1%2C%20quero%20contratar%20o%20plano%20Pro%20Go%20Viral." target="_blank" rel="noopener">Contratar Pro</a>
+
+          <a class="btn" href="https://wa.me/353877954824?text=Ol%C3%A1%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%20o%20plano%20Pro%20Go%20Viral." target="_blank" rel="noopener">Solicitar proposta Pro</a>
         </article>
       </div>
     </section>
@@ -356,28 +1122,17 @@
       </div>
     </section>
 
-    <section>
-      <div class="split">
-        <div class="box">
-          <h3 data-pt="Por que isso vende mais?" data-en="Why can this increase sales?">Por que isso vende mais?</h3>
-          <p data-pt="Quando o cliente entra em uma loja bonita, rápida e organizada, ele sente mais confiança. Quando o pedido é claro, o pagamento é simples e a comunicação é automática, a chance de compra aumenta." data-en="A fast, organised and professional store builds confidence. Clear orders, simple payment and automated communication create a better path to purchase.">Quando o cliente entra em uma loja bonita, rápida e organizada, ele sente mais confiança. Quando o pedido é claro, o pagamento é simples e a comunicação é automática, a chance de compra aumenta.</p>
-        </div>
-        <div class="box">
-          <h3 data-pt="Por que custa mais?" data-en="Why do advanced plans cost more?">Por que custa mais?</h3>
-          <p data-pt="Porque cada plano adiciona mais partes trabalhando sozinhas: pedidos, estoque, cliente, login, bônus e recompra. Quanto mais o sistema trabalha pela empresa, mais valor ele entrega." data-en="Each level adds more connected operations: orders, inventory, customer accounts, login, rewards and repeat purchases. More automation means more business value.">Porque cada plano adiciona mais partes trabalhando sozinhas: pedidos, estoque, cliente, login, bônus e recompra. Quanto mais o sistema trabalha pela empresa, mais valor ele entrega.</p>
-        </div>
-      </div>
-    </section>
+
 
     <section id="en" hidden>
       <div class="sectionHead">
-        <h2>Plans in <span class="red">English</span></h2>
+        <h2>Project <span class="red">tiers</span></h2>
         <p>Clear, simple language for businesses that want a professional online sales system.</p>
       </div>
       <div class="cards">
-        <article class="card"><div class="for">Ideal for those who want to</div><h3>Basic</h3><div class="big"><span>Get started</span><br>selling online</div><ul><li><span class="tick"></span>Professional online store</li><li><span class="tick"></span>Mobile responsive design</li><li><span class="tick"></span>Products and categories</li><li><span class="tick"></span>Admin dashboard</li></ul><div class="price"><small>SETUP</small><strong>€650</strong><small>MONTHLY • €100/month + €10 domain fee</small></div><a class="btn" href="https://wa.me/353877954824?text=Hi%2C%20I%20want%20to%20hire%20the%20Go%20Viral%20Basic%20plan." target="_blank" rel="noopener">Hire Basic</a></article>
-        <article class="card featured"><span class="tag">MOST POPULAR</span><div class="for">Ideal for those who want to</div><h3>Elite</h3><div class="big">Organize<br>and manage sales</div><ul><li><span class="tick"></span>Everything in Basic</li><li><span class="tick"></span>Complete payment checkout</li><li><span class="tick"></span>Secure order calculation</li><li><span class="tick"></span>Order panel and inventory</li></ul><div class="price"><small>SETUP</small><strong>€4,500</strong><small>MONTHLY • €250/month + €10 domain fee</small></div><a class="btn white" href="https://wa.me/353877954824?text=Hi%2C%20I%20want%20to%20hire%20the%20Go%20Viral%20Elite%20plan." target="_blank" rel="noopener">Hire Elite</a></article>
-        <article class="card black"><span class="tag">MOST COMPLETE</span><div class="for">Ideal for those who want to</div><h3>Pro</h3><div class="big"><span>Automate</span><br>and build loyalty</div><ul><li><span class="tick"></span>Everything in Elite</li><li><span class="tick"></span>Customer accounts and profile</li><li><span class="tick"></span>Saved cart and wishlist</li><li><span class="tick"></span>Bonus wheel, points and reviews</li></ul><div class="price"><small>SETUP</small><strong>€12,000</strong><small>MONTHLY • €600/month + €10 domain fee</small></div><a class="btn" href="https://wa.me/353877954824?text=Hi%2C%20I%20want%20to%20hire%20the%20Go%20Viral%20Pro%20plan." target="_blank" rel="noopener">Hire Pro</a></article>
+        <article class="card"><span class="tag">ESSENTIAL</span><div class="for">Ideal for those who want to</div><span class="planIcon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m7 12 4-7h26l4 7v4c0 4-3 6-6 6s-5-2-5-5c0 3-3 5-6 5s-6-2-6-5c0 3-2 5-5 5s-6-2-6-6zM10 22v17h28V22M20 39V28h9v11"/></svg></span><h3>Basic</h3><div class="big"><span>Get started</span><br>selling online</div><ul><li><span class="tick"></span>Professional online store</li><li><span class="tick"></span>Mobile responsive design</li><li><span class="tick"></span>Products and categories</li><li><span class="tick"></span>Admin dashboard</li></ul><a class="btn" href="https://wa.me/353877954824?text=Hi%2C%20I%20would%20like%20a%20quote%20for%20the%20Go%20Viral%20Basic%20plan." target="_blank" rel="noopener">Request a Basic quote</a></article>
+        <article class="card featured"><span class="tag">MOST POPULAR</span><div class="for">Ideal for those who want to</div><span class="planIcon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="7" width="36" height="34" rx="5"/><path d="M6 14h36M12 22v12h23M17 30l6-6 5 3 7-8M31 19h4v4"/><circle cx="12" cy="10.5" r="1" fill="currentColor" stroke="none"/><circle cx="17" cy="10.5" r="1" fill="currentColor" stroke="none"/></svg></span><h3>Elite</h3><div class="big">Organize<br>and manage sales</div><ul><li><span class="tick"></span>Everything in Basic</li><li><span class="tick"></span>Complete payment checkout</li><li><span class="tick"></span>Secure order calculation</li><li><span class="tick"></span>Order panel and inventory</li></ul><a class="btn white" href="https://wa.me/353877954824?text=Hi%2C%20I%20would%20like%20a%20quote%20for%20the%20Go%20Viral%20Elite%20plan." target="_blank" rel="noopener">Request an Elite quote</a></article>
+        <article class="card black"><span class="tag">MOST COMPLETE</span><div class="for">Ideal for those who want to</div><span class="planIcon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 9 7 9-13 9 13 9-7-5 22H11zM15 41h18"/><circle cx="6" cy="12" r="2.4" fill="currentColor" stroke="none"/><circle cx="24" cy="6" r="2.4" fill="currentColor" stroke="none"/><circle cx="42" cy="12" r="2.4" fill="currentColor" stroke="none"/><path d="m24 23 3 4-3 4-3-4z"/></svg></span><h3>Pro</h3><div class="big"><span>Automate</span><br>and build loyalty</div><ul><li><span class="tick"></span>Everything in Elite</li><li><span class="tick"></span>Customer accounts and profile</li><li><span class="tick"></span>Saved cart and wishlist</li><li><span class="tick"></span>Bonus wheel, points and reviews</li></ul><a class="btn" href="https://wa.me/353877954824?text=Hi%2C%20I%20would%20like%20a%20quote%20for%20the%20Go%20Viral%20Pro%20plan." target="_blank" rel="noopener">Request a Pro quote</a></article>
       </div>
     </section>
 
@@ -410,29 +1165,83 @@
       </div>
     </section>
 
+    <section id="tier-opportunity" class="tierOpportunity" aria-labelledby="tierOpportunityTitle">
+      <div class="storyTerminal" id="storyTerminal">
+        <header class="terminalChrome">
+          <div class="terminalDots" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h3 id="tierOpportunityTitle" data-pt="A nossa história" data-en="Our story">A nossa história</h3>
+          <span class="terminalWindow" aria-hidden="true">&gt;_</span>
+        </header>
+        <div class="terminalContent">
+          <span class="terminalPrompt" aria-hidden="true">&gt;</span>
+          <div class="terminalCopy">
+            <p id="terminalFullText" class="terminalFullText" data-pt="Temos o plano Basic com o intuito de incentivar comerciantes que ainda não têm a tecnologia à disposição a começarem a vender os seus produtos ou serviços online. Por isso, temos um modelo de entrada muito em conta, para que todos tenham a oportunidade de começar. À medida que o negócio vai conquistando mais clientes, criando uma base de clientes sólida e precisando de mais integrações no site e ferramentas para trabalhar, podemos evoluir para o Elite. E para quem quer profissionalizar o negócio, escalar o seu e-commerce e trabalhar para viver disso, temos o Pro. O propósito da Go Viral é dar oportunidade a todos, respeitando cada etapa do crescimento." data-en="We offer the Basic tier to encourage merchants who do not yet have technology at their disposal to start selling their products or services online. That is why we offer a very affordable entry-level option, so everyone has an opportunity to get started. As the business wins more customers, builds a solid customer base and needs more website integrations and tools to work with, we can move up to Elite. And for those who want to professionalise their business, scale their e-commerce and work towards making a living from it, we have Pro. Go Viral’s purpose is to give everyone an opportunity, while respecting each stage of growth.">Temos o plano Basic com o intuito de incentivar comerciantes que ainda não têm a tecnologia à disposição a começarem a vender os seus produtos ou serviços online. Por isso, temos um modelo de entrada muito em conta, para que todos tenham a oportunidade de começar. À medida que o negócio vai conquistando mais clientes, criando uma base de clientes sólida e precisando de mais integrações no site e ferramentas para trabalhar, podemos evoluir para o Elite. E para quem quer profissionalizar o negócio, escalar o seu e-commerce e trabalhar para viver disso, temos o Pro. O propósito da Go Viral é dar oportunidade a todos, respeitando cada etapa do crescimento.</p>
+            <p class="terminalOutput" id="terminalOutput" aria-hidden="true"><span id="terminalTyped"></span><span class="terminalCursor" aria-hidden="true"></span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="human-story" class="humanStory" aria-labelledby="storyTitle">
+      <div class="storyMain">
+        <div class="storyText">
+          <p class="storyKicker" data-pt="TECNOLOGIA AO TEU SERVIÇO" data-en="TECHNOLOGY WORKING FOR YOU">TECNOLOGIA AO TEU SERVIÇO</p>
+          <h2 id="storyTitle" data-html-pt="O seu negócio, com o seu jeito.<br><span>Mais tempo para viver.</span>" data-html-en="Your business, your way.<br><span>More time to live.</span>">O seu negócio, com o seu jeito.<br><span>Mais tempo para viver.</span></h2>
+          <p data-pt="Imagine um sistema desenvolvido à medida da sua personalidade e da forma como gosta de trabalhar. Ele automatiza as tarefas que se repetem, organiza os pedidos e acompanha a rotina do seu negócio — mesmo enquanto descansa. Assim, sobra mais tempo para viver, estar com quem gosta e fazer o que realmente importa." data-en="Imagine a system built around your personality and the way you like to work. It automates repetitive tasks, organises orders and supports your daily business routine — even while you take a break. That leaves more time to live, spend time with the people you love and do what really matters.">Imagine um sistema desenvolvido à medida da sua personalidade e da forma como gosta de trabalhar. Ele automatiza as tarefas que se repetem, organiza os pedidos e acompanha a rotina do seu negócio — mesmo enquanto descansa. Assim, sobra mais tempo para viver, estar com quem gosta e fazer o que realmente importa.</p>
+        </div>
+        <div class="storyVisual" aria-hidden="true">
+          <svg class="storyClock" viewBox="0 0 164 164" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="82" cy="82" r="71" stroke="#f6ba6045" stroke-width="1.5"/><circle cx="82" cy="82" r="59" stroke="#fff" stroke-width="4"/><path d="M82 36v12m46 34h-12M82 128v-12M36 82h12" stroke="#fff" stroke-width="3"/><path d="M82 55v29l25 14" stroke="#fff" stroke-width="5"/><circle cx="82" cy="82" r="5" fill="#fff"/><path d="M109 20a66 66 0 0 1 37 35" stroke="#f9dc81" stroke-width="5"/><path d="M12 98a73 73 0 0 0 32 43" stroke="#c9ef71" stroke-width="4"/></svg>
+          <span class="storySignal signalOne"></span><span class="storySignal signalTwo"></span><span class="storySignal signalThree"></span>
+          <p data-pt="+ TEMPO PARA O QUE IMPORTA" data-en="MORE TIME FOR WHAT MATTERS">+ TEMPO PARA O QUE IMPORTA</p>
+        </div>
+      </div>
+
+    </section>
+
     <section>
       <div class="promo">
         <h2 data-pt="Pronto para crescer com mais estrutura?" data-en="Ready to grow with more structure?">Pronto para crescer com mais estrutura?</h2>
-        <p data-pt="O próximo passo é simples: me chama, eu entendo seu negócio e te indico a solução certa sem complicar." data-en="The next step is simple: tell me about your business and I will recommend the right solution without making it complicated.">O próximo passo é simples: me chama, eu entendo seu negócio e te indico a solução certa sem complicar.</p>
+        <p data-pt="Fechar este negócio não é só sobre adquirir algo. É sobre passar para um novo nível na sua vida." data-en="This is not just about acquiring something. It is about taking the next step in your life.">Fechar este negócio não é só sobre adquirir algo. É sobre passar para um novo nível na sua vida.</p>
         <div class="actions" style="justify-content:center">
-          <a class="btn" href="https://wa.me/353877954824?text=Ol%C3%A1%2C%20quero%20ver%20uma%20demonstra%C3%A7%C3%A3o%20da%20Go%20Viral." target="_blank" rel="noopener" data-pt="Solicitar demonstração" data-en="Request a demo">Solicitar demonstração</a>
-          <a class="btn dark" href="https://www.instagram.com/goviral.online/" target="_blank" rel="noopener" data-pt="Ver Instagram da Go Viral" data-en="View Go Viral on Instagram">Ver Instagram da Go Viral</a>
+          <a class="btn" href="https://wa.me/353877954824?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20proposta%20da%20Go%20Viral." target="_blank" rel="noopener" data-pt="Solicitar uma proposta" data-en="Request a quote">Solicitar uma proposta</a>
+          <a class="btn instagramCta" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener" data-pt="Ver Instagram da Go Viral" data-en="View Go Viral on Instagram">Ver Instagram da Go Viral</a>
         </div>
-        <p class="trust" data-pt="Atendimento digital para Brasil e Irlanda. Cada projeto tem escopo, prazo e investimento definidos antes do início. Resultados comerciais dependem da estratégia, do investimento e da operação de cada negócio." data-en="Digital service for Brazil and Ireland. Every project has its scope, timeline and investment agreed before development. Business results depend on strategy, investment and operation.">Atendimento digital para Brasil e Irlanda. Cada projeto tem escopo, prazo e investimento definidos antes do início. Resultados comerciais dependem da estratégia, do investimento e da operação de cada negócio.</p>
       </div>
     </section>
   </main>
 
   <footer class="footer"><strong>Go Viral</strong> — <span data-pt="tecnologia para negócios que querem crescer." data-en="technology for businesses ready to grow.">tecnologia para negócios que querem crescer.</span></footer>
+
+  <dialog id="projectModal" class="projectModal" aria-labelledby="modalProjectTitle">
+    <div class="modalFrame">
+      <header class="modalHeader">
+        <div class="modalHeadText"><p class="modalKicker" data-pt="APRESENTAÇÃO DO PROJETO" data-en="PROJECT PRESENTATION">APRESENTAÇÃO DO PROJETO</p><h2 id="modalProjectTitle"></h2></div>
+        <button id="modalClose" class="modalIconButton" type="button" aria-label="Fechar apresentação"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+      </header>
+      <div id="modalViewport" class="modalViewport" tabindex="0" role="group" aria-label="Imagem ampliada da apresentação" aria-describedby="modalCounter"><img id="modalProjectImage" alt="" draggable="false"></div>
+      <div class="modalFooter">
+        <button id="modalPrev" class="modalNavButton" type="button" aria-label="Tela anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+        <div class="modalCenter"><span id="modalCounter" role="status" aria-live="polite">01 / 01</span><button id="modalZoom" class="modalZoom" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5M7.5 10.5h6"/><path id="modalZoomVertical" d="M10.5 7.5v6"/></svg></button></div>
+        <button id="modalNext" class="modalNavButton" type="button" aria-label="Próxima tela"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </dialog>
   <script>
     (() => {
       const projects = {
+        realbrazil: {
+          title:'Real Brasil Foods',
+          site:'https://www.realbrasilfoods.ie/',
+          type:{pt:'E-commerce, aplicativo e logística',en:'E-commerce, app and logistics'},
+          description:{pt:'E-commerce e aplicativo de produtos brasileiros na Irlanda com catálogo bilíngue, gestão de produtos, pedidos, clientes e logística em um painel administrativo. Os dados operacionais da apresentação são fictícios.',en:'Brazilian grocery e-commerce and app in Ireland, with a bilingual catalogue and an admin dashboard for products, orders, customers and logistics. Operational data shown in this presentation is fictional.'},
+          features:{pt:['Site e aplicativo','Catálogo PT/EN','Publicação de produtos','Controle de estoque','Pedidos e logística','Gestão de clientes','Promoções e cupons'],en:['Website and app','PT/EN catalogue','Product publishing','Inventory management','Orders and logistics','Customer management','Promotions and coupons']},
+          images:['assets/portfolio/real-brazil-portfolio/01-capa-real-brazil.png','assets/portfolio/real-brazil-portfolio/02-vitrine-bilingue.png','assets/portfolio/real-brazil-portfolio/03-detalhes-produto.png','assets/portfolio/real-brazil-portfolio/04-sacola.png','assets/portfolio/real-brazil-portfolio/05-painel-administrador.png','assets/portfolio/real-brazil-portfolio/06-publicar-produtos.png','assets/portfolio/real-brazil-portfolio/07-catalogo-estoque.png','assets/portfolio/real-brazil-portfolio/08-promocoes.png','assets/portfolio/real-brazil-portfolio/09-cupons.png','assets/portfolio/real-brazil-portfolio/10-detalhes-pedido.png','assets/portfolio/real-brazil-portfolio/11-logistica-entrega.png','assets/portfolio/real-brazil-portfolio/12-gerenciar-clientes.png','assets/portfolio/real-brazil-portfolio/13-clientes-historico.png','assets/portfolio/real-brazil-portfolio/14-atividade-estoque.png','assets/portfolio/real-brazil-portfolio/15-projeto-go-viral.png']
+        },
         brazilian: {
           title: 'Brazilian Day Gort',
           type: {pt:'Plataforma de eventos',en:'Event management platform'},
-          description:{pt:'Gestão completa para evento multicultural, conectando organização, artistas, expositores, pagamentos e público.',en:'Complete management for a multicultural event, connecting organisers, artists, exhibitors, payments and the public.'},
-          features:{pt:['Artistas e expositores','Mapa interativo','Pagamentos','Timeline e marketing'],en:['Artists and exhibitors','Interactive map','Payments','Timeline and marketing']},
-          images:['assets/portfolio/brazilian-day-cover.png','assets/portfolio/brazilian-device-01.png','assets/portfolio/brazilian-device-02.png','assets/portfolio/brazilian-device-03.png','assets/portfolio/brazilian-device-04.png','assets/portfolio/brazilian-day-02.png','assets/portfolio/brazilian-day-03.png']
+          description:{pt:'Plataforma multicultural que conecta organização, público, artistas, expositores, patrocinadores e voluntários, com acesso e painel do participante, mapa 2D/3D, comunidade, pagamentos e marketing.',en:'A multicultural event platform connecting organisers, the public, artists, exhibitors, sponsors and volunteers, with sign-in and a participant dashboard, 2D/3D mapping, community, payments and marketing.'},
+          features:{pt:['Artistas e expositores','Patrocinadores e voluntários','Acesso e painel do participante','Mapa interativo 2D/3D','Vitrine da comunidade','Pagamentos','Timeline e marketing'],en:['Artists and exhibitors','Sponsors and volunteers','Sign-in and participant dashboard','Interactive 2D/3D map','Community showcase','Payments','Timeline and marketing']},
+          images:['assets/portfolio/brazilian-day-cover.png','assets/portfolio/brazilian-device-01.png','assets/portfolio/brazilian-device-02.png','assets/portfolio/brazilian-day-expansion/brazilian-update-01.png','assets/portfolio/brazilian-day-expansion/brazilian-update-02.png','assets/portfolio/brazilian-day-expansion/brazilian-update-03.png','assets/portfolio/brazilian-day-expansion/brazilian-update-04.png','assets/portfolio/brazilian-day-expansion/brazilian-update-05.png','assets/portfolio/brazilian-day-expansion/brazilian-update-06.png','assets/portfolio/brazilian-day-expansion/brazilian-update-07.png','assets/portfolio/brazilian-day-expansion/brazilian-update-08.png','assets/portfolio/brazilian-device-03.png','assets/portfolio/brazilian-device-04.png','assets/portfolio/brazilian-day-02.png','assets/portfolio/brazilian-day-03.png']
         },
         craic: {
           title: 'Craic Barber Shop',
@@ -486,7 +1295,7 @@
       };
 
       let language = 'pt';
-      let currentProject = 'brazilian';
+      let currentProject = 'realbrazil';
       let currentSlide = 0;
       const image = document.getElementById('projectImage');
       const title = document.getElementById('projectTitle');
@@ -494,12 +1303,95 @@
       const description = document.getElementById('projectDescription');
       const features = document.getElementById('projectFeatures');
       const counter = document.getElementById('slideCounter');
+      const siteLink = document.getElementById('projectSiteLink');
+      const rail = document.getElementById('projectTabs');
+      const railHint = document.getElementById('projectRailHint');
+      const tabs = Array.from(rail.querySelectorAll('.projectTab'));
+      const serviceRail=document.getElementById('serviceRail');
+      const servicePrev=document.querySelector('.servicePrev');
+      const serviceNext=document.querySelector('.serviceNext');
+      const serviceCards=Array.from(serviceRail.querySelectorAll('.serviceCard'));
+      function updateServiceControls(){
+        servicePrev.disabled=serviceRail.scrollLeft<2;
+        serviceNext.disabled=serviceRail.scrollLeft+serviceRail.clientWidth>=serviceRail.scrollWidth-2;
+      }
+      function slideServices(direction){
+        const cardWidth=serviceCards[0].getBoundingClientRect().width;
+        const gap=parseFloat(getComputedStyle(serviceRail).gap)||0;
+        const stride=cardWidth+gap;
+        serviceRail.scrollBy({left:direction*stride,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+        updateServiceControls();
+        requestAnimationFrame(updateServiceControls);
+      }
+      servicePrev.addEventListener('click',()=>slideServices(-1));serviceNext.addEventListener('click',()=>slideServices(1));
+      serviceRail.addEventListener('scroll',updateServiceControls,{passive:true});window.addEventListener('resize',updateServiceControls,{passive:true});
+      function renderServiceGallery(){
+        const isPt=language==='pt';
+        for(const card of serviceCards){
+          const subject=card.dataset[isPt?'servicePt':'serviceEn'];const link=card.querySelector('.serviceCta');
+          const message=isPt?'Olá! Gostaria de saber mais sobre '+subject+' com a Go Viral.':'Hello! I would like to learn more about '+subject+' with Go Viral.';
+          link.href='https://wa.me/353877954824?text='+encodeURIComponent(message);
+          link.setAttribute('aria-label',isPt?'Falar sobre '+subject+' no WhatsApp':'Ask about '+subject+' on WhatsApp');
+        }
+        serviceRail.setAttribute('aria-label',isPt?'Serviços Go Viral':'Go Viral services');
+        servicePrev.setAttribute('aria-label',isPt?'Serviços anteriores':'Previous services');
+        serviceNext.setAttribute('aria-label',isPt?'Próximos serviços':'Next services');
+        requestAnimationFrame(updateServiceControls);
+      }
+      serviceRail.addEventListener('keydown',event=>{
+        if(!['ArrowRight','ArrowLeft','Home','End'].includes(event.key))return;
+        event.preventDefault();
+        if(event.key==='Home'){serviceRail.scrollTo({left:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return}
+        if(event.key==='End'){serviceRail.scrollTo({left:serviceRail.scrollWidth,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return}
+        slideServices(event.key==='ArrowRight'?1:-1);
+      });
+      let serviceDrag=null,serviceDragged=false;
+      serviceRail.addEventListener('pointerdown',event=>{
+        if(event.pointerType!=='mouse'||event.button!==0)return;
+        serviceDrag={x:event.clientX,left:serviceRail.scrollLeft,id:event.pointerId};serviceDragged=false;
+      });
+      serviceRail.addEventListener('pointermove',event=>{
+        if(!serviceDrag||event.pointerId!==serviceDrag.id)return;
+        const dx=event.clientX-serviceDrag.x;
+        if(Math.abs(dx)>6||serviceDragged){if(!serviceDragged){serviceDragged=true;serviceRail.classList.add('dragging');serviceRail.setPointerCapture(event.pointerId)}serviceRail.scrollLeft=serviceDrag.left-dx;event.preventDefault()}
+      });
+      function endServiceDrag(){serviceDrag=null;serviceRail.classList.remove('dragging');if(serviceDragged)setTimeout(()=>serviceDragged=false,0)}
+      serviceRail.addEventListener('pointerup',endServiceDrag);serviceRail.addEventListener('pointercancel',endServiceDrag);serviceRail.addEventListener('pointerleave',()=>{if(!serviceDragged)serviceDrag=null});
+      serviceRail.addEventListener('dragstart',event=>{event.preventDefault()});
+      serviceRail.addEventListener('click',event=>{if(serviceDragged){event.preventDefault();event.stopImmediatePropagation();serviceDragged=false}},true);
+
+      function updateRailControls(){
+        // Always use start-aligned scroll layout if the rail is narrower than its contents.
+        // Do not leave a visible control over any logo.
+        const overflowing=rail.scrollWidth>rail.clientWidth+3;
+        rail.classList.toggle('isScrollable',overflowing);
+        railHint.hidden=!overflowing;
+      }
+      rail.addEventListener('scroll',updateRailControls,{passive:true});window.addEventListener('resize',updateRailControls,{passive:true});
+      let dragStart=null,dragged=false;
+      rail.addEventListener('pointerdown',event=>{
+        if(event.pointerType!=='mouse'||event.button!==0)return;
+        dragStart={x:event.clientX,left:rail.scrollLeft,id:event.pointerId};dragged=false;
+      });
+      rail.addEventListener('pointermove',event=>{
+        if(!dragStart||event.pointerId!==dragStart.id)return;
+        const distance=event.clientX-dragStart.x;
+        if(Math.abs(distance)>6||dragged){
+          if(!dragged){dragged=true;rail.classList.add('dragging');rail.setPointerCapture(event.pointerId);}
+          rail.scrollLeft=dragStart.left-distance;event.preventDefault();
+        }
+      });
+      function endRailDrag(){dragStart=null;rail.classList.remove('dragging');if(dragged)setTimeout(()=>{dragged=false;},0);}
+      rail.addEventListener('pointerup',endRailDrag);rail.addEventListener('pointercancel',endRailDrag);rail.addEventListener('pointerleave',()=>{if(!dragged)dragStart=null;});
+      rail.addEventListener('click',event=>{if(dragged){event.preventDefault();event.stopImmediatePropagation();dragged=false;}},true);
+      rail.addEventListener('keydown',event=>{
+        if(!['ArrowRight','ArrowLeft','Home','End'].includes(event.key))return;
+        const active=tabs.indexOf(document.activeElement);if(active<0)return;
+        event.preventDefault();const next=event.key==='Home'?0:event.key==='End'?tabs.length-1:(active+(event.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;
+        tabs[next].focus();tabs[next].click();
+      });
 
       const staticTranslations = {
-        solutionHeading:{pt:'Soluções Go Viral',en:'Go Viral solutions'},
-        solutionIntro:{pt:'Desenvolvimento completo de plataformas, automações e sistemas para diferentes modelos de negócio.',en:'Complete development of platforms, automations and systems for different business models.'},
-        solutionTitles:{pt:['Go Viral Auto','Go Viral Agenda','Go Viral Shop','Go Viral Events','Automação Instagram','Sistemas personalizados'],en:['Go Viral Auto','Go Viral Booking','Go Viral Shop','Go Viral Events','Instagram Automation','Custom systems']},
-        solutionTexts:{pt:['Vitrine profissional para carros e motos, estoque organizado, detalhes dos veículos e contato direto com compradores.','Agendamentos e gestão para barbeiros, tatuadores, salões, estética e profissionais autônomos.','E-commerce com catálogo, pedidos, pagamentos, estoque e painel administrativo.','Cadastros de expositores e artistas, mapa, pagamentos, logística e administração de eventos.','Comentários e palavras-chave que iniciam conversas e fluxos automáticos no Direct.','Logística, marketplaces, painéis e software desenvolvido conforme a operação de cada empresa.'],en:['Professional storefront for cars and motorcycles, organised inventory, vehicle details and direct buyer contact.','Bookings and management for barbers, tattoo artists, salons, beauty and independent professionals.','E-commerce with catalogue, orders, payments, inventory and admin dashboard.','Artist and exhibitor registration, maps, payments, logistics and event management.','Comments and keywords that start conversations and automated Direct flows.','Logistics, marketplaces, dashboards and software built around each company’s operation.']},
         processHeading:{pt:'Como funciona',en:'How it works'},
         processIntro:{pt:'Um processo claro desde a primeira conversa até a entrega da solução.',en:'A clear process from the first conversation to delivery.'},
         steps:{pt:['Você apresenta seu negócio, sua necessidade e o objetivo.','A Go Viral demonstra a solução adequada ou desenha um projeto personalizado.','Escopo, prazo e investimento são definidos antes do desenvolvimento.','O sistema é entregue com orientação para sua equipe começar a usar.'],en:['You present your business, needs and goals.','Go Viral demonstrates the right solution or designs a custom project.','Scope, timeline and investment are defined before development.','The system is delivered with guidance so your team can start using it.']}
@@ -515,10 +1407,15 @@
         description.textContent = project.description[language];
         features.innerHTML = project.features[language].map(item=>`<span>${item}</span>`).join('');
         counter.textContent = `${String(currentSlide+1).padStart(2,'0')} / ${String(project.images.length).padStart(2,'0')}`;
+        siteLink.hidden = !project.site;
+        if(project.site) siteLink.href = project.site; else siteLink.removeAttribute('href');
+        if(projectModal.open){renderModal();}
       }
 
       function setLanguage(lang){
         language = lang;
+        const heroMessage=lang==='pt'?'Olá! Gostaria de solicitar uma proposta da Go Viral.':'Hello! I would like to request a quote from Go Viral.';
+        document.getElementById('heroContact').href='https://wa.me/353877954824?text='+encodeURIComponent(heroMessage);
         document.documentElement.lang = lang === 'pt' ? 'pt-br' : 'en-ie';
         document.querySelectorAll('.langBtn').forEach(btn=>btn.classList.toggle('active',btn.dataset.lang===lang));
         document.querySelectorAll('[data-pt][data-en]').forEach(el=>el.textContent=el.dataset[lang]);
@@ -528,18 +1425,129 @@
         document.getElementById('en').hidden = lang !== 'en';
         document.getElementById('recursos-en').hidden = lang !== 'en';
         const planLink=document.querySelector('[data-plan-link]'); if(planLink) planLink.href=lang==='pt'?'#pt':'#en';
-        const solHead=document.querySelector('#solucoes .sectionHead h2'); solHead.textContent=staticTranslations.solutionHeading[lang];
-        document.querySelector('#solucoes .sectionHead p').textContent=staticTranslations.solutionIntro[lang];
-        document.querySelectorAll('.solutionItem').forEach((item,index)=>{item.querySelector('h3').textContent=staticTranslations.solutionTitles[lang][index];item.querySelector('p').textContent=staticTranslations.solutionTexts[lang][index];});
-        const process=document.querySelector('#processo'); process.querySelector('h2').textContent=staticTranslations.processHeading[lang];process.querySelector('.sectionHead p').textContent=staticTranslations.processIntro[lang];process.querySelectorAll('.step').forEach((step,index)=>step.textContent=staticTranslations.steps[lang][index]);
-        renderProject();
+        const process=document.querySelector('#processo'); process.querySelector('h2').innerHTML=lang==='pt'?"Como <span class='red'>funciona</span>":"How it <span class='red'>works</span>";process.querySelector('.sectionHead p').textContent=staticTranslations.processIntro[lang];process.querySelectorAll('.step').forEach((step,index)=>step.querySelector('.stepText').textContent=staticTranslations.steps[lang][index]);
+        rail.setAttribute('aria-label',lang==='pt'?'Projetos Go Viral':'Go Viral projects');
+        document.querySelector('.projectVisual').setAttribute('aria-label',lang==='pt'?'Abrir apresentação ampliada':'Open enlarged presentation');
+        document.querySelector('.galleryNav').setAttribute('aria-label',lang==='pt'?'Navegação da apresentação':'Presentation navigation');
+        document.querySelector('.projectStage').setAttribute('aria-label',lang==='pt'?'Apresentação do projeto':'Project presentation');
+        document.querySelector('.galleryControl.prev').setAttribute('aria-label',lang==='pt'?'Tela anterior':'Previous slide');document.querySelector('.galleryControl.next').setAttribute('aria-label',lang==='pt'?'Próxima tela':'Next slide');
+        resetTerminalStory(lang);updateModalLanguage();renderProject();renderServiceGallery();requestAnimationFrame(updateRailControls);
         localStorage.setItem('goviral-language',lang);
       }
 
       document.querySelectorAll('.langBtn').forEach(btn=>btn.addEventListener('click',()=>setLanguage(btn.dataset.lang)));
-      document.querySelectorAll('.projectTab').forEach(btn=>btn.addEventListener('click',()=>{currentProject=btn.dataset.project;currentSlide=0;document.querySelectorAll('.projectTab').forEach(tab=>tab.classList.toggle('active',tab===btn));renderProject();}));
-      document.querySelector('.galleryControl.prev').addEventListener('click',()=>{const total=projects[currentProject].images.length;currentSlide=(currentSlide-1+total)%total;renderProject();});
-      document.querySelector('.galleryControl.next').addEventListener('click',()=>{const total=projects[currentProject].images.length;currentSlide=(currentSlide+1)%total;renderProject();});
+      tabs.forEach(btn=>btn.addEventListener('click',()=>{currentProject=btn.dataset.project;currentSlide=0;tabs.forEach(tab=>{const active=tab===btn;tab.classList.toggle('active',active);tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1;});renderProject();btn.scrollIntoView({block:'nearest',inline:'nearest',behavior:'smooth'});requestAnimationFrame(updateRailControls);}));
+      function moveProjectSlide(direction){const total=projects[currentProject].images.length;currentSlide=(currentSlide+direction+total)%total;renderProject();}
+      document.querySelector('.galleryControl.prev').addEventListener('click',()=>moveProjectSlide(-1));
+      document.querySelector('.galleryControl.next').addEventListener('click',()=>moveProjectSlide(1));
+      const visual=document.querySelector('.projectVisual');
+      let visualDrag=null,visualSwipeTime=0;
+      visual.addEventListener('click',()=>{if(performance.now()-visualSwipeTime>120||visualSwipeTime===0)openProjectModal(visual)});
+      visual.addEventListener('dragstart',event=>event.preventDefault());
+      visual.addEventListener('pointerdown',event=>{if(!event.isPrimary||(event.pointerType==='mouse'&&event.button!==0))return;visualDrag={id:event.pointerId,x:event.clientX,y:event.clientY,horizontal:false};});
+      visual.addEventListener('pointermove',event=>{
+        if(!visualDrag||event.pointerId!==visualDrag.id)return;
+        const dx=event.clientX-visualDrag.x,dy=event.clientY-visualDrag.y;
+        if(!visualDrag.horizontal&&Math.abs(dy)>12&&Math.abs(dy)>Math.abs(dx)){visualSwipeTime=performance.now();visualDrag=null;return}
+        if(!visualDrag.horizontal&&Math.abs(dx)>12&&Math.abs(dx)>Math.abs(dy)){
+          visualDrag.horizontal=true;visual.classList.add('swiping');if(visual.setPointerCapture)visual.setPointerCapture(event.pointerId);
+        }
+        if(visualDrag.horizontal&&event.cancelable)event.preventDefault();
+      });
+      visual.addEventListener('pointerup',event=>{
+        if(!visualDrag||event.pointerId!==visualDrag.id)return;
+        const dx=event.clientX-visualDrag.x,dy=event.clientY-visualDrag.y;
+        if(Math.abs(dx)>35&&Math.abs(dx)>Math.abs(dy)*1.15){visualSwipeTime=performance.now();moveProjectSlide(dx<0?1:-1);}
+        else if(Math.abs(dx)>12||Math.abs(dy)>12){visualSwipeTime=performance.now();}
+        visualDrag=null;visual.classList.remove('swiping');
+      });
+      visual.addEventListener('pointercancel',()=>{visualDrag=null;visual.classList.remove('swiping')});
+      visual.addEventListener('pointerleave',()=>{if(visualDrag&&!visualDrag.horizontal)visualDrag=null;});
+      visual.addEventListener('keydown',event=>{
+        if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectModal(visual);return;}
+        if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;
+        event.preventDefault();
+        if(event.key==='Home'||event.key==='End'){currentSlide=event.key==='Home'?0:projects[currentProject].images.length-1;renderProject();return;}
+        moveProjectSlide(event.key==='ArrowRight'?1:-1);
+      });
+
+      const projectModal=document.getElementById('projectModal');
+      const modalImage=document.getElementById('modalProjectImage');
+      const modalViewport=document.getElementById('modalViewport');
+      const modalTitle=document.getElementById('modalProjectTitle');
+      const modalCounter=document.getElementById('modalCounter');
+      const modalClose=document.getElementById('modalClose');
+      const modalZoom=document.getElementById('modalZoom');
+      const modalPrev=document.getElementById('modalPrev');
+      const modalNext=document.getElementById('modalNext');
+      const modalTrigger=visual;
+      let modalZoomed=false,modalOpener=null,modalDrag=null;
+      function updateModalLanguage(){
+        const pt=language==='pt';
+        modalViewport.setAttribute('aria-label',pt?'Imagem ampliada da apresentação':'Enlarged presentation image');
+        modalClose.setAttribute('aria-label',pt?'Fechar apresentação':'Close presentation');
+        modalPrev.setAttribute('aria-label',pt?'Tela anterior':'Previous slide');modalNext.setAttribute('aria-label',pt?'Próxima tela':'Next slide');
+        modalZoom.setAttribute('aria-label',modalZoomed?(pt?'Reduzir imagem ao tamanho da tela':'Fit image to the screen'):(pt?'Aumentar zoom da imagem':'Zoom into the image'));
+        document.getElementById('modalZoomVertical').style.display=modalZoomed?'none':'';
+      }
+      function setModalZoom(value){
+        modalZoomed=Boolean(value);modalViewport.classList.toggle('isZoomed',modalZoomed);modalZoom.setAttribute('aria-pressed',String(modalZoomed));
+        modalViewport.scrollLeft=0;modalViewport.scrollTop=0;
+        if(modalZoomed)requestAnimationFrame(()=>{modalViewport.scrollLeft=Math.max(0,(modalViewport.scrollWidth-modalViewport.clientWidth)/2);});
+        updateModalLanguage();
+      }
+      function renderModal(){
+        const p=projects[currentProject];const src=p.images[currentSlide];
+        if(modalImage.getAttribute('src')!==src){modalImage.setAttribute('src',src);setModalZoom(false);}
+        modalImage.alt=`${p.title} — ${currentSlide+1}`;modalTitle.textContent=p.title;modalCounter.textContent=counter.textContent;
+      }
+      function openProjectModal(opener){
+        if(projectModal.open)return;modalOpener=opener||modalTrigger;setModalZoom(false);renderModal();projectModal.showModal();modalClose.focus();
+      }
+      modalClose.addEventListener('click',()=>projectModal.close());
+      modalPrev.addEventListener('click',()=>moveProjectSlide(-1));modalNext.addEventListener('click',()=>moveProjectSlide(1));
+      modalZoom.addEventListener('click',()=>setModalZoom(!modalZoomed));
+      projectModal.addEventListener('click',event=>{if(event.target===projectModal){const r=projectModal.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)projectModal.close();}});
+      projectModal.addEventListener('close',()=>{setModalZoom(false);modalDrag=null;if(modalOpener&&modalOpener.isConnected)modalOpener.focus({preventScroll:true});modalOpener=null;});
+      projectModal.addEventListener('keydown',event=>{
+        if(['ArrowLeft','ArrowRight','Home','End'].includes(event.key)){
+          if(modalZoomed&&event.target===modalViewport&&['ArrowLeft','ArrowRight'].includes(event.key))return;
+          event.preventDefault();if(event.key==='Home'||event.key==='End'){currentSlide=event.key==='Home'?0:projects[currentProject].images.length-1;renderProject();}else moveProjectSlide(event.key==='ArrowRight'?1:-1);
+        }
+      });
+      modalViewport.addEventListener('pointerdown',event=>{if(modalZoomed||!event.isPrimary||(event.pointerType==='mouse'&&event.button!==0))return;modalDrag={id:event.pointerId,x:event.clientX,y:event.clientY,horizontal:false};});
+      modalViewport.addEventListener('pointermove',event=>{if(!modalDrag||modalDrag.id!==event.pointerId)return;const dx=event.clientX-modalDrag.x,dy=event.clientY-modalDrag.y;if(!modalDrag.horizontal&&Math.abs(dy)>14&&Math.abs(dy)>Math.abs(dx)){modalDrag=null;return}if(!modalDrag.horizontal&&Math.abs(dx)>12&&Math.abs(dx)>Math.abs(dy)){modalDrag.horizontal=true;if(modalViewport.setPointerCapture)try{modalViewport.setPointerCapture(event.pointerId)}catch{};}if(modalDrag.horizontal&&event.cancelable)event.preventDefault();});
+      modalViewport.addEventListener('pointerup',event=>{if(!modalDrag||event.pointerId!==modalDrag.id)return;const dx=event.clientX-modalDrag.x,dy=event.clientY-modalDrag.y;if(Math.abs(dx)>35&&Math.abs(dx)>Math.abs(dy)*1.15)moveProjectSlide(dx<0?1:-1);modalDrag=null;});
+      modalViewport.addEventListener('pointercancel',()=>{modalDrag=null});
+      modalViewport.addEventListener('pointerleave',()=>{if(modalDrag&&!modalDrag.horizontal)modalDrag=null});
+      const storyTerminal=document.getElementById('storyTerminal');
+      const terminalFull=document.getElementById('terminalFullText');
+      const terminalTyped=document.getElementById('terminalTyped');
+      const lessTerminalMotion=matchMedia('(prefers-reduced-motion: reduce)');
+      let terminalLanguage=null,terminalObserver=null,terminalTimer=0,terminalStarted=false;
+      function finishTerminalStory(){clearInterval(terminalTimer);terminalTimer=0;storyTerminal.classList.remove('isTyping');storyTerminal.classList.add('isTyped');terminalTyped.textContent='';terminalStarted=true;if(terminalObserver){terminalObserver.disconnect();terminalObserver=null;}}
+      function typeTerminalStory(){
+        if(terminalStarted)return;terminalStarted=true;
+        if(terminalObserver){terminalObserver.disconnect();terminalObserver=null;}
+        if(lessTerminalMotion.matches){finishTerminalStory();return;}
+        const content=Array.from(terminalFull.textContent);const duration=Math.min(20000,Math.max(9000,content.length/34*1000));const begin=performance.now();
+        storyTerminal.classList.remove('isTyped');storyTerminal.classList.add('isTyping');terminalTyped.textContent='';
+        terminalTimer=setInterval(()=>{const count=Math.min(content.length,Math.floor((performance.now()-begin)/duration*content.length));terminalTyped.textContent=content.slice(0,count).join('');if(count===content.length)finishTerminalStory();},34);
+      }
+      function resetTerminalStory(lang){
+        if(terminalLanguage===lang)return;terminalLanguage=lang;
+        clearInterval(terminalTimer);terminalTimer=0;terminalStarted=false;terminalTyped.textContent='';storyTerminal.classList.remove('isTyping','isTyped');
+        if(terminalObserver){terminalObserver.disconnect();terminalObserver=null;}
+        if(lessTerminalMotion.matches){finishTerminalStory();return;}
+        if(!('IntersectionObserver' in window)){finishTerminalStory();return;}
+        // Reserve the full paragraph's height from the outset; the accessible version stays complete.
+        storyTerminal.classList.add('isTyping');
+        const bounds=storyTerminal.getBoundingClientRect();
+        if(bounds.bottom>0&&bounds.top<innerHeight&&Math.min(bounds.bottom,innerHeight)-Math.max(bounds.top,0)>=bounds.height*.2){typeTerminalStory();return;}
+        terminalObserver=new IntersectionObserver(entries=>{if(entries.some(entry=>entry.isIntersecting)){typeTerminalStory();}},{threshold:.2});
+        terminalObserver.observe(storyTerminal);
+      }
+      lessTerminalMotion.addEventListener('change',event=>{if(event.matches)finishTerminalStory();});
       setLanguage(localStorage.getItem('goviral-language')==='en'?'en':'pt');
     })();
   </script>
