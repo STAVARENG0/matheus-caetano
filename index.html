@@ -349,6 +349,40 @@
     box-shadow:0 9px 22px #0005,inset 0 1px 0 #fff,0 0 20px #7acbda55;
   }
   .go-button:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+  /* The portfolio's accent light circles the clean white button. */
+  @property --go-neon-angle{
+    syntax:'<angle>';
+    initial-value:0deg;
+    inherits:false;
+  }
+  .go-button.portfolio{
+    --go-neon-angle:0deg;
+    position:relative;
+    isolation:isolate;
+    overflow:visible;
+    background:linear-gradient(130deg,#fff 10%,#fff 65%,#f7f9ff) padding-box,
+      conic-gradient(from var(--go-neon-angle),#ff8a1d,#f9cf32,#9df044,#27ddf1,#727bff,#ff49ae,#ff8a1d) border-box;
+    box-shadow:0 8px 21px #0005,0 0 7px #ec64bb9c,0 0 14px #4bc9e780;
+    animation:goPortfolioNeon 8s linear infinite,goPortfolioFloat 5.5s ease-in-out infinite;
+  }
+  .go-button.portfolio::before{
+    content:'';position:absolute;z-index:-1;inset:-4px;border-radius:inherit;
+    background:conic-gradient(from var(--go-neon-angle),#ff7a30,#ffde34,#91fa2a,#24dff8,#7076ff,#ff41b7,#ff7a30);
+    filter:blur(6px);opacity:.86;pointer-events:none;
+    animation:goPortfolioNeon 8s linear infinite;
+    -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+    -webkit-mask-composite:xor;mask-composite:exclude;padding:6px;
+  }
+  .go-button.portfolio::after{
+    content:'';pointer-events:none;position:absolute;z-index:0;inset:1px;border-radius:inherit;
+    border:1px solid #ffffffc9;
+  }
+  .go-button.portfolio:hover{
+    box-shadow:0 9px 22px #0005,0 0 8px #ec64bb9c,0 0 15px #4bc9e781;
+  }
+  @keyframes goPortfolioNeon{to{--go-neon-angle:360deg;}}
+  @keyframes goPortfolioFloat{0%,100%{translate:0 1px;}50%{translate:0 -2px;}}
+  @media(prefers-reduced-motion:reduce){.go-button.portfolio,.go-button.portfolio::before{animation:none!important;}}
 
   @media(prefers-reduced-motion:reduce){
     *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;}
