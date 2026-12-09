@@ -768,8 +768,12 @@
       object-fit: cover; border-radius: 17px; border: 1px solid #ffffff36;
     }
     .founderCopy { min-width: 0; align-self: center; padding-block: 4px; }
-    .founderName { margin: 0 0 1.2rem; color: #ffe2cc; font-weight: 720; font-size: 15px; }
+    .founderByline { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin-bottom: 1.05rem; }
+    .founderName { margin: 0; color: #ffe2cc; font-weight: 720; font-size: 15px; }
     .founderName span { display: inline-block; margin-inline: .35em; }
+    .founderInstagram { display: inline-flex; gap: 7px; align-items: center; min-height: 36px; border-radius: 6px; color: #fff1f6; font-size: 14px; font-weight: 650; text-decoration: none; }
+    .founderInstagram:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .founderInstagram:focus-visible { outline: 2px solid #d3fd85; outline-offset: 4px; }
     .founderTitle {
       position: relative; margin: 0 0 1.15rem; color: #fff;
       font: 700 clamp(26px, 3.2vw, 43px)/1.13 Consolas, 'Courier New', monospace;
@@ -797,7 +801,7 @@
     @media (max-width: 680px) {
       .founderCard { grid-template-columns: minmax(0, 1fr); gap: 23px; border-radius: 22px; }
       .founderPortrait { aspect-ratio: 5 / 4; object-position: center 26%; }
-      .founderName { margin-bottom: .85rem; }
+      .founderByline { margin-bottom: .85rem; }
     }
     @media (prefers-reduced-motion: reduce) {
       .founderTitle.isWriting .founderLine, .founderTitle.isWriting::after { opacity: 1; }
@@ -1265,7 +1269,13 @@
       <div class="founderCard">
         <img class="founderPortrait" src="/assets/portfolio/matheus-caetano-estudio.webp" alt="Matheus Caetano" width="800" height="1000" loading="lazy" decoding="async">
         <div class="founderCopy">
-          <p class="founderName">Matheus Caetano <span aria-hidden="true">/</span> Go Viral</p>
+          <div class="founderByline">
+            <p class="founderName">Matheus Caetano <span aria-hidden="true">/</span> Go Viral</p>
+            <a class="founderInstagram" href="https://www.instagram.com/caetano_exe/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @caetano_exe">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.5" cy="6.8" r="1.15" fill="currentColor" stroke="none"/></svg>
+              @caetano_exe
+            </a>
+          </div>
           <h2 class="founderTitle" id="founderTitle"><span class="founderLine" data-pt="Quem é o Matheus?" data-en="Who is Matheus?">Quem é o Matheus?</span><span class="founderInk" aria-hidden="true"></span></h2>
           <p class="founderIntro" data-pt="Comecei a empreender aos nove anos, no Brasil. Quando vim para a Irlanda, trouxe comigo o gosto de fazer as coisas com as minhas próprias mãos. Se o meu nome está num trabalho, quero poder olhar-te nos olhos e explicar cada escolha que fiz." data-en="I started my first business at nine, in Brazil. When I moved to Ireland, I brought my love of making things with my own hands. If my name is on a piece of work, I want to be able to look you in the eye and explain every choice I made.">Comecei a empreender aos nove anos, no Brasil. Quando vim para a Irlanda, trouxe comigo o gosto de fazer as coisas com as minhas próprias mãos. Se o meu nome está num trabalho, quero poder olhar-te nos olhos e explicar cada escolha que fiz.</p>
           <details class="founderStory">
