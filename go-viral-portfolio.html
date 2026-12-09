@@ -756,16 +756,58 @@
       align-items: start;
       gap: clamp(24px, 4vw, 58px);
       padding: clamp(18px, 3.6vw, 48px);
-      border: 1px solid #783054;
+      border: 1px solid #653983;
       border-radius: 30px;
       color: #fff7fa;
-      background: radial-gradient(ellipse at 2% 12%, #83364f, transparent 53%), linear-gradient(120deg, #55253f, #391b3b 64%, #25192d);
+      background: radial-gradient(ellipse at 18% 28%, #623081, transparent 55%), linear-gradient(120deg, #402051, #361d48 64%, #25192d);
+      overflow: hidden;
       box-shadow: 0 15px 40px -24px #56213999;
       text-align: left;
     }
-    .founderPortrait {
-      display: block; width: 100%; height: auto; aspect-ratio: 4 / 5;
-      object-fit: cover; border-radius: 17px; border: 1px solid #ffffff36;
+    .founderScene {
+      position: relative; isolation: isolate; align-self: center; aspect-ratio: 1 / 1.06;
+      margin: 0; min-width: 0;
+      background: radial-gradient(ellipse 50% 42% at 50% 42%, #d295ff45, transparent 100%);
+    }
+    .founderWiring { position: absolute; inset: -4% -9% -1% -16%; width: 125%; height: 105%; overflow: visible; pointer-events: none; }
+    .founderWiring use, .founderWiring path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .founderWiring .rails { stroke: #cca9f4; stroke-opacity: .46; stroke-width: 1; }
+    .founderWiring .signal {
+      stroke: var(--wire); stroke-width: 2; stroke-dasharray: 8 104;
+      filter: drop-shadow(0 0 3px var(--wire)); animation: founderFlow 6.4s linear infinite;
+      animation-delay: var(--offset);
+    }
+    .founderWiring .ports { fill: #241433; stroke: #cea6ee; stroke-width: 1.45; }
+    @keyframes founderFlow { from { stroke-dashoffset: 10; } to { stroke-dashoffset: -102; } }
+    .founderProjection {
+      position: absolute; left: 3%; bottom: 0; width: 94%; height: 96%;
+      filter: drop-shadow(0 0 6px #ce99ff39);
+      mask-image: linear-gradient(to bottom, #000 0 86%, transparent 100%);
+      animation: founderPower 9s ease-in-out infinite;
+    }
+    .founderPortrait { position: relative; display: block; width: 100%; height: 100%; object-fit: contain; object-position: center bottom; }
+    .founderProjection::before, .founderProjection::after {
+      content: ''; position: absolute; inset: 0; pointer-events: none;
+      mask: url('/assets/portfolio/matheus-caetano.png') center bottom / contain no-repeat;
+    }
+    .founderProjection::before { background: #79f3ff; animation: founderEcho 9s ease-in-out infinite; }
+    .founderProjection::after {
+      background-image: linear-gradient(180deg, transparent 39%, #8ceeff2b 47%, #d2faff5c 50%, transparent 56%), repeating-linear-gradient(0deg, #bcf6ff19 0 1px, transparent 1px 5px);
+      background-size: 100% 220%, 100% 100%; background-repeat: no-repeat;
+      animation: founderScan 9s ease-in-out infinite;
+    }
+    @keyframes founderPower {
+      0%, 59%, 78%, 100% { opacity: 1; transform: translateY(0); }
+      68% { opacity: .83; transform: translateY(-1.5px); }
+    }
+    @keyframes founderEcho {
+      0%, 59%, 78%, 100% { opacity: 0; transform: translateX(0); }
+      68% { opacity: .45; transform: translateX(3px); }
+    }
+    @keyframes founderScan {
+      0%, 58% { background-position: 0 115%, 0 0; opacity: .18; }
+      66% { opacity: .66; }
+      78%, 100% { background-position: 0 -15%, 0 0; opacity: .18; }
     }
     .founderCopy { min-width: 0; align-self: center; padding-block: 4px; }
     .founderByline { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin-bottom: 1.05rem; }
@@ -800,10 +842,13 @@
     .founderStory p { margin: 1em 0 0; }
     @media (max-width: 680px) {
       .founderCard { grid-template-columns: minmax(0, 1fr); gap: 23px; border-radius: 22px; }
-      .founderPortrait { aspect-ratio: 5 / 4; object-position: center 26%; }
+      .founderScene { width: 100%; aspect-ratio: 1.28; }
+      .founderWiring { inset-inline: -8%; width: 116%; }
       .founderByline { margin-bottom: .85rem; }
     }
     @media (prefers-reduced-motion: reduce) {
+      .founderProjection, .founderWiring .signal { animation: none; }
+      .founderProjection::before, .founderProjection::after { display: none; animation: none; }
       .founderTitle.isWriting .founderLine, .founderTitle.isWriting::after { opacity: 1; }
       .founderTitle.isWriting .founderInk { display: none; }
     }
@@ -1267,7 +1312,32 @@
     </section>
     <section id="matheus-caetano" aria-labelledby="founderTitle">
       <div class="founderCard">
-        <img class="founderPortrait" src="/assets/portfolio/matheus-caetano-estudio.webp" alt="Matheus Caetano" width="800" height="1000" loading="lazy" decoding="async">
+        <div class="founderScene">
+          <svg class="founderWiring" viewBox="0 0 460 400" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <defs>
+              <g id="founderTraceA">
+                <path pathLength="100" d="M-16 60H66L100 94H153L189 130H225 M463 31H369L312 88H273L239 122"/>
+                <path pathLength="100" d="M-12 282H46L112 216H153L197 172V144H232"/>
+              </g>
+              <g id="founderTraceB">
+                <path pathLength="100" d="M-20 142H86L113 115H150L185 150H229 M378 -8V16L318 76H264L235 105"/>
+                <path pathLength="100" d="M454 237H372L301 166H269L235 132"/>
+              </g>
+              <g id="founderTraceC">
+                <path pathLength="100" d="M-15 245H70L115 200H151L188 163H221 M446 96H370L341 125H282L242 150"/>
+                <path pathLength="100" d="M92 -7V33L136 77H159L207 125H234 M441 316H401L319 234V199L271 151"/>
+              </g>
+            </defs>
+            <g class="rails"><use href="#founderTraceA"/><use href="#founderTraceB"/><use href="#founderTraceC"/></g>
+            <g class="ports"><circle cx="66" cy="60" r="3"/><circle cx="112" cy="216" r="2.8"/><circle cx="370" cy="96" r="3"/><circle cx="372" cy="237" r="2.8"/><circle cx="136" cy="77" r="2.5"/><circle cx="319" cy="234" r="2.5"/></g>
+            <g class="signal" style="--wire:#a7f783;--offset:-1.6s"><use href="#founderTraceA"/></g>
+            <g class="signal" style="--wire:#78eaf4;--offset:-4.3s"><use href="#founderTraceB"/></g>
+            <g class="signal" style="--wire:#f29be7;--offset:-3s"><use href="#founderTraceC"/></g>
+          </svg>
+          <div class="founderProjection">
+            <img class="founderPortrait" src="/assets/portfolio/matheus-caetano.png" alt="Matheus Caetano" width="800" height="1000" loading="lazy" decoding="async">
+          </div>
+        </div>
         <div class="founderCopy">
           <div class="founderByline">
             <p class="founderName">Matheus Caetano <span aria-hidden="true">/</span> Go Viral</p>
