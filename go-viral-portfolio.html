@@ -2,10 +2,10 @@
 <html lang="pt-br">
 <head>
   <meta charset="utf-8" />
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico?v=goviral" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=goviral">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon.png?v=goviral">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=goviral">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Portfólio Go Viral | Sistemas, automação e e-commerce</title>
   <meta name="description" content="Conheça as soluções, projetos e planos da Go Viral para e-commerce, automação, agendamento, veículos, eventos e sistemas personalizados." />
@@ -749,6 +749,60 @@
     @media(max-width:640px){#recursos-pt,#recursos-en{padding:19px 8px 12px;border-radius:20px}.serviceShell{max-width:500px}}
     @media(max-width:560px){.serviceShell{grid-template-columns:27px minmax(0,1fr) 27px;gap:5px;padding:8px 5px 5px}.serviceRail{gap:0;padding:0 0 4px}.serviceCard{flex-basis:100%;padding:12px 15px 16px;border-radius:18px}.serviceBrand{max-width:300px;max-height:154px}.serviceRailControl{width:27px;height:27px;font-size:18px}.serviceCard h3{font-size:23px;min-height:2.1em}.serviceCard .serviceLead{font-size:11.5px}.serviceCopy{font-size:13.5px}.serviceCta{font-size:12px;min-height:44px}}
     .marketingAction .marketingTagline{font-weight:950;font-size:clamp(18px,2.4vw,24px);color:#20242b;line-height:1.2;letter-spacing:-.02em}
+    #matheus-caetano { scroll-margin-block-start: 2rem; }
+    .founderCard {
+      display: grid;
+      grid-template-columns: minmax(0, .8fr) minmax(0, 1.25fr);
+      align-items: start;
+      gap: clamp(24px, 4vw, 58px);
+      padding: clamp(18px, 3.6vw, 48px);
+      border: 1px solid #783054;
+      border-radius: 30px;
+      color: #fff7fa;
+      background: radial-gradient(ellipse at 2% 12%, #83364f, transparent 53%), linear-gradient(120deg, #55253f, #391b3b 64%, #25192d);
+      box-shadow: 0 15px 40px -24px #56213999;
+      text-align: left;
+    }
+    .founderPortrait {
+      display: block; width: 100%; height: auto; aspect-ratio: 4 / 5;
+      object-fit: cover; border-radius: 17px; border: 1px solid #ffffff36;
+    }
+    .founderCopy { min-width: 0; align-self: center; padding-block: 4px; }
+    .founderName { margin: 0 0 1.2rem; color: #ffe2cc; font-weight: 720; font-size: 15px; }
+    .founderName span { display: inline-block; margin-inline: .35em; }
+    .founderTitle {
+      position: relative; margin: 0 0 1.15rem; color: #fff;
+      font: 700 clamp(26px, 3.2vw, 43px)/1.13 Consolas, 'Courier New', monospace;
+      letter-spacing: -.05em; text-transform: uppercase; text-align: left;
+    }
+    .founderTitle::after, .founderInk::after { content: ''; display: inline-block; width: .43em; height: .17em; background: #d3fd85; margin-inline-start: .12em; }
+    .founderInk { display: none; position: absolute; inset: 0; }
+    .founderTitle.isWriting .founderLine, .founderTitle.isWriting::after { opacity: 0; }
+    .founderTitle.isWriting .founderInk { display: block; }
+    .founderIntro, .founderStory p { color: #fff1f4; font-size: clamp(16px, 1.45vw, 18px); line-height: 1.65; margin: 0; max-width: 56ch; }
+    .founderStory { margin-top: 1.4rem; }
+    .founderStory summary {
+      display: inline-flex; gap: .75rem; align-items: center; min-height: 44px;
+      padding: 8px 18px; border-radius: 999px; list-style: none; cursor: pointer;
+      color: #321b34; background: #ffe3d4; font-weight: 750;
+    }
+    .founderStory summary::-webkit-details-marker { display: none; }
+    .founderStory summary::after { content: '+'; font: 700 20px/1 monospace; }
+    .founderStory[open] summary::after { content: '−'; }
+    .founderStory summary:hover { background: white; }
+    .founderStory summary:focus-visible { outline: 3px solid #d3fd85; outline-offset: 4px; }
+    .founderStory .whenOpen, .founderStory[open] .whenClosed { display: none; }
+    .founderStory[open] .whenOpen { display: inline; }
+    .founderStory p { margin: 1em 0 0; }
+    @media (max-width: 680px) {
+      .founderCard { grid-template-columns: minmax(0, 1fr); gap: 23px; border-radius: 22px; }
+      .founderPortrait { aspect-ratio: 5 / 4; object-position: center 26%; }
+      .founderName { margin-bottom: .85rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .founderTitle.isWriting .founderLine, .founderTitle.isWriting::after { opacity: 1; }
+      .founderTitle.isWriting .founderInk { display: none; }
+    }
   </style>
 </head>
 <body>
@@ -1207,6 +1261,21 @@
         </div>
       </div>
     </section>
+    <section id="matheus-caetano" aria-labelledby="founderTitle">
+      <div class="founderCard">
+        <img class="founderPortrait" src="/assets/portfolio/matheus-caetano-estudio.webp" alt="Matheus Caetano" width="800" height="1000" loading="lazy" decoding="async">
+        <div class="founderCopy">
+          <p class="founderName">Matheus Caetano <span aria-hidden="true">/</span> Go Viral</p>
+          <h2 class="founderTitle" id="founderTitle"><span class="founderLine" data-pt="Quem é o Matheus?" data-en="Who is Matheus?">Quem é o Matheus?</span><span class="founderInk" aria-hidden="true"></span></h2>
+          <p class="founderIntro" data-pt="Comecei a empreender aos nove anos, no Brasil. Quando vim para a Irlanda, trouxe comigo o gosto de fazer as coisas com as minhas próprias mãos. Se o meu nome está num trabalho, quero poder olhar-te nos olhos e explicar cada escolha que fiz." data-en="I started my first business at nine, in Brazil. When I moved to Ireland, I brought my love of making things with my own hands. If my name is on a piece of work, I want to be able to look you in the eye and explain every choice I made.">Comecei a empreender aos nove anos, no Brasil. Quando vim para a Irlanda, trouxe comigo o gosto de fazer as coisas com as minhas próprias mãos. Se o meu nome está num trabalho, quero poder olhar-te nos olhos e explicar cada escolha que fiz.</p>
+          <details class="founderStory">
+            <summary><span class="whenClosed" data-pt="Ver mais" data-en="Read more">Ver mais</span><span class="whenOpen" data-pt="Ver menos" data-en="Read less">Ver menos</span></summary>
+            <p data-pt="Sou fotógrafo. Também faço yakisoba e moldo docinhos brasileiros, um a um, em forma de maçã, pera ou morango. A minha vida na Irlanda também tem espaço para essas coisas que me ligam ao Brasil. E acho graça que, para me conheceres bem, seja preciso ver-me tanto na cozinha como atrás de uma câmara ou ao teclado." data-en="I’m a photographer. I also cook yakisoba and make Brazilian sweets by hand, shaping each one into a tiny apple, pear or strawberry. Those are some of the ways Brazil is still part of my everyday life in Ireland. To get to know me properly, you’d have to spend a little time in my kitchen, behind the camera and at my keyboard.">Sou fotógrafo. Também faço yakisoba e moldo docinhos brasileiros, um a um, em forma de maçã, pera ou morango. A minha vida na Irlanda também tem espaço para essas coisas que me ligam ao Brasil. E acho graça que, para me conheceres bem, seja preciso ver-me tanto na cozinha como atrás de uma câmara ou ao teclado.</p>
+            <p data-pt="Sei o que é pôr dinheiro do próprio bolso numa ideia. Por isso, quando alguém me confia a sua, começo por ouvir. Explico o que está incluído, o que vai custar manter e o que a pessoa poderá gerir sozinha. Depois mostro o trabalho, ponho-o nas suas mãos e pergunto o que mudaria. É assim que gosto de ganhar a confiança de quem trabalha comigo." data-en="I know what it feels like to put your own money into an idea. When someone trusts me with theirs, I listen first. I explain what’s included, what it will cost to keep things running and what they’ll be able to manage themselves. Then I put the work in their hands and ask what they’d change. That’s how I like to earn someone’s trust.">Sei o que é pôr dinheiro do próprio bolso numa ideia. Por isso, quando alguém me confia a sua, começo por ouvir. Explico o que está incluído, o que vai custar manter e o que a pessoa poderá gerir sozinha. Depois mostro o trabalho, ponho-o nas suas mãos e pergunto o que mudaria. É assim que gosto de ganhar a confiança de quem trabalha comigo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="footer"><strong>Go Viral</strong> — <span data-pt="tecnologia para negócios que querem crescer." data-en="technology for businesses ready to grow.">tecnologia para negócios que querem crescer.</span></footer>
@@ -1432,6 +1501,10 @@
         document.querySelector('.projectStage').setAttribute('aria-label',lang==='pt'?'Apresentação do projeto':'Project presentation');
         document.querySelector('.galleryControl.prev').setAttribute('aria-label',lang==='pt'?'Tela anterior':'Previous slide');document.querySelector('.galleryControl.next').setAttribute('aria-label',lang==='pt'?'Próxima tela':'Next slide');
         resetTerminalStory(lang);updateModalLanguage();renderProject();renderServiceGallery();requestAnimationFrame(updateRailControls);
+        if (previousFounderLanguage !== lang) {
+          previousFounderLanguage = lang;
+          prepareFounderTitle();
+        }
         localStorage.setItem('goviral-language',lang);
       }
 
@@ -1548,6 +1621,36 @@
         terminalObserver.observe(storyTerminal);
       }
       lessTerminalMotion.addEventListener('change',event=>{if(event.matches)finishTerminalStory();});
+      const founderTitle = document.getElementById('founderTitle');
+      const founderLine = founderTitle.querySelector('.founderLine');
+      const founderInk = founderTitle.querySelector('.founderInk');
+      let previousFounderLanguage, founderObserver, founderFrame;
+      function stopFounderTitle() {
+        founderObserver?.disconnect();
+        cancelAnimationFrame(founderFrame);
+        founderTitle.classList.remove('isWriting');
+        founderInk.textContent = '';
+      }
+      function prepareFounderTitle() {
+        stopFounderTitle();
+        if (lessTerminalMotion.matches || !('IntersectionObserver' in window)) return;
+        founderObserver = new IntersectionObserver(entries => {
+          if (!entries.some(entry => entry.isIntersecting)) return;
+          founderObserver.disconnect();
+          const letters = Array.from(founderLine.textContent);
+          const start = performance.now();
+          founderTitle.classList.add('isWriting');
+          function write(now) {
+            const count = Math.floor((now - start) / 58);
+            if (count >= letters.length) { stopFounderTitle(); return; }
+            founderInk.textContent = letters.slice(0, count).join('');
+            founderFrame = requestAnimationFrame(write);
+          }
+          founderFrame = requestAnimationFrame(write);
+        }, {threshold: .6});
+        founderObserver.observe(founderTitle);
+      }
+      lessTerminalMotion.addEventListener('change', stopFounderTitle);
       setLanguage(localStorage.getItem('goviral-language')==='en'?'en':'pt');
     })();
   </script>
