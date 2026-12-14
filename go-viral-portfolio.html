@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="en-IE">
 <head>
   <meta charset="utf-8" />
 <link rel="icon" href="/favicon.ico?v=goviral" sizes="any">
@@ -7,12 +7,13 @@
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png?v=goviral">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=goviral">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Portfólio Go Viral | Sistemas, automação e e-commerce</title>
-  <meta name="description" content="Conheça as soluções, projetos e planos da Go Viral para e-commerce, automação, agendamento, veículos, eventos e sistemas personalizados." />
+  <title>Go Viral Digital Solutions | Websites, apps and online shops</title>
+  <link rel="preload" as="image" href="assets/portfolio/logo-go-viral-original.png" fetchpriority="high">
+  <meta name="description" content="Explore websites, online shops and booking systems built by Go Viral. See how we help businesses take orders, reach local customers and save time on admin." />
   <meta name="theme-color" content="#ffffff" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Go Viral | E-commerce e sistemas profissionais" />
-  <meta property="og:description" content="Tecnologia para vender, automatizar e organizar seu negócio com suporte próximo." />
+  <meta property="og:title" content="Go Viral Digital Solutions | Websites, apps and online shops" />
+  <meta property="og:description" content="Explore websites, online shops and booking systems built by Go Viral. See how we help businesses take orders, reach local customers and save time on admin." />
   <meta property="og:image" content="https://matheus-caetano.com/og.png" />
   <meta property="og:url" content="https://matheus-caetano.com/go-viral-portfolio.html" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -690,7 +691,7 @@
     /* Equal-sized central Go Viral flyer on white, and visibly rounded presentation artwork. */
     .creativeVisual{height:145px}
     .brandExample.promoFront{left:50%;top:6px;bottom:auto;width:var(--sampleWidth);height:calc(var(--sampleWidth) * 1.49);background:#fff;border:1.4px solid #ffffffc9;padding:7px 4px 6px;gap:5px;justify-content:center;box-shadow:0 8px 15px #170a4870;transform:translateX(-50%) rotate(0);z-index:8}
-    .brandExample .promoBrand{width:100%;aspect-ratio:1;height:auto;flex:0 0 auto;background:url(assets/portfolio/logo-go-viral-original.png) center/contain no-repeat;mix-blend-mode:normal}
+    .brandExample .promoBrand{width:100%;aspect-ratio:1;height:auto;flex:0 0 auto;background:none;display:block;mix-blend-mode:normal}
     .brandExample .brandHeadline{font-size:7.2px;color:#252327}
     .brandExample .promoHeadline{width:75%;height:3px;background:linear-gradient(90deg,#68d222,#10bfe7,#8244d6,#f82592,#ff8a13)}
     .brandExample .promoText,.brandExample i{display:none}
@@ -852,6 +853,26 @@
       .founderTitle.isWriting .founderLine, .founderTitle.isWriting::after { opacity: 1; }
       .founderTitle.isWriting .founderInk { display: none; }
     }
+    .brandLogo{aspect-ratio:1}
+    .heroSummary{max-width:60ch;margin:-4px auto 23px;font-size:clamp(16px,1.6vw,20px);line-height:1.5;color:var(--muted);text-wrap:balance}
+    .hero h1{text-wrap:balance}
+    .langBtn:focus-visible,.brandLogoLink:focus-visible{outline:3px solid var(--violet);outline-offset:4px;border-radius:32px}
+    *,*::before,*::after{scrollbar-width:none}
+    *::-webkit-scrollbar{display:none;width:0;height:0}
+    @media(prefers-reduced-motion:no-preference){
+      .brandLogo.isPreparing .gvDrawing{visibility:hidden}
+      .brandLogo.isDrawing .gvDrawing{mask:url(#gvBrush)}
+      .isDrawing #gvBrush path{stroke-dasharray:1 1;animation:drawGoViral var(--time) cubic-bezier(.36,.1,.25,1) var(--delay) both}
+      .inkRing{--time:1.08s;--delay:0s}
+      .inkTarget{--time:.85s;--delay:.12s}
+      .inkArrow{--time:.72s;--delay:.28s}
+      .inkColour{--time:.57s;--delay:.44s}
+      .inkName{--time:.53s;--delay:.74s}
+      .inkLine{--time:.38s;--delay:1.06s}
+      .isDrawing .inkFinish{animation:finishGoViral .27s ease 1.21s both}
+      @keyframes drawGoViral{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+      @keyframes finishGoViral{from{opacity:0}to{opacity:1}}
+    }
   </style>
 </head>
 <body>
@@ -892,11 +913,58 @@
     </svg>
   <nav class="top">
     <div class="wrap">
-      <a class="brandLogoLink" href="index.html" aria-label="Go Viral"><img class="brandLogo" src="assets/portfolio/logo-go-viral-original.png" alt="Go Viral Digital Solution" width="2048" height="2048"></a>
+      <a class="brandLogoLink" href="index.html" aria-label="Go Viral Digital Solutions">
+        <svg class="brandLogo" viewBox="0 0 2048 2048" width="2048" height="2048" role="img" aria-labelledby="gvMarkTitle">
+          <title id="gvMarkTitle">Go Viral Digital Solutions</title>
+          <defs>
+            <!-- Keep the original artwork. The closing S comes from the same printed line. -->
+            <image id="gvSource" href="assets/portfolio/logo-go-viral-original.png" width="2048" height="2048"/>
+            <clipPath id="gvArtwork" clipPathUnits="userSpaceOnUse">
+              <path clip-rule="evenodd" d="M0 0H2048V2048H0Z M480 1509H1610V1586H480Z"/>
+            </clipPath>
+            <clipPath id="gvWords"><rect x="511" y="1509" width="902" height="77"/></clipPath>
+            <clipPath id="gvLetter"><rect x="1021" y="1509" width="49" height="77"/></clipPath>
+            <clipPath id="gvDash"><rect x="1425" y="1509" width="156" height="77"/></clipPath>
+            <g id="gvMark">
+              <use href="#gvSource" clip-path="url(#gvArtwork)"/>
+              <use href="#gvSource" clip-path="url(#gvWords)" x="0" transform="translate(-24 0)"/>
+              <use href="#gvSource" clip-path="url(#gvLetter)" transform="translate(362 0)"/>
+              <use href="#gvSource" clip-path="url(#gvDash)" transform="translate(24 0)"/>
+            </g>
+            <mask id="gvBrush" maskUnits="userSpaceOnUse" x="0" y="0" width="2048" height="2048" style="mask-type:alpha">
+              <g fill="none" stroke="#fff">
+                <path class="inkRing" pathLength="1" stroke-width="194" d="M424 1616a849 849 0 1 1 1201-1201a849 849 0 1 1-1201 1201"/>
+                <path class="inkTarget" pathLength="1" stroke-width="408" d="M744 1083a391 391 0 1 1 553-553a391 391 0 1 1-553 553"/>
+                <path class="inkArrow" pathLength="1" stroke-width="377" d="M233 1343L1556 301"/>
+                <path class="inkColour" pathLength="1" stroke-width="273" d="M773 1280L1670 558"/>
+                <path class="inkName" pathLength="1" stroke-width="244" d="M430 1380H1632"/>
+                <path class="inkLine" pathLength="1" stroke-width="91" d="M466 1547H1625"/>
+              </g>
+              <rect class="inkFinish" width="2048" height="2048" fill="#fff"/>
+            </mask>
+          </defs>
+          <use class="gvDrawing" href="#gvMark"/>
+        </svg>
+      </a>
+      <script>
+        (() => {
+          const logo = document.querySelector('.brandLogo');
+          if (!window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches || !('decode' in Image.prototype)) return;
+          const source = new Image();
+          const finish = () => logo.classList.remove('isPreparing','isDrawing');
+          logo.classList.add('isPreparing');
+          source.src = document.getElementById('gvSource').getAttribute('href');
+          source.decode().then(() => {
+            logo.classList.replace('isPreparing','isDrawing');
+            logo.querySelector('.inkFinish').addEventListener('animationend',finish,{once:true});
+            setTimeout(finish,1800);
+          }).catch(finish);
+        })();
+      </script>
       <a class="brand" href="index.html">GO <span>VIRAL</span> PORTFOLIO</a>
-      <div class="langSwitch" role="group" aria-label="Selecionar idioma">
-        <button class="langBtn active" type="button" data-lang="pt"><span class="flag flagBrazil" aria-hidden="true"></span> PT</button>
-        <button class="langBtn" type="button" data-lang="en"><span class="flag flagIreland" aria-hidden="true"></span> EN</button>
+      <div class="langSwitch" role="group" aria-label="Choose language" data-label-pt="Selecionar idioma" data-label-en="Choose language">
+        <button class="langBtn active" type="button" lang="en-IE" data-lang="en" aria-label="English (Ireland)" aria-pressed="true"><span class="flag flagIreland" aria-hidden="true"></span> EN</button>
+        <button class="langBtn" type="button" lang="pt-BR" data-lang="pt" aria-label="Português (Brasil)" aria-pressed="false"><span class="flag flagBrazil" aria-hidden="true"></span> PT</button>
       </div>
     </div>
   </nav>
@@ -904,10 +972,11 @@
   <main class="wrap">
     <section class="hero">
       <div>
-        <h1 data-html-pt="Tecnologia para seu negócio crescer com <span>estrutura.</span>" data-html-en="Technology built to help your business grow with <span>structure.</span>">Tecnologia para seu negócio crescer com <span>estrutura.</span></h1>
+        <h1 data-html-pt="Tecnologia para seu negócio crescer com <span>estrutura.</span>" data-html-en="Take&nbsp;bookings. Sell&nbsp;online. <span>Save&nbsp;time.</span>">Take&nbsp;bookings. Sell&nbsp;online. <span>Save&nbsp;time.</span></h1>
+        <p class="heroSummary" data-pt="Criamos sites, aplicativos e lojas online que recebem pedidos e agendamentos enquanto você atende seus clientes." data-en="We build websites, apps and online shops that handle bookings and orders while you look after your customers.">We build websites, apps and online shops that handle bookings and orders while you look after your customers.</p>
         <div class="heroActions">
-          <a class="btn heroPrimary" href="#portfolio-interativo" data-pt="Ver projetos" data-en="View projects">Ver projetos</a>
-          <a class="btn dark heroSecondary" id="heroContact" href="https://wa.me/353877954824?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20proposta%20da%20Go%20Viral." target="_blank" rel="noopener noreferrer" data-pt="Solicitar proposta" data-en="Request a quote">Solicitar proposta</a>
+          <a class="btn heroPrimary" href="#portfolio-interativo" data-pt="Ver projetos" data-en="See our work">See our work</a>
+          <a class="btn dark heroSecondary" id="heroContact" href="https://wa.me/353877954824?text=Hi%20Go%20Viral%2C%20could%20I%20get%20a%20quote%20for%20my%20project%3F" target="_blank" rel="noopener noreferrer" data-pt="Solicitar proposta" data-en="Get a quote">Get a quote</a>
         </div>
 
       </div>
@@ -915,8 +984,8 @@
 
     <section id="portfolio-interativo">
       <div class="sectionHead">
-        <h2 data-html-pt="Explore os projetos <span class='red'>por dentro</span>" data-html-en="Explore the projects <span class='red'>from the inside</span>">Explore os projetos <span class="red">por dentro</span></h2>
-        <p data-pt="Escolha um projeto, navegue pelas apresentações e entenda as funcionalidades como se estivesse usando o sistema." data-en="Choose a project, browse its presentation and understand the features as if you were using the system.">Escolha um projeto, navegue pelas apresentações e entenda as funcionalidades como se estivesse usando o sistema.</p>
+        <h2 data-html-pt="Explore os projetos <span class='red'>por dentro</span>" data-html-en="Explore our <span class='red'>work</span>">Explore our <span class='red'>work</span></h2>
+        <p data-pt="Escolha um projeto, navegue pelas apresentações e entenda as funcionalidades como se estivesse usando o sistema." data-en="Choose a project to explore the customer experience and the tools behind it.">Choose a project to explore the customer experience and the tools behind it.</p>
       </div>
       <div class="projectSelector">
           <div class="projectTabs" id="projectTabs" role="tablist" aria-label="Projetos Go Viral">
@@ -928,15 +997,15 @@
           <button class="projectTab" type="button" role="tab" aria-selected="false" tabindex="-1" data-project="faella"><span class="projectLogoOrbit"><img src="assets/portfolio/logo-faella.png" alt="Logo Faella Crafts"><svg class="projectOrbit" viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle class="orbitTrack" cx="48" cy="48" r="45"/><g class="orbitPackets"><circle class="orbitTrail" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitHead" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitAccent" cx="48" cy="48" r="45" pathLength="100"/></g></svg></span><span>Faella Crafts</span></button>
           <button class="projectTab" type="button" role="tab" aria-selected="false" tabindex="-1" data-project="hs"><span class="projectLogoOrbit"><img src="assets/portfolio/logo-hs-nutrition.png" alt="Logo HS Nutrition"><svg class="projectOrbit" viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle class="orbitTrack" cx="48" cy="48" r="45"/><g class="orbitPackets"><circle class="orbitTrail" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitHead" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitAccent" cx="48" cy="48" r="45" pathLength="100"/></g></svg></span><span>HS Nutrition</span></button>
           <button class="projectTab" type="button" role="tab" aria-selected="false" tabindex="-1" data-project="vintage"><span class="projectLogoOrbit"><img src="assets/portfolio/logo-vintage-oficial.png" alt="Logo Vintage Clothes Shop"><svg class="projectOrbit" viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle class="orbitTrack" cx="48" cy="48" r="45"/><g class="orbitPackets"><circle class="orbitTrail" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitHead" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitAccent" cx="48" cy="48" r="45" pathLength="100"/></g></svg></span><span>Vintage</span></button>
-          <button class="projectTab" type="button" role="tab" aria-selected="false" tabindex="-1" data-project="caetano"><span class="projectLogoOrbit"><img src="assets/portfolio/logo-caetano-instagram.png" alt="Projeto Caetano.exe"><svg class="projectOrbit" viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle class="orbitTrack" cx="48" cy="48" r="45"/><g class="orbitPackets"><circle class="orbitTrail" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitHead" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitAccent" cx="48" cy="48" r="45" pathLength="100"/></g></svg></span><span>Caetano.exe</span></button>
+          <button class="projectTab" type="button" role="tab" aria-selected="false" tabindex="-1" data-project="caetano"><span class="projectLogoOrbit"><img src="assets/portfolio/logo-caetano-instagram.png" alt="Caetano.exe"><svg class="projectOrbit" viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle class="orbitTrack" cx="48" cy="48" r="45"/><g class="orbitPackets"><circle class="orbitTrail" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitHead" cx="48" cy="48" r="45" pathLength="100"/><circle class="orbitAccent" cx="48" cy="48" r="45" pathLength="100"/></g></svg></span><span>Caetano.exe</span></button>
           </div>
-          <p id="projectRailHint" class="projectRailHint" data-pt="Deslize para explorar os projetos" data-en="Swipe to explore the projects">Deslize para explorar os projetos</p>
+          <p id="projectRailHint" class="projectRailHint" data-pt="Deslize para explorar os projetos" data-en="Swipe to see more projects">Swipe to see more projects</p>
       </div>
       <div class="showcase">
         <div class="projectStage" role="tabpanel" aria-label="Apresentação do projeto">
           <div class="projectGallery">
             <div class="projectVisual" tabindex="0" role="button" aria-label="Abrir apresentação ampliada" aria-describedby="slideCounter">
-              <img id="projectImage" src="assets/portfolio/real-brazil-portfolio/01-capa-real-brazil.png" alt="Apresentação Real Brasil Foods" draggable="false">
+              <img id="projectImage" src="assets/portfolio/real-brazil-portfolio/01-capa-real-brazil.png" alt="Real Brasil Foods" draggable="false">
             </div>
             <div class="galleryNav" role="group" aria-label="Navegação da apresentação">
               <button class="galleryControl prev" type="button" aria-label="Tela anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
@@ -945,11 +1014,11 @@
             </div>
           </div>
           <div class="projectInfo">
-            <div class="projectKicker" id="projectType">E-COMMERCE, APLICATIVO E LOGÍSTICA</div>
+            <div class="projectKicker" id="projectType">Online shop, app and deliveries</div>
             <h3 id="projectTitle">Real Brasil Foods</h3>
-            <p id="projectDescription">E-commerce e aplicativo de produtos brasileiros na Irlanda com catálogo bilíngue, gestão de produtos, pedidos, clientes e logística em um painel administrativo. Os dados operacionais da apresentação são fictícios.</p>
+            <p id="projectDescription">Customers in Ireland can browse Brazilian groceries in English or Portuguese. The shop team manages products, orders and deliveries from one dashboard. The screens shown here use sample data.</p>
             <div class="featureChips" id="projectFeatures"></div>
-            <div class="actions"><a class="btn dark" id="projectSiteLink" href="https://www.realbrasilfoods.ie/" target="_blank" rel="noopener noreferrer" data-pt="Visitar loja online" data-en="Visit the online store">Visitar loja online</a><a class="btn" id="projectCta" href="https://wa.me/353877954824?text=Ol%C3%A1%2C%20quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20uma%20plataforma%20Go%20Viral." target="_blank" rel="noopener" data-pt="Quero algo parecido" data-en="I want something similar">Quero algo parecido</a></div>
+            <div class="actions"><a class="btn dark" id="projectSiteLink" href="https://www.realbrasilfoods.ie/" target="_blank" rel="noopener noreferrer" data-pt="Visitar loja online" data-en="Visit the shop">Visit the shop</a><a class="btn" id="projectCta" href="https://wa.me/353877954824?text=Hi%20Go%20Viral%2C%20I%20saw%20your%20work%20for%20Real%20Brasil%20Foods%20and%20would%20like%20to%20discuss%20a%20similar%20project." target="_blank" rel="noopener" data-pt="Quero algo parecido" data-en="Discuss a similar project">Discuss a similar project</a></div>
           </div>
         </div>
       </div>
@@ -957,11 +1026,11 @@
 
     <section id="tecnologias" class="techSection" aria-labelledby="techTitle">
       <div class="techHeader">
-        <p class="techKicker" data-pt="POR TRÁS DOS PROJETOS" data-en="BEHIND THE PROJECTS">POR TRÁS DOS PROJETOS</p>
-        <h2 id="techTitle" data-html-pt="Tecnologias que <span>constroem</span> soluções." data-html-en="Technology that <span>builds</span> solutions.">Tecnologias que <span>constroem</span> soluções.</h2>
-        <p data-pt="Ferramentas de desenvolvimento, infraestrutura, dados e comunicação utilizadas nos nossos projetos." data-en="Development, infrastructure, data and communication tools used across our projects.">Ferramentas de desenvolvimento, infraestrutura, dados e comunicação utilizadas nos nossos projetos.</p>
+        <p class="techKicker" data-pt="POR TRÁS DOS PROJETOS" data-en="BEHIND THE SCENES">BEHIND THE SCENES</p>
+        <h2 id="techTitle" data-html-pt="Tecnologias que <span>constroem</span> soluções." data-html-en="The tools we <span>build with</span>">The tools we <span>build with</span></h2>
+        <p data-pt="Ferramentas de desenvolvimento, infraestrutura, dados e comunicação utilizadas nos nossos projetos." data-en="We choose the right tools for each project, from hosting your website to sending booking confirmations.">We choose the right tools for each project, from hosting your website to sending booking confirmations.</p>
       </div>
-      <div class="techList" aria-label="Tecnologias Go Viral">
+      <div class="techList" aria-label="Go Viral technology" data-label-pt="Tecnologias Go Viral" data-label-en="Go Viral technology">
         <div class="techItem"><svg viewBox="0 0 24 24" aria-hidden="true" class="techLogo"><path fill="#0b0d0e" d="M.113 10.27A13.026 13.026 0 000 11.48h18.23c-.064-.125-.15-.237-.235-.347-3.117-4.027-4.793-3.677-7.19-3.78-.8-.034-1.34-.048-4.524-.048-1.704 0-3.555.005-5.358.01-.234.63-.459 1.24-.567 1.737h9.342v1.216H.113v.002zm18.26 2.426H.009c.02.326.05.645.094.961h16.955c.754 0 1.179-.429 1.315-.96zm-17.318 4.28s2.81 6.902 10.93 7.024c4.855 0 9.027-2.883 10.92-7.024H1.056zM11.988 0C7.5 0 3.593 2.466 1.531 6.108l4.75-.005v-.002c3.71 0 3.849.016 4.573.047l.448.016c1.563.052 3.485.22 4.996 1.364.82.621 2.007 1.99 2.712 2.965.654.902.842 1.94.396 2.934-.408.914-1.289 1.458-2.353 1.458H.391s.099.42.249.886h22.748A12.026 12.026 0 0024 12.005C24 5.377 18.621 0 11.988 0z"/></svg><strong>Railway</strong></div>
         <div class="techItem"><svg viewBox="0 0 24 24" aria-hidden="true" class="techLogo"><path fill="#181717" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.87 10.91c.57.1.79-.25.79-.55v-2.14c-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.27-1.68-1.27-1.68-1.04-.72.08-.71.08-.71 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.67 1.25 3.32.95.1-.74.4-1.25.73-1.53-2.56-.29-5.25-1.28-5.25-5.69 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.97 10.97 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.73.8 1.18 1.83 1.18 3.08 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.05.78 2.12v3.17c0 .3.21.66.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg><strong>GitHub</strong></div>
         <div class="techItem"><svg viewBox="0 0 64 64" aria-hidden="true" class="techLogo"><rect x="3" y="3" width="58" height="58" rx="4" fill="#f7df1e"/><text x="55" y="51" text-anchor="end" font-size="29" font-family="Arial,sans-serif" font-weight="900" fill="#141414">JS</text></svg><strong>JavaScript</strong></div>
@@ -978,33 +1047,33 @@
 
     <section id="marketing" class="marketingSection" aria-labelledby="marketingTitle">
       <div class="marketingIntro">
-        <p class="marketingKicker" data-pt="PUBLICIDADE E PRESENÇA DIGITAL" data-en="ADVERTISING AND DIGITAL PRESENCE">PUBLICIDADE E PRESENÇA DIGITAL</p>
-        <h2 id="marketingTitle" data-html-pt="Seu sistema pronto. Sua marca <span>em movimento.</span>" data-html-en="Your system is ready. Your brand <span>in motion.</span>">Seu sistema pronto. Sua marca <span>em movimento.</span></h2>
-        <p data-pt="A Go Viral também pode preparar a comunicação para apresentar seu site, produtos e serviços ao público certo." data-en="Go Viral can also prepare the communication that introduces your website, products and services to the right audience.">A Go Viral também pode preparar a comunicação para apresentar seu site, produtos e serviços ao público certo.</p>
+        <p class="marketingKicker" data-pt="PUBLICIDADE E PRESENÇA DIGITAL" data-en="DIGITAL MARKETING">DIGITAL MARKETING</p>
+        <h2 id="marketingTitle" data-html-pt="Seu sistema pronto. Sua marca <span>em movimento.</span>" data-html-en="Help customers <span>find you.</span>">Help customers <span>find you.</span></h2>
+        <p data-pt="A Go Viral também pode preparar a comunicação para apresentar seu site, produtos e serviços ao público certo." data-en="We help people find your business on Google and social media, then give them a clear way to book, buy or get in touch.">We help people find your business on Google and social media, then give them a clear way to book, buy or get in touch.</p>
       </div>
       <div class="marketingGrid">
         <article class="marketingCard creativeCard">
           <div class="marketingVisual creativeVisual" aria-hidden="true">
-            <div class="campaignExample snackbarExample"><div class="flyerHeader"><span class="flyerCategory" data-pt="LANCHONETE" data-en="SNACK BAR">LANCHONETE</span><strong data-pt="SABOR QUE CONQUISTA" data-en="TASTE TO LOVE">SABOR QUE CONQUISTA</strong></div><img src="assets/portfolio/promo-samples/snackbar.webp" alt="" loading="lazy" decoding="async"><span class="flyerCTA" data-pt="Ver menu" data-en="View menu">Ver menu</span></div>
-            <div class="campaignExample marketExample"><div class="flyerHeader"><span class="flyerCategory" data-pt="MERCADO" data-en="MARKET">MERCADO</span><strong data-pt="FRESCURA TODO O DIA" data-en="FRESH EVERY DAY">FRESCURA TODO O DIA</strong></div><img src="assets/portfolio/promo-samples/market.webp" alt="" loading="lazy" decoding="async"><span class="flyerCTA" data-pt="Ver seleção" data-en="View selection">Ver seleção</span></div>
+            <div class="campaignExample snackbarExample"><div class="flyerHeader"><span class="flyerCategory" data-pt="LANCHONETE" data-en="BURGER BAR">BURGER BAR</span><strong data-pt="SABOR QUE CONQUISTA" data-en="FRESH OFF THE GRILL">FRESH OFF THE GRILL</strong></div><img src="assets/portfolio/promo-samples/snackbar.webp" alt="" loading="lazy" decoding="async"><span class="flyerCTA" data-pt="Ver menu" data-en="See the menu">See the menu</span></div>
+            <div class="campaignExample marketExample"><div class="flyerHeader"><span class="flyerCategory" data-pt="MERCADO" data-en="GROCERY SHOP">GROCERY SHOP</span><strong data-pt="FRESCURA TODO O DIA" data-en="FRESH EVERY DAY">FRESH EVERY DAY</strong></div><img src="assets/portfolio/promo-samples/market.webp" alt="" loading="lazy" decoding="async"><span class="flyerCTA" data-pt="Ver seleção" data-en="Shop now">Shop now</span></div>
 
-            <div class="miniCampaign promoFront brandExample"><div class="promoBrand"></div><span class="brandHeadline" data-pt="A TUA MARCA" data-en="YOUR BRAND">A TUA MARCA</span><span class="promoHeadline"></span><span class="promoText"></span><i></i></div>
-            <div class="campaignExample clothingExample"><div class="flyerHeader"><span class="flyerCategory" data-pt="LOJA DE ROUPA" data-en="CLOTHING SHOP">LOJA DE ROUPA</span><strong data-pt="A TUA MODA" data-en="YOUR STYLE">A TUA MODA</strong></div><img src="assets/portfolio/promo-samples/clothing.webp" alt="" loading="lazy" decoding="async"><span class="flyerCTA" data-pt="Descobre" data-en="Explore">Descobre</span></div>
-            <div class="campaignExample makeupExample"><div class="flyerHeader"><span class="flyerCategory" data-pt="MAQUILHAGEM" data-en="MAKEUP SHOP">MAQUILHAGEM</span><strong data-pt="BELEZA & COR" data-en="BEAUTY & COLOUR">BELEZA & COR</strong></div><img src="assets/portfolio/promo-samples/makeup.webp" alt="" loading="lazy" decoding="async"><span class="flyerCTA" data-pt="Descobre" data-en="Explore">Descobre</span></div>
+            <div class="miniCampaign promoFront brandExample"><svg class="promoBrand" viewBox="0 0 2048 2048" aria-hidden="true"><use href="#gvMark"/></svg><span class="brandHeadline" data-pt="A TUA MARCA" data-en="YOUR BRAND">YOUR BRAND</span><span class="promoHeadline"></span><span class="promoText"></span><i></i></div>
+            <div class="campaignExample clothingExample"><div class="flyerHeader"><span class="flyerCategory" data-pt="LOJA DE ROUPA" data-en="FASHION">FASHION</span><strong data-pt="A TUA MODA" data-en="FIND YOUR FIT">FIND YOUR FIT</strong></div><img src="assets/portfolio/promo-samples/clothing.webp" alt="" loading="lazy" decoding="async"><span class="flyerCTA" data-pt="Descobre" data-en="Shop the range">Shop the range</span></div>
+            <div class="campaignExample makeupExample"><div class="flyerHeader"><span class="flyerCategory" data-pt="MAQUILHAGEM" data-en="MAKE-UP">MAKE-UP</span><strong data-pt="BELEZA & COR" data-en="ADD SOME COLOUR">ADD SOME COLOUR</strong></div><img src="assets/portfolio/promo-samples/makeup.webp" alt="" loading="lazy" decoding="async"><span class="flyerCTA" data-pt="Descobre" data-en="Shop now">Shop now</span></div>
           </div>
-          <div class="marketingCardBody"><span class="marketingLabel" data-pt="DESIGN E CONTEÚDO" data-en="DESIGN & CONTENT">DESIGN E CONTEÚDO</span>
-          <h3 data-pt="Criação de materiais promocionais" data-en="Promotional creative">Criação de materiais promocionais</h3>
-          <p data-pt="Artes, carrosséis, conteúdos para redes sociais e anúncios para apresentar a sua marca, o seu site, os seus produtos ou serviços de forma profissional." data-en="Visual assets, carousels, social content and ads that present your brand, website, products or services professionally.">Artes, carrosséis, conteúdos para redes sociais e anúncios para apresentar a sua marca, o seu site, os seus produtos ou serviços de forma profissional.</p></div>
+          <div class="marketingCardBody"><span class="marketingLabel" data-pt="DESIGN E CONTEÚDO" data-en="DESIGN & CONTENT">DESIGN & CONTENT</span>
+          <h3 data-pt="Criação de materiais promocionais" data-en="Design for ads and social media">Design for ads and social media</h3>
+          <p data-pt="Artes, carrosséis, conteúdos para redes sociais e anúncios para apresentar a sua marca, o seu site, os seus produtos ou serviços de forma profissional." data-en="We design adverts, social posts and carousels that show what you offer and give customers a reason to click.">We design adverts, social posts and carousels that show what you offer and give customers a reason to click.</p></div>
         </article>
         <article class="marketingCard seoCard">
           <div class="marketingVisual platformVisual">
             <div class="platformBadge" role="img" aria-label="Google Search"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285f4" d="M44.5 24.5c0-1.4-.1-2.7-.4-4H24v7.6h11.5c-.5 2.5-1.9 4.7-4 6.1v5h6.6c3.9-3.6 6.4-8.8 6.4-14.7z"/><path fill="#34a853" d="M24 45c5.6 0 10.3-1.9 13.7-5.2l-6.6-5.1c-1.8 1.2-4.2 2-7.1 2-5.4 0-10-3.7-11.6-8.6H5.6v5.3C9 40.2 15.9 45 24 45z"/><path fill="#fbbc05" d="M12.4 28.1a13 13 0 0 1 0-8.2v-5.3H5.6a20.6 20.6 0 0 0 0 18.8z"/><path fill="#ea4335" d="M24 11.3c3 0 5.8 1.1 8 3.1l6-6C34.4 5 29.7 3 24 3 15.9 3 9 7.8 5.6 14.6l6.8 5.3c1.6-5 6.2-8.6 11.6-8.6z"/></svg></div>
             <div class="platformBadge" role="img" aria-label="Google Maps"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3a16 16 0 0 0-16 16c0 11 16 26 16 26s16-15 16-26A16 16 0 0 0 24 3z" fill="#34a853"/><path d="M24 3A16 16 0 0 0 8 19c0 4.4 2.5 9.6 5.6 13.8L33.8 6.3A16 16 0 0 0 24 3z" fill="#4285f4"/><path d="M24 45S40 30 40 19a16 16 0 0 0-6.3-12.7L16.2 29.4z" fill="#fbbc05"/><path d="M12 8.8A16 16 0 0 0 8 19c0 4.1 2 8.7 5.6 13.8l10.6-14z" fill="#ea4335"/><circle cx="24" cy="19" r="6.6" fill="#fff"/></svg></div>
-            <div class="platformBadge searchBadge" role="img" aria-label="Pesquisa local / Local search"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="21" cy="21" r="13" stroke="#08765c" stroke-width="3.7"/><path d="m30.5 30.5 10 10M14 21h14M21 14v14" stroke="#08765c" stroke-linecap="round" stroke-width="3.7"/></svg></div>
+            <div class="platformBadge searchBadge" role="img" aria-label="Local search" data-label-pt="Pesquisa local" data-label-en="Local search"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="21" cy="21" r="13" stroke="#08765c" stroke-width="3.7"/><path d="m30.5 30.5 10 10M14 21h14M21 14v14" stroke="#08765c" stroke-linecap="round" stroke-width="3.7"/></svg></div>
           </div>
-          <div class="marketingCardBody"><span class="marketingLabel" data-pt="PRESENÇA DIGITAL" data-en="DIGITAL PRESENCE">PRESENÇA DIGITAL</span>
-          <h3 data-pt="SEO e pesquisa local" data-en="SEO and local search">SEO e pesquisa local</h3>
-          <p data-pt="Estrutura do site, conteúdo e otimizações on-page para facilitar a indexação no Google e melhorar a presença nas pesquisas relevantes da sua região." data-en="Website structure, content and on-page optimisation to support Google indexing and visibility in relevant local searches.">Estrutura do site, conteúdo e otimizações on-page para facilitar a indexação no Google e melhorar a presença nas pesquisas relevantes da sua região.</p></div>
+          <div class="marketingCardBody"><span class="marketingLabel" data-pt="PRESENÇA DIGITAL" data-en="LOCAL VISIBILITY">LOCAL VISIBILITY</span>
+          <h3 data-pt="SEO e pesquisa local" data-en="Local search and SEO">Local search and SEO</h3>
+          <p data-pt="Estrutura do site, conteúdo e otimizações on-page para facilitar a indexação no Google e melhorar a presença nas pesquisas relevantes da sua região." data-en="We organise your pages around the services you offer and the areas you cover, so local customers can find you on Google.">We organise your pages around the services you offer and the areas you cover, so local customers can find you on Google.</p></div>
         </article>
         <article class="marketingCard socialCard">
           <div class="marketingVisual platformVisual">
@@ -1012,135 +1081,135 @@
             <div class="platformBadge" role="img" aria-label="Facebook"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#0866ff"/><path fill="#fff" d="M27 43V29h5l.8-6.5H27v-4c0-1.8.6-3.1 3.2-3.1h3.1V9.7c-.5-.1-2.6-.3-4.6-.3-4.8 0-8 2.7-8 8v5.1h-5.5V29h5.5v14z"/></svg></div>
             <div class="platformBadge" role="img" aria-label="Meta"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 25c-4-6-7-12-13-12-6.2 0-8.7 8-8.7 14.3 0 5 2.9 8 6.5 8 6.8 0 11.1-11.6 15.2-16.6 4.9-5.9 9.3-7.1 13.1-3.2 4.4 4.5 6.2 15 2 18.5-4.5 3.8-9.2-3-15.1-9z" stroke="#0866ff" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
           </div>
-          <div class="marketingCardBody"><span class="marketingLabel" data-pt="CAMPANHAS NAS REDES" data-en="SOCIAL CAMPAIGNS">CAMPANHAS NAS REDES</span>
-          <h3 data-pt="Anúncios no Instagram e Facebook" data-en="Instagram and Facebook ads">Anúncios no Instagram e Facebook</h3>
-          <p data-pt="Planeamento de campanhas por objetivo, região, público e interesses relevantes, com criativos alinhados ao seu negócio e acompanhamento de resultados." data-en="Campaign planning by objective, region, relevant audiences and interests, with creatives aligned to your business and performance monitoring.">Planeamento de campanhas por objetivo, região, público e interesses relevantes, com criativos alinhados ao seu negócio e acompanhamento de resultados.</p></div>
+          <div class="marketingCardBody"><span class="marketingLabel" data-pt="CAMPANHAS NAS REDES" data-en="SOCIAL MEDIA">SOCIAL MEDIA</span>
+          <h3 data-pt="Anúncios no Instagram e Facebook" data-en="Instagram and Facebook ads">Instagram and Facebook ads</h3>
+          <p data-pt="Planeamento de campanhas por objetivo, região, público e interesses relevantes, com criativos alinhados ao seu negócio e acompanhamento de resultados." data-en="We plan campaigns around your goals, reach people in the areas you serve and track which ads bring in enquiries.">We plan campaigns around your goals, reach people in the areas you serve and track which ads bring in enquiries.</p></div>
         </article>
         <article class="marketingCard googleAdsCard">
           <div class="marketingVisual platformVisual">
             <div class="platformBadge googleAdsBadge" role="img" aria-label="Google Ads"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M30.5 7a8 8 0 0 1 10.9 3l11 19.3-13.9 8L27.5 18a8 8 0 0 1 3-11z" fill="#4285f4" transform="translate(-8 0)"/><path d="M9 34.6 23.5 10a8 8 0 0 1 13.8 8L22.7 42.6z" fill="#fbbc04"/><circle cx="15.7" cy="38.2" r="8" fill="#34a853"/></svg></div>
-            <div class="platformBadge searchBadge" role="img" aria-label="Anúncios de pesquisa / Search advertising"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="7" width="36" height="34" rx="5" stroke="#2854c2" stroke-width="3"/><path d="M12 18h14M12 25h23M12 32h18" stroke="#2854c2" stroke-width="3" stroke-linecap="round"/><rect x="31" y="12" width="5" height="7" rx="2" fill="#34a853"/></svg></div>
+            <div class="platformBadge searchBadge" role="img" aria-label="Search ads" data-label-pt="Anúncios de pesquisa" data-label-en="Search ads"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="7" width="36" height="34" rx="5" stroke="#2854c2" stroke-width="3"/><path d="M12 18h14M12 25h23M12 32h18" stroke="#2854c2" stroke-width="3" stroke-linecap="round"/><rect x="31" y="12" width="5" height="7" rx="2" fill="#34a853"/></svg></div>
           </div>
-          <div class="marketingCardBody"><span class="marketingLabel" data-pt="TRÁFEGO DE PESQUISA" data-en="SEARCH ADVERTISING">TRÁFEGO DE PESQUISA</span>
+          <div class="marketingCardBody"><span class="marketingLabel" data-pt="TRÁFEGO DE PESQUISA" data-en="SEARCH ADVERTISING">SEARCH ADVERTISING</span>
           <h3 data-pt="Google Ads" data-en="Google Ads">Google Ads</h3>
-          <p data-pt="Campanhas de pesquisa para apresentar os seus serviços quando pessoas procuram soluções semelhantes no Google, com páginas de destino e acompanhamento de desempenho." data-en="Search campaigns to present your services when people look for similar solutions on Google, with landing pages and performance monitoring.">Campanhas de pesquisa para apresentar os seus serviços quando pessoas procuram soluções semelhantes no Google, com páginas de destino e acompanhamento de desempenho.</p></div>
+          <p data-pt="Campanhas de pesquisa para apresentar os seus serviços quando pessoas procuram soluções semelhantes no Google, com páginas de destino e acompanhamento de desempenho." data-en="Reach people who are already searching for your services. We write the ads, build the landing pages and track enquiries.">Reach people who are already searching for your services. We write the ads, build the landing pages and track enquiries.</p></div>
         </article>
       </div>
       <div class="marketingAction">
-        <p class="marketingTagline" data-pt="Viralizar não é sorte, é estratégia." data-en="Going viral is not luck, it is strategy.">Viralizar não é sorte, é estratégia.</p>
-        <a class="btn" href="https://wa.me/353877954824?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20proposta%20de%20divulga%C3%A7%C3%A3o%20com%20a%20Go%20Viral." target="_blank" rel="noopener" data-pt="Solicitar proposta de publicidade" data-en="Request a marketing proposal">Solicitar proposta de publicidade</a>
+        <p class="marketingTagline" data-pt="Viralizar não é sorte, é estratégia." data-en="Going viral starts with a strategy.">Going viral starts with a strategy.</p>
+        <a class="btn" id="marketingContact" href="https://wa.me/353877954824?text=Hi%20Go%20Viral%2C%20could%20we%20discuss%20a%20marketing%20campaign%20for%20my%20business%3F" target="_blank" rel="noopener" data-pt="Solicitar proposta de publicidade" data-en="Discuss a campaign">Discuss a campaign</a>
       </div>
     </section>
 
     <section id="servicos-publicidade" class="serviceGallery" aria-labelledby="serviceTitle">
       <div class="sectionHead">
-        <h2 id="serviceTitle" data-html-pt="Conheça os nossos <span class='red'>serviços</span>" data-html-en="Explore our <span class='red'>services</span>">Conheça os nossos <span class="red">serviços</span></h2>
-        <p data-pt="Descubra soluções digitais para o seu negócio. Deslize os cartões e fale diretamente connosco sobre o serviço de que precisa." data-en="Discover digital solutions for your business. Swipe through the cards and contact us directly about the service you need.">Descubra soluções digitais para o seu negócio. Deslize os cartões e fale diretamente connosco sobre o serviço de que precisa.</p>
+        <h2 id="serviceTitle" data-html-pt="Conheça os nossos <span class='red'>serviços</span>" data-html-en="How we can <span class='red'>help</span>">How we can <span class='red'>help</span></h2>
+        <p data-pt="Descubra soluções digitais para o seu negócio. Deslize os cartões e fale diretamente connosco sobre o serviço de que precisa." data-en="Choose a service to ask us about it on WhatsApp.">Choose a service to ask us about it on WhatsApp.</p>
       </div>
       <div class="serviceShell">
         <button class="serviceRailControl servicePrev" type="button" aria-label="Serviços anteriores">‹</button>
         <div class="serviceRail" id="serviceRail" aria-label="Serviços Go Viral" tabindex="0">
-          <article class="serviceCard" data-service-pt="desenvolvimento de website" data-service-en="website development">
-            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solution"></div>
-            <h3><span data-pt="Website desenvolvido" data-en="Websites built">Website desenvolvido</span><span class="serviceColor" data-pt="à medida" data-en="for your business">à medida</span></h3>
-            <p class="serviceLead" data-pt="Desenvolvimento personalizado em código" data-en="Custom-coded web development">Desenvolvimento personalizado em código</p>
+          <article class="serviceCard" data-service-pt="desenvolvimento de website" data-service-en="a new website">
+            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solutions"></div>
+            <h3><span data-pt="Website desenvolvido" data-en="A website">A website</span><span class="serviceColor" data-pt="à medida" data-en="built for you">built for you</span></h3>
+            <p class="serviceLead" data-pt="Desenvolvimento personalizado em código" data-en="Designed around your customers">Designed around your customers</p>
             <span class="serviceLine" aria-hidden="true"></span>
-            <div class="serviceCopy"><span data-pt="Criamos o seu website de raiz, com uma estrutura adaptada ao seu negócio e acompanhamento profissional." data-en="We build your website from the ground up around your business, with professional guidance.">Criamos o seu website de raiz, com uma estrutura adaptada ao seu negócio e acompanhamento profissional.</span><strong data-pt="Loja online · Portefólio · Site institucional" data-en="Online shop · Portfolio · Company website">Loja online · Portefólio · Site institucional</strong></div>
-            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20desenvolvimento%20de%20website%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Peça um orçamento" data-en="Request a quote">Peça um orçamento</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="serviceCopy"><span data-pt="Criamos o seu website de raiz, com uma estrutura adaptada ao seu negócio e acompanhamento profissional." data-en="We build your site from scratch so visitors can find what they need, place an order or get in touch.">We build your site from scratch so visitors can find what they need, place an order or get in touch.</span><strong data-pt="Loja online · Portefólio · Site institucional" data-en="Online shops · Portfolios · Business websites">Online shops · Portfolios · Business websites</strong></div>
+            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20desenvolvimento%20de%20website%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Peça um orçamento" data-en="Get a quote">Get a quote</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             <p class="serviceSite"><a href="https://matheus-caetano.com/">matheus-caetano.com</a> · <a class="serviceSocial" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener noreferrer">@goviral.ie</a></p>
           </article>
           <article class="serviceCard" data-service-pt="desenvolvimento de aplicativos à medida" data-service-en="custom app development">
-            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solution"></div>
-            <h3><span data-pt="Desenvolvimento" data-en="Custom app">Desenvolvimento</span><span class="serviceColor" data-pt="de aplicativos" data-en="development">de aplicativos</span></h3>
-            <p class="serviceLead" data-pt="Apps à medida para o seu negócio" data-en="Apps designed around your business">Apps à medida para o seu negócio</p>
+            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solutions"></div>
+            <h3><span data-pt="Desenvolvimento" data-en="Custom app">Custom app</span><span class="serviceColor" data-pt="de aplicativos" data-en="development">development</span></h3>
+            <p class="serviceLead" data-pt="Apps à medida para o seu negócio" data-en="Give customers an easier way to book or buy">Give customers an easier way to book or buy</p>
             <span class="serviceLine" aria-hidden="true"></span>
-            <div class="serviceCopy"><span data-pt="Desenvolvemos aplicações personalizadas, com experiências adaptadas ao telemóvel e integrações relevantes para a sua operação." data-en="We develop custom applications with mobile-friendly experiences and integrations tailored to your operations.">Desenvolvemos aplicações personalizadas, com experiências adaptadas ao telemóvel e integrações relevantes para a sua operação.</span><strong data-pt="Apps móveis · PWA · Integrações" data-en="Mobile apps · PWA · Integrations">Apps móveis · PWA · Integrações</strong></div>
-            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20desenvolvimento%20de%20aplicativos%20%C3%A0%20medida%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Desenvolva a sua app" data-en="Build your app">Desenvolva a sua app</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="serviceCopy"><span data-pt="Desenvolvemos aplicações personalizadas, com experiências adaptadas ao telemóvel e integrações relevantes para a sua operação." data-en="We build apps that connect to the tools your team already uses, so you only enter information once.">We build apps that connect to the tools your team already uses, so you only enter information once.</span><strong data-pt="Apps móveis · PWA · Integrações" data-en="Mobile apps · Web apps · Integrations">Mobile apps · Web apps · Integrations</strong></div>
+            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20desenvolvimento%20de%20aplicativos%20%C3%A0%20medida%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Desenvolva a sua app" data-en="Discuss your app">Discuss your app</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             <p class="serviceSite"><a href="https://matheus-caetano.com/">matheus-caetano.com</a> · <a class="serviceSocial" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener noreferrer">@goviral.ie</a></p>
           </article>
           <article class="serviceCard" data-service-pt="tráfego pago" data-service-en="paid advertising">
-            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solution"></div>
-            <h3><span data-pt="Tráfego" data-en="Paid">Tráfego</span><span class="serviceColor" data-pt="pago" data-en="advertising">pago</span></h3>
-            <p class="serviceLead" data-pt="Mostre o seu negócio ao público certo" data-en="Reach the right audience">Mostre o seu negócio ao público certo</p>
+            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solutions"></div>
+            <h3><span data-pt="Tráfego" data-en="Paid">Paid</span><span class="serviceColor" data-pt="pago" data-en="advertising">advertising</span></h3>
+            <p class="serviceLead" data-pt="Mostre o seu negócio ao público certo" data-en="Get more local enquiries">Get more local enquiries</p>
             <span class="serviceLine" aria-hidden="true"></span>
-            <div class="serviceCopy"><span data-pt="Planeamento de anúncios no Google, Instagram e Facebook, com segmentação por região e interesses." data-en="Campaign planning for Google, Instagram and Facebook, targeted by location and interests.">Planeamento de anúncios no Google, Instagram e Facebook, com segmentação por região e interesses.</span><strong data-pt="Estratégia · Campanha · Análise" data-en="Strategy · Campaigns · Analysis">Estratégia · Campanha · Análise</strong></div>
-            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20tr%C3%A1fego%20pago%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Planeie a sua campanha" data-en="Plan your campaign">Planeie a sua campanha</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="serviceCopy"><span data-pt="Planeamento de anúncios no Google, Instagram e Facebook, com segmentação por região e interesses." data-en="We run ads on Google, Instagram and Facebook based on what you sell, where you work and who you want to reach.">We run ads on Google, Instagram and Facebook based on what you sell, where you work and who you want to reach.</span><strong data-pt="Estratégia · Campanha · Análise" data-en="Planning · Ads · Reporting">Planning · Ads · Reporting</strong></div>
+            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20tr%C3%A1fego%20pago%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Planeie a sua campanha" data-en="Plan your campaign">Plan your campaign</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             <p class="serviceSite"><a href="https://matheus-caetano.com/">matheus-caetano.com</a> · <a class="serviceSocial" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener noreferrer">@goviral.ie</a></p>
           </article>
-          <article class="serviceCard" data-service-pt="configuração de dispositivos" data-service-en="device setup">
-            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solution"></div>
-            <h3><span data-pt="Computador ou" data-en="Computer or">Computador ou</span><span class="serviceColor" data-pt="telemóvel lento?" data-en="phone running slow?">telemóvel lento?</span></h3>
-            <p class="serviceLead" data-pt="Mais praticidade no dia a dia" data-en="Make everyday technology easier">Mais praticidade no dia a dia</p>
+          <article class="serviceCard" data-service-pt="configuração de dispositivos" data-service-en="setting up a computer or phone">
+            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solutions"></div>
+            <h3><span data-pt="Computador ou" data-en="Is your device">Is your device</span><span class="serviceColor" data-pt="telemóvel lento?" data-en="slowing you down?">slowing you down?</span></h3>
+            <p class="serviceLead" data-pt="Mais praticidade no dia a dia" data-en="Help with your computer or phone">Help with your computer or phone</p>
             <span class="serviceLine" aria-hidden="true"></span>
-            <div class="serviceCopy"><span data-pt="Formatação, configuração e organização de computadores, portáteis e telemóveis." data-en="Formatting, setup and organisation of computers, laptops and mobile devices.">Formatação, configuração e organização de computadores, portáteis e telemóveis.</span><strong data-pt="Configuração · Sistema · Desempenho" data-en="Setup · System · Performance">Configuração · Sistema · Desempenho</strong></div>
-            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20configura%C3%A7%C3%A3o%20de%20dispositivos%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Fale com a Go Viral" data-en="Talk to Go Viral">Fale com a Go Viral</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="serviceCopy"><span data-pt="Formatação, configuração e organização de computadores, portáteis e telemóveis." data-en="We set up new devices, organise your files and check what’s slowing down your computer or phone.">We set up new devices, organise your files and check what’s slowing down your computer or phone.</span><strong data-pt="Configuração · Sistema · Desempenho" data-en="PCs · Laptops · Phones">PCs · Laptops · Phones</strong></div>
+            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20configura%C3%A7%C3%A3o%20de%20dispositivos%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Fale com a Go Viral" data-en="Talk to Go Viral">Talk to Go Viral</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             <p class="serviceSite"><a href="https://matheus-caetano.com/">matheus-caetano.com</a> · <a class="serviceSocial" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener noreferrer">@goviral.ie</a></p>
           </article>
-          <article class="serviceCard" data-service-pt="nuvem própria" data-service-en="a private cloud">
-            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solution"></div>
-            <h3><span data-pt="A sua própria" data-en="Your own">A sua própria</span><span class="serviceColor" data-pt="nuvem" data-en="cloud">nuvem</span></h3>
-            <p class="serviceLead" data-pt="Os seus ficheiros. Mais controlo." data-en="Your files. More control.">Os seus ficheiros. Mais controlo.</p>
+          <article class="serviceCard" data-service-pt="nuvem própria" data-service-en="private cloud storage">
+            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solutions"></div>
+            <h3><span data-pt="A sua própria" data-en="Private cloud">Private cloud</span><span class="serviceColor" data-pt="nuvem" data-en="storage">storage</span></h3>
+            <p class="serviceLead" data-pt="Os seus ficheiros. Mais controlo." data-en="Keep your files close to home">Keep your files close to home</p>
             <span class="serviceLine" aria-hidden="true"></span>
-            <div class="serviceCopy"><span data-pt="Configure armazenamento privado para fotografias, vídeos e documentos, com acesso pelos seus dispositivos." data-en="Set up private storage for photos, videos and documents, accessible from your devices.">Configure armazenamento privado para fotografias, vídeos e documentos, com acesso pelos seus dispositivos.</span><strong data-pt="Telemóvel · Computador · Tablet" data-en="Mobile · Computer · Tablet">Telemóvel · Computador · Tablet</strong></div>
-            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20nuvem%20pr%C3%B3pria%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Conheça a sua nuvem" data-en="Explore your private cloud">Conheça a sua nuvem</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="serviceCopy"><span data-pt="Configure armazenamento privado para fotografias, vídeos e documentos, com acesso pelos seus dispositivos." data-en="We set up storage at home so you can access your photos, videos and documents from your own devices.">We set up storage at home so you can access your photos, videos and documents from your own devices.</span><strong data-pt="Telemóvel · Computador · Tablet" data-en="Phone · Computer · Tablet">Phone · Computer · Tablet</strong></div>
+            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20nuvem%20pr%C3%B3pria%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Conheça a sua nuvem" data-en="Ask about storage">Ask about storage</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             <p class="serviceSite"><a href="https://matheus-caetano.com/">matheus-caetano.com</a> · <a class="serviceSocial" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener noreferrer">@goviral.ie</a></p>
           </article>
-          <article class="serviceCard" data-service-pt="design e criação visual" data-service-en="design and visual creation">
-            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solution"></div>
-            <h3><span data-pt="A sua marca" data-en="Make your">A sua marca</span><span class="serviceColor" data-pt="merece destaque" data-en="brand stand out">merece destaque</span></h3>
-            <p class="serviceLead" data-pt="Design e criação visual" data-en="Design and visual creation">Design e criação visual</p>
+          <article class="serviceCard" data-service-pt="design e criação visual" data-service-en="graphic design">
+            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solutions"></div>
+            <h3><span data-pt="A sua marca" data-en="Make your">Make your</span><span class="serviceColor" data-pt="merece destaque" data-en="brand stand out">brand stand out</span></h3>
+            <p class="serviceLead" data-pt="Design e criação visual" data-en="Graphic design for your business">Graphic design for your business</p>
             <span class="serviceLine" aria-hidden="true"></span>
-            <div class="serviceCopy"><span data-pt="Criamos materiais de comunicação pensados para apresentar o seu negócio de forma profissional." data-en="We create visual materials that present your business professionally.">Criamos materiais de comunicação pensados para apresentar o seu negócio de forma profissional.</span><strong data-pt="Publicações · Anúncios · Logótipos · Identidade" data-en="Posts · Ads · Logos · Brand identity">Publicações · Anúncios · Logótipos · Identidade</strong></div>
-            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20design%20e%20cria%C3%A7%C3%A3o%20visual%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Crie com a Go Viral" data-en="Create with Go Viral">Crie com a Go Viral</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="serviceCopy"><span data-pt="Criamos materiais de comunicação pensados para apresentar o seu negócio de forma profissional." data-en="From your logo to your next promotion, we give your brand a consistent look across print and social media.">From your logo to your next promotion, we give your brand a consistent look across print and social media.</span><strong data-pt="Publicações · Anúncios · Logótipos · Identidade" data-en="Posts · Ads · Logos · Brand identity">Posts · Ads · Logos · Brand identity</strong></div>
+            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20design%20e%20cria%C3%A7%C3%A3o%20visual%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Crie com a Go Viral" data-en="Discuss a design">Discuss a design</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             <p class="serviceSite"><a href="https://matheus-caetano.com/">matheus-caetano.com</a> · <a class="serviceSocial" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener noreferrer">@goviral.ie</a></p>
           </article>
-          <article class="serviceCard" data-service-pt="avaliação defensiva de exposição digital" data-service-en="a defensive digital exposure review">
-            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solution"></div>
-            <h3><span data-pt="Conheça a sua" data-en="Understand your">Conheça a sua</span><span class="serviceColor" data-pt="exposição digital" data-en="digital exposure">exposição digital</span></h3>
-            <p class="serviceLead" data-pt="OSINT · Análise defensiva de presença digital" data-en="OSINT · Defensive digital exposure review">OSINT · Análise defensiva de presença digital</p>
+          <article class="serviceCard" data-service-pt="avaliação defensiva de exposição digital" data-service-en="an online privacy review">
+            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solutions"></div>
+            <h3><span data-pt="Conheça a sua" data-en="What’s public">What’s public</span><span class="serviceColor" data-pt="exposição digital" data-en="about your business?">about your business?</span></h3>
+            <p class="serviceLead" data-pt="OSINT · Análise defensiva de presença digital" data-en="Online privacy review (OSINT)">Online privacy review (OSINT)</p>
             <span class="serviceLine" aria-hidden="true"></span>
-            <div class="serviceCopy"><span data-pt="Análise autorizada das informações públicas da sua própria organização e recomendações para reduzir a exposição." data-en="Authorised review of your own organisation’s public information, with recommendations to reduce exposure.">Análise autorizada das informações públicas da sua própria organização e recomendações para reduzir a exposição.</span><strong data-pt="Relatório · Riscos · Recomendações" data-en="Report · Risks · Recommendations">Relatório · Riscos · Recomendações</strong></div>
-            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20avalia%C3%A7%C3%A3o%20defensiva%20de%20exposi%C3%A7%C3%A3o%20digital%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Conheça a sua exposição" data-en="Review your exposure">Conheça a sua exposição</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="serviceCopy"><span data-pt="Análise autorizada das informações públicas da sua própria organização e recomendações para reduzir a exposição." data-en="We check what’s publicly visible about your organisation, explain any risks and suggest what to remove or protect.">We check what’s publicly visible about your organisation, explain any risks and suggest what to remove or protect.</span><strong data-pt="Relatório · Riscos · Recomendações" data-en="Report · Risks · Recommendations">Report · Risks · Recommendations</strong></div>
+            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20avalia%C3%A7%C3%A3o%20defensiva%20de%20exposi%C3%A7%C3%A3o%20digital%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Conheça a sua exposição" data-en="Request a privacy review">Request a privacy review</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             <p class="serviceSite"><a href="https://matheus-caetano.com/">matheus-caetano.com</a> · <a class="serviceSocial" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener noreferrer">@goviral.ie</a></p>
           </article>
           <article class="serviceCard" data-service-pt="avaliação de segurança autorizada" data-service-en="an authorised security assessment">
-            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solution"></div>
-            <h3><span data-pt="Segurança" data-en="Improve your">Segurança</span><span class="serviceColor" data-pt="das aplicações" data-en="application security">das aplicações</span></h3>
-            <p class="serviceLead" data-pt="Avaliação de segurança autorizada" data-en="Authorised security assessment">Avaliação de segurança autorizada</p>
+            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solutions"></div>
+            <h3><span data-pt="Segurança" data-en="Website and">Website and</span><span class="serviceColor" data-pt="das aplicações" data-en="app security">app security</span></h3>
+            <p class="serviceLead" data-pt="Avaliação de segurança autorizada" data-en="Authorised security testing">Authorised security testing</p>
             <span class="serviceLine" aria-hidden="true"></span>
-            <div class="serviceCopy"><span data-pt="Avaliação defensiva de sites, aplicações e APIs, com âmbito previamente acordado e recomendações de correção." data-en="Defensive assessment of websites, applications and APIs, with agreed scope and remediation recommendations.">Avaliação defensiva de sites, aplicações e APIs, com âmbito previamente acordado e recomendações de correção.</span><strong data-pt="Âmbito autorizado · Relatório técnico" data-en="Authorised scope · Technical report">Âmbito autorizado · Relatório técnico</strong></div>
-            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20avalia%C3%A7%C3%A3o%20de%20seguran%C3%A7a%20autorizada%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Solicite uma avaliação" data-en="Request an assessment">Solicite uma avaliação</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="serviceCopy"><span data-pt="Avaliação defensiva de sites, aplicações e APIs, com âmbito previamente acordado e recomendações de correção." data-en="We agree what to test, assess your website, app or API and explain which issues to fix first.">We agree what to test, assess your website, app or API and explain which issues to fix first.</span><strong data-pt="Âmbito autorizado · Relatório técnico" data-en="Agreed scope · Findings · Action plan">Agreed scope · Findings · Action plan</strong></div>
+            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20avalia%C3%A7%C3%A3o%20de%20seguran%C3%A7a%20autorizada%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Solicite uma avaliação" data-en="Request an assessment">Request an assessment</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             <p class="serviceSite"><a href="https://matheus-caetano.com/">matheus-caetano.com</a> · <a class="serviceSocial" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener noreferrer">@goviral.ie</a></p>
           </article>
-          <article class="serviceCard" data-service-pt="diagnóstico de sistemas" data-service-en="system diagnostics">
-            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solution"></div>
-            <h3><span data-pt="O seu sistema" data-en="Is your system">O seu sistema</span><span class="serviceColor" data-pt="deu problemas?" data-en="having issues?">deu problemas?</span></h3>
-            <p class="serviceLead" data-pt="Descubra o que precisa de atenção" data-en="Find out what needs attention">Descubra o que precisa de atenção</p>
+          <article class="serviceCard" data-service-pt="diagnóstico de sistemas" data-service-en="troubleshooting a system">
+            <div class="serviceBrand" role="img" aria-label="Go Viral Digital Solutions"></div>
+            <h3><span data-pt="O seu sistema" data-en="Something">Something</span><span class="serviceColor" data-pt="deu problemas?" data-en="stopped working?">stopped working?</span></h3>
+            <p class="serviceLead" data-pt="Descubra o que precisa de atenção" data-en="Find out what went wrong">Find out what went wrong</p>
             <span class="serviceLine" aria-hidden="true"></span>
-            <div class="serviceCopy"><span data-pt="Diagnóstico de aplicações e integrações, análise de registos e configurações para orientar a correção." data-en="Application and integration diagnostics, with log and configuration reviews to guide fixes.">Diagnóstico de aplicações e integrações, análise de registos e configurações para orientar a correção.</span><strong data-pt="Registos · Código · Recomendações" data-en="Logs · Code · Recommendations">Registos · Código · Recomendações</strong></div>
-            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20diagn%C3%B3stico%20de%20sistemas%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Solicite um diagnóstico" data-en="Request diagnostics">Solicite um diagnóstico</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="serviceCopy"><span data-pt="Diagnóstico de aplicações e integrações, análise de registos e configurações para orientar a correção." data-en="We review your code, logs and settings to find out why a feature or integration has failed and how to fix it.">We review your code, logs and settings to find out why a feature or integration has failed and how to fix it.</span><strong data-pt="Registos · Código · Recomendações" data-en="Apps · Integrations · Troubleshooting">Apps · Integrations · Troubleshooting</strong></div>
+            <a class="serviceCta" href="https://wa.me/353877954824?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20diagn%C3%B3stico%20de%20sistemas%20com%20a%20Go%20Viral." target="_blank" rel="noopener noreferrer"><span data-pt="Solicite um diagnóstico" data-en="Get technical help">Get technical help</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             <p class="serviceSite"><a href="https://matheus-caetano.com/">matheus-caetano.com</a> · <a class="serviceSocial" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener noreferrer">@goviral.ie</a></p>
           </article>
         </div>
         <button class="serviceRailControl serviceNext" type="button" aria-label="Próximos serviços">›</button>
       </div>
-      <p class="serviceHint" data-pt="Deslize para explorar ou use as setas. Os botões abrem uma conversa no WhatsApp." data-en="Swipe to explore or use the arrows. Each button opens a WhatsApp conversation.">Deslize para explorar ou use as setas. Os botões abrem uma conversa no WhatsApp.</p>
+      <p class="serviceHint" data-pt="Deslize para explorar ou use as setas. Os botões abrem uma conversa no WhatsApp." data-en="Swipe or use the arrows to browse. Each button opens WhatsApp.">Swipe or use the arrows to browse. Each button opens WhatsApp.</p>
     </section>
 
     <section id="processo">
       <div class="sectionHead">
-        <h2>Como <span class="red">funciona</span></h2>
-        <p>Um processo claro desde a primeira conversa até a entrega da solução.</p>
+        <h2>How it <span class="red">works</span></h2>
+        <p>From our first conversation to the day your team starts using the site.</p>
       </div>
       <div class="steps">
-        <article class="step"><div class="stepTop"><span class="stepNum" aria-hidden="true">01</span><svg class="stepIcon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9h24a5 5 0 0 1 5 5v12a5 5 0 0 1-5 5H19l-8 6v-6H7a5 5 0 0 1-5-5V14a5 5 0 0 1 5-5z"/><path d="M11 20h16M11 25h10"/></svg></div><h3 data-pt="Descoberta" data-en="Discovery">Descoberta</h3><p class="stepText">Você apresenta seu negócio, sua necessidade e o objetivo.</p></article>
-        <article class="step"><div class="stepTop"><span class="stepNum" aria-hidden="true">02</span><svg class="stepIcon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="6" width="34" height="26" rx="3"/><path d="M5 12h34M15 38h14M22 32v6M12 19h8M12 24h13M30 17v10"/></svg></div><h3 data-pt="Demonstração" data-en="Demonstration">Demonstração</h3><p class="stepText">A Go Viral demonstra a solução adequada ou desenha um projeto personalizado.</p></article>
-        <article class="step"><div class="stepTop"><span class="stepNum" aria-hidden="true">03</span><svg class="stepIcon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="8" width="30" height="34" rx="4"/><path d="M16 5v7M29 5v7M13 18h18M13 25l3 3 6-6M26 27h5M13 35h18"/></svg></div><h3 data-pt="Planeamento" data-en="Planning">Planeamento</h3><p class="stepText">Escopo, prazo e investimento são definidos antes do desenvolvimento.</p></article>
-        <article class="step"><div class="stepTop"><span class="stepNum" aria-hidden="true">04</span><svg class="stepIcon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 5 16 9v13l-16 13-16-13V14zM6 14l16 9 16-9M22 23v17M14 9l16 9"/><path d="m27 32 3 3 6-6"/></svg></div><h3 data-pt="Entrega" data-en="Delivery">Entrega</h3><p class="stepText">O sistema é entregue com orientação para sua equipe começar a usar.</p></article>
+        <article class="step"><div class="stepTop"><span class="stepNum" aria-hidden="true">01</span><svg class="stepIcon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9h24a5 5 0 0 1 5 5v12a5 5 0 0 1-5 5H19l-8 6v-6H7a5 5 0 0 1-5-5V14a5 5 0 0 1 5-5z"/><path d="M11 20h16M11 25h10"/></svg></div><h3 data-pt="Descoberta" data-en="Your goals">Your goals</h3><p class="stepText">Tell us what you sell and which tasks take up most of your time.</p></article>
+        <article class="step"><div class="stepTop"><span class="stepNum" aria-hidden="true">02</span><svg class="stepIcon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="6" width="34" height="26" rx="3"/><path d="M5 12h34M15 38h14M22 32v6M12 19h8M12 24h13M30 17v10"/></svg></div><h3 data-pt="Demonstração" data-en="A first look">A first look</h3><p class="stepText">We show you a similar project or sketch how your idea could work.</p></article>
+        <article class="step"><div class="stepTop"><span class="stepNum" aria-hidden="true">03</span><svg class="stepIcon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="8" width="30" height="34" rx="4"/><path d="M16 5v7M29 5v7M13 18h18M13 25l3 3 6-6M26 27h5M13 35h18"/></svg></div><h3 data-pt="Planeamento" data-en="A clear quote">A clear quote</h3><p class="stepText">You get a written scope, a timeline and a quote before we start.</p></article>
+        <article class="step"><div class="stepTop"><span class="stepNum" aria-hidden="true">04</span><svg class="stepIcon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 5 16 9v13l-16 13-16-13V14zM6 14l16 9 16-9M22 23v17M14 9l16 9"/><path d="m27 32 3 3 6-6"/></svg></div><h3 data-pt="Entrega" data-en="Launch and handover">Launch and handover</h3><p class="stepText">We launch your site and show your team how to use it.</p></article>
       </div>
     </section>
 
-    <section id="pt">
+    <section id="pt" lang="pt-BR" hidden>
       <div class="sectionHead">
         <h2>Níveis de <span class="red">projeto</span></h2>
         <p>Escolha o nível certo para a fase do seu negócio: começar, organizar ou automatizar.</p>
@@ -1196,7 +1265,7 @@
       </div>
     </section>
 
-    <section id="recursos-pt">
+    <section id="recursos-pt" lang="pt-BR" hidden>
       <div class="sectionHead">
         <h2>Comparativo de <span class="red">recursos</span></h2>
         <p>Sem termo difícil: aqui a pessoa entende o que cada função entrega na prática.</p>
@@ -1227,41 +1296,41 @@
 
 
 
-    <section id="en" hidden>
+    <section id="en" lang="en-IE">
       <div class="sectionHead">
-        <h2>Project <span class="red">tiers</span></h2>
-        <p>Clear, simple language for businesses that want a professional online sales system.</p>
+        <h2>Online shop <span class="red">plans</span></h2>
+        <p>Choose a starting point for your shop. You can add more features as orders grow.</p>
       </div>
       <div class="cards">
-        <article class="card"><span class="tag">ESSENTIAL</span><div class="for">Ideal for those who want to</div><span class="planIcon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m7 12 4-7h26l4 7v4c0 4-3 6-6 6s-5-2-5-5c0 3-3 5-6 5s-6-2-6-5c0 3-2 5-5 5s-6-2-6-6zM10 22v17h28V22M20 39V28h9v11"/></svg></span><h3>Basic</h3><div class="big"><span>Get started</span><br>selling online</div><ul><li><span class="tick"></span>Professional online store</li><li><span class="tick"></span>Mobile responsive design</li><li><span class="tick"></span>Products and categories</li><li><span class="tick"></span>Admin dashboard</li></ul><a class="btn" href="https://wa.me/353877954824?text=Hi%2C%20I%20would%20like%20a%20quote%20for%20the%20Go%20Viral%20Basic%20plan." target="_blank" rel="noopener">Request a Basic quote</a></article>
-        <article class="card featured"><span class="tag">MOST POPULAR</span><div class="for">Ideal for those who want to</div><span class="planIcon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="7" width="36" height="34" rx="5"/><path d="M6 14h36M12 22v12h23M17 30l6-6 5 3 7-8M31 19h4v4"/><circle cx="12" cy="10.5" r="1" fill="currentColor" stroke="none"/><circle cx="17" cy="10.5" r="1" fill="currentColor" stroke="none"/></svg></span><h3>Elite</h3><div class="big">Organize<br>and manage sales</div><ul><li><span class="tick"></span>Everything in Basic</li><li><span class="tick"></span>Complete payment checkout</li><li><span class="tick"></span>Secure order calculation</li><li><span class="tick"></span>Order panel and inventory</li></ul><a class="btn white" href="https://wa.me/353877954824?text=Hi%2C%20I%20would%20like%20a%20quote%20for%20the%20Go%20Viral%20Elite%20plan." target="_blank" rel="noopener">Request an Elite quote</a></article>
-        <article class="card black"><span class="tag">MOST COMPLETE</span><div class="for">Ideal for those who want to</div><span class="planIcon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 9 7 9-13 9 13 9-7-5 22H11zM15 41h18"/><circle cx="6" cy="12" r="2.4" fill="currentColor" stroke="none"/><circle cx="24" cy="6" r="2.4" fill="currentColor" stroke="none"/><circle cx="42" cy="12" r="2.4" fill="currentColor" stroke="none"/><path d="m24 23 3 4-3 4-3-4z"/></svg></span><h3>Pro</h3><div class="big"><span>Automate</span><br>and build loyalty</div><ul><li><span class="tick"></span>Everything in Elite</li><li><span class="tick"></span>Customer accounts and profile</li><li><span class="tick"></span>Saved cart and wishlist</li><li><span class="tick"></span>Bonus wheel, points and reviews</li></ul><a class="btn" href="https://wa.me/353877954824?text=Hi%2C%20I%20would%20like%20a%20quote%20for%20the%20Go%20Viral%20Pro%20plan." target="_blank" rel="noopener">Request a Pro quote</a></article>
+        <article class="card"><span class="tag">FIRST SHOP</span><span class="planIcon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m7 12 4-7h26l4 7v4c0 4-3 6-6 6s-5-2-5-5c0 3-3 5-6 5s-6-2-6-5c0 3-2 5-5 5s-6-2-6-6zM10 22v17h28V22M20 39V28h9v11"/></svg></span><h3>Basic</h3><div class="big"><span>Start selling</span><br>online</div><ul><li><span class="tick"></span>Online shop</li><li><span class="tick"></span>Mobile-friendly design</li><li><span class="tick"></span>Product catalogue and categories</li><li><span class="tick"></span>Admin dashboard</li></ul><a class="btn" href="https://wa.me/353877954824?text=Hi%2C%20I%20would%20like%20a%20quote%20for%20the%20Go%20Viral%20Basic%20plan." target="_blank" rel="noopener">Get a Basic quote</a></article>
+        <article class="card featured"><span class="tag">GROWING SALES</span><span class="planIcon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="7" width="36" height="34" rx="5"/><path d="M6 14h36M12 22v12h23M17 30l6-6 5 3 7-8M31 19h4v4"/><circle cx="12" cy="10.5" r="1" fill="currentColor" stroke="none"/><circle cx="17" cy="10.5" r="1" fill="currentColor" stroke="none"/></svg></span><h3>Elite</h3><div class="big">Manage orders<br>and stock</div><ul><li><span class="tick"></span>Everything in Basic</li><li><span class="tick"></span>Integrated online payments</li><li><span class="tick"></span>Automatic order totals</li><li><span class="tick"></span>Order and stock management</li></ul><a class="btn white" href="https://wa.me/353877954824?text=Hi%2C%20I%20would%20like%20a%20quote%20for%20the%20Go%20Viral%20Elite%20plan." target="_blank" rel="noopener">Get an Elite quote</a></article>
+        <article class="card black"><span class="tag">REPEAT BUSINESS</span><span class="planIcon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 9 7 9-13 9 13 9-7-5 22H11zM15 41h18"/><circle cx="6" cy="12" r="2.4" fill="currentColor" stroke="none"/><circle cx="24" cy="6" r="2.4" fill="currentColor" stroke="none"/><circle cx="42" cy="12" r="2.4" fill="currentColor" stroke="none"/><path d="m24 23 3 4-3 4-3-4z"/></svg></span><h3>Pro</h3><div class="big"><span>Bring customers</span><br>back</div><ul><li><span class="tick"></span>Everything in Elite</li><li><span class="tick"></span>Customer accounts and profiles</li><li><span class="tick"></span>Saved baskets and wish lists</li><li><span class="tick"></span>Rewards, loyalty points and reviews</li></ul><a class="btn" href="https://wa.me/353877954824?text=Hi%2C%20I%20would%20like%20a%20quote%20for%20the%20Go%20Viral%20Pro%20plan." target="_blank" rel="noopener">Get a Pro quote</a></article>
       </div>
     </section>
 
-    <section id="recursos-en" hidden>
+    <section id="recursos-en" lang="en-IE">
       <div class="sectionHead">
-        <h2>Features <span class="red">comparison</span></h2>
-        <p>The value is easy to understand: each level adds more control, automation and customer retention.</p>
+        <h2>Compare <span class="red">plans</span></h2>
+        <p>See which features are included in each plan.</p>
       </div>
       <div class="tableWrap">
-        <table aria-label="Features comparison in English">
-          <thead><tr><th>Feature</th><th>Technology behind it</th><th>Basic</th><th class="elite">Elite</th><th>Pro</th></tr></thead>
+        <table aria-label="Online shop plan comparison">
+          <thead><tr><th>Feature</th><th>How it works</th><th>Basic</th><th class="elite">Elite</th><th>Pro</th></tr></thead>
           <tbody>
-            <tr><td>Professional online store</td><td>HTML, CSS, JavaScript</td><td><span class="yes">✓</span></td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
-            <tr><td>Mobile responsive design</td><td>Responsive layout</td><td><span class="yes">✓</span></td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
-            <tr><td>Organized products</td><td>Digital catalog</td><td><span class="yes">✓</span></td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
-            <tr><td>Categories</td><td>Category structure</td><td class="basicTxt">8</td><td class="basicTxt red">10</td><td class="basicTxt">12+</td></tr>
-            <tr><td>Admin dashboard</td><td>Store management</td><td><span class="yes">✓</span></td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
-            <tr><td>Payment checkout</td><td>PayPal / online payments</td><td class="basicTxt">Basic</td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
-            <tr><td>Secure order calculation</td><td>Price and shipping calculation</td><td><span class="no">×</span></td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
-            <tr><td>Order management panel</td><td>Order management</td><td><span class="no">×</span></td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
-            <tr><td>Inventory control</td><td>Inventory synchronization</td><td><span class="no">×</span></td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
-            <tr><td>Automatic emails</td><td>Automated confirmations</td><td><span class="no">×</span></td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
-            <tr><td>Customer login</td><td>Authentication system</td><td><span class="no">×</span></td><td><span class="no">×</span></td><td><span class="yes">✓</span></td></tr>
-            <tr><td>Wishlist, points and bonuses</td><td>Loyalty and repeat sales</td><td><span class="no">×</span></td><td><span class="no">×</span></td><td><span class="yes">✓</span></td></tr>
-            <tr><td>Product reviews</td><td>Social proof</td><td><span class="no">×</span></td><td><span class="no">×</span></td><td><span class="yes">✓</span></td></tr>
-            <tr><td>Hosting & publishing</td><td>Cloud server</td><td><span class="yes">✓</span></td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
+            <tr><td>Online shop</td><td>HTML, CSS, JavaScript</td><td><span class="yes">✓</span></td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
+            <tr><td>Mobile-friendly design</td><td>Responsive layout</td><td><span class="yes">✓</span></td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
+            <tr><td>Product listings</td><td>Digital catalogue</td><td><span class="yes">✓</span></td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
+            <tr><td>Categories</td><td>Number of categories</td><td class="basicTxt">8</td><td class="basicTxt red">10</td><td class="basicTxt">12+</td></tr>
+            <tr><td>Admin dashboard</td><td>Shop management</td><td><span class="yes">✓</span></td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
+            <tr><td>Checkout</td><td>PayPal and online payments</td><td class="basicTxt">Basic</td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
+            <tr><td>Automatic order totals</td><td>Product prices and delivery charges</td><td><span class="no">×</span></td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
+            <tr><td>Order dashboard</td><td>Order management</td><td><span class="no">×</span></td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
+            <tr><td>Stock control</td><td>Stock updates</td><td><span class="no">×</span></td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
+            <tr><td>Order emails</td><td>Automatic confirmations</td><td><span class="no">×</span></td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
+            <tr><td>Customer sign-in</td><td>Individual accounts</td><td><span class="no">×</span></td><td><span class="no">×</span></td><td><span class="yes">✓</span></td></tr>
+            <tr><td>Wish lists, points and rewards</td><td>Customer loyalty tools</td><td><span class="no">×</span></td><td><span class="no">×</span></td><td><span class="yes">✓</span></td></tr>
+            <tr><td>Product reviews</td><td>Customer feedback</td><td><span class="no">×</span></td><td><span class="no">×</span></td><td><span class="yes">✓</span></td></tr>
+            <tr><td>Hosting and launch</td><td>Cloud hosting</td><td><span class="yes">✓</span></td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
             <tr><td>Monthly support</td><td>Maintenance and support</td><td><span class="yes">✓</span></td><td><span class="yes redDot">✓</span></td><td><span class="yes">✓</span></td></tr>
           </tbody>
         </table>
@@ -1272,13 +1341,13 @@
       <div class="storyTerminal" id="storyTerminal">
         <header class="terminalChrome">
           <div class="terminalDots" aria-hidden="true"><i></i><i></i><i></i></div>
-          <h3 id="tierOpportunityTitle" data-pt="A nossa história" data-en="Our story">A nossa história</h3>
+          <h3 id="tierOpportunityTitle" data-pt="A nossa história" data-en="Why we offer three plans">Why we offer three plans</h3>
           <span class="terminalWindow" aria-hidden="true">&gt;_</span>
         </header>
         <div class="terminalContent">
           <span class="terminalPrompt" aria-hidden="true">&gt;</span>
           <div class="terminalCopy">
-            <p id="terminalFullText" class="terminalFullText" data-pt="Temos o plano Basic com o intuito de incentivar comerciantes que ainda não têm a tecnologia à disposição a começarem a vender os seus produtos ou serviços online. Por isso, temos um modelo de entrada muito em conta, para que todos tenham a oportunidade de começar. À medida que o negócio vai conquistando mais clientes, criando uma base de clientes sólida e precisando de mais integrações no site e ferramentas para trabalhar, podemos evoluir para o Elite. E para quem quer profissionalizar o negócio, escalar o seu e-commerce e trabalhar para viver disso, temos o Pro. O propósito da Go Viral é dar oportunidade a todos, respeitando cada etapa do crescimento." data-en="We offer the Basic tier to encourage merchants who do not yet have technology at their disposal to start selling their products or services online. That is why we offer a very affordable entry-level option, so everyone has an opportunity to get started. As the business wins more customers, builds a solid customer base and needs more website integrations and tools to work with, we can move up to Elite. And for those who want to professionalise their business, scale their e-commerce and work towards making a living from it, we have Pro. Go Viral’s purpose is to give everyone an opportunity, while respecting each stage of growth.">Temos o plano Basic com o intuito de incentivar comerciantes que ainda não têm a tecnologia à disposição a começarem a vender os seus produtos ou serviços online. Por isso, temos um modelo de entrada muito em conta, para que todos tenham a oportunidade de começar. À medida que o negócio vai conquistando mais clientes, criando uma base de clientes sólida e precisando de mais integrações no site e ferramentas para trabalhar, podemos evoluir para o Elite. E para quem quer profissionalizar o negócio, escalar o seu e-commerce e trabalhar para viver disso, temos o Pro. O propósito da Go Viral é dar oportunidade a todos, respeitando cada etapa do crescimento.</p>
+            <p id="terminalFullText" class="terminalFullText" data-pt="Temos o plano Basic com o intuito de incentivar comerciantes que ainda não têm a tecnologia à disposição a começarem a vender os seus produtos ou serviços online. Por isso, temos um modelo de entrada muito em conta, para que todos tenham a oportunidade de começar. À medida que o negócio vai conquistando mais clientes, criando uma base de clientes sólida e precisando de mais integrações no site e ferramentas para trabalhar, podemos evoluir para o Elite. E para quem quer profissionalizar o negócio, escalar o seu e-commerce e trabalhar para viver disso, temos o Pro. O propósito da Go Viral é dar oportunidade a todos, respeitando cada etapa do crescimento." data-en="We created Basic for shop owners who want to start selling online without a big upfront cost. When orders pick up, Elite brings payments, stock and orders together so you can spend less time on admin. If you’re ready to make a living from your online shop, Pro adds customer accounts, reviews and rewards to keep people coming back. Start with what you need today and build from there.">We created Basic for shop owners who want to start selling online without a big upfront cost. When orders pick up, Elite brings payments, stock and orders together so you can spend less time on admin. If you’re ready to make a living from your online shop, Pro adds customer accounts, reviews and rewards to keep people coming back. Start with what you need today and build from there.</p>
             <p class="terminalOutput" id="terminalOutput" aria-hidden="true"><span id="terminalTyped"></span><span class="terminalCursor" aria-hidden="true"></span></p>
           </div>
         </div>
@@ -1287,14 +1356,14 @@
     <section id="human-story" class="humanStory" aria-labelledby="storyTitle">
       <div class="storyMain">
         <div class="storyText">
-          <p class="storyKicker" data-pt="TECNOLOGIA AO TEU SERVIÇO" data-en="TECHNOLOGY WORKING FOR YOU">TECNOLOGIA AO TEU SERVIÇO</p>
-          <h2 id="storyTitle" data-html-pt="O seu negócio, com o seu jeito.<br><span>Mais tempo para viver.</span>" data-html-en="Your business, your way.<br><span>More time to live.</span>">O seu negócio, com o seu jeito.<br><span>Mais tempo para viver.</span></h2>
-          <p data-pt="Imagine um sistema desenvolvido à medida da sua personalidade e da forma como gosta de trabalhar. Ele automatiza as tarefas que se repetem, organiza os pedidos e acompanha a rotina do seu negócio — mesmo enquanto descansa. Assim, sobra mais tempo para viver, estar com quem gosta e fazer o que realmente importa." data-en="Imagine a system built around your personality and the way you like to work. It automates repetitive tasks, organises orders and supports your daily business routine — even while you take a break. That leaves more time to live, spend time with the people you love and do what really matters.">Imagine um sistema desenvolvido à medida da sua personalidade e da forma como gosta de trabalhar. Ele automatiza as tarefas que se repetem, organiza os pedidos e acompanha a rotina do seu negócio — mesmo enquanto descansa. Assim, sobra mais tempo para viver, estar com quem gosta e fazer o que realmente importa.</p>
+          <p class="storyKicker" data-pt="TECNOLOGIA AO TEU SERVIÇO" data-en="AUTOMATION">AUTOMATION</p>
+          <h2 id="storyTitle" data-html-pt="O seu negócio, com o seu jeito.<br><span>Mais tempo para viver.</span>" data-html-en="Let your website handle<br><span>the routine work.</span>">Let your website handle<br><span>the routine work.</span></h2>
+          <p data-pt="Imagine um sistema desenvolvido à medida da sua personalidade e da forma como gosta de trabalhar. Ele automatiza as tarefas que se repetem, organiza os pedidos e acompanha a rotina do seu negócio — mesmo enquanto descansa. Assim, sobra mais tempo para viver, estar com quem gosta e fazer o que realmente importa." data-en="A customer books an appointment after you’ve closed for the day. Your calendar updates and they get a confirmation straight away. You see the booking in the morning, without spending your evening answering messages.">A customer books an appointment after you’ve closed for the day. Your calendar updates and they get a confirmation straight away. You see the booking in the morning, without spending your evening answering messages.</p>
         </div>
         <div class="storyVisual" aria-hidden="true">
           <svg class="storyClock" viewBox="0 0 164 164" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="82" cy="82" r="71" stroke="#f6ba6045" stroke-width="1.5"/><circle cx="82" cy="82" r="59" stroke="#fff" stroke-width="4"/><path d="M82 36v12m46 34h-12M82 128v-12M36 82h12" stroke="#fff" stroke-width="3"/><path d="M82 55v29l25 14" stroke="#fff" stroke-width="5"/><circle cx="82" cy="82" r="5" fill="#fff"/><path d="M109 20a66 66 0 0 1 37 35" stroke="#f9dc81" stroke-width="5"/><path d="M12 98a73 73 0 0 0 32 43" stroke="#c9ef71" stroke-width="4"/></svg>
           <span class="storySignal signalOne"></span><span class="storySignal signalTwo"></span><span class="storySignal signalThree"></span>
-          <p data-pt="+ TEMPO PARA O QUE IMPORTA" data-en="MORE TIME FOR WHAT MATTERS">+ TEMPO PARA O QUE IMPORTA</p>
+          <p data-pt="+ TEMPO PARA O QUE IMPORTA" data-en="MORE TIME FOR WHAT MATTERS">MORE TIME FOR WHAT MATTERS</p>
         </div>
       </div>
 
@@ -1302,11 +1371,11 @@
 
     <section>
       <div class="promo">
-        <h2 data-pt="Pronto para crescer com mais estrutura?" data-en="Ready to grow with more structure?">Pronto para crescer com mais estrutura?</h2>
-        <p data-pt="Fechar este negócio não é só sobre adquirir algo. É sobre passar para um novo nível na sua vida." data-en="This is not just about acquiring something. It is about taking the next step in your life.">Fechar este negócio não é só sobre adquirir algo. É sobre passar para um novo nível na sua vida.</p>
+        <h2 data-pt="Pronto para crescer com mais estrutura?" data-en="What would you like to build?">What would you like to build?</h2>
+        <p data-pt="Fechar este negócio não é só sobre adquirir algo. É sobre passar para um novo nível na sua vida." data-en="Tell us what takes up too much of your day. We’ll show you what we can build, how much it will cost and what you can manage yourself.">Tell us what takes up too much of your day. We’ll show you what we can build, how much it will cost and what you can manage yourself.</p>
         <div class="actions" style="justify-content:center">
-          <a class="btn" href="https://wa.me/353877954824?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20proposta%20da%20Go%20Viral." target="_blank" rel="noopener" data-pt="Solicitar uma proposta" data-en="Request a quote">Solicitar uma proposta</a>
-          <a class="btn instagramCta" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener" data-pt="Ver Instagram da Go Viral" data-en="View Go Viral on Instagram">Ver Instagram da Go Viral</a>
+          <a class="btn" id="closingContact" href="https://wa.me/353877954824?text=Hi%20Go%20Viral%2C%20could%20I%20get%20a%20quote%20for%20my%20project%3F" target="_blank" rel="noopener" data-pt="Solicitar uma proposta" data-en="Get a quote">Get a quote</a>
+          <a class="btn instagramCta" href="https://www.instagram.com/goviral.ie/" target="_blank" rel="noopener" data-pt="Ver Instagram da Go Viral" data-en="Find us on Instagram">Find us on Instagram</a>
         </div>
       </div>
     </section>
@@ -1346,24 +1415,24 @@
               @caetano_exe
             </a>
           </div>
-          <h2 class="founderTitle" id="founderTitle"><span class="founderLine" data-pt="Quem é o Matheus?" data-en="Who is Matheus?">Quem é o Matheus?</span><span class="founderInk" aria-hidden="true"></span></h2>
-          <p class="founderIntro" data-pt="Comecei a empreender aos nove anos, no Brasil. Quando vim para a Irlanda, trouxe comigo o gosto de fazer as coisas com as minhas próprias mãos. Se o meu nome está num trabalho, quero poder olhar-te nos olhos e explicar cada escolha que fiz." data-en="I started my first business at nine, in Brazil. When I moved to Ireland, I brought my love of making things with my own hands. If my name is on a piece of work, I want to be able to look you in the eye and explain every choice I made.">Comecei a empreender aos nove anos, no Brasil. Quando vim para a Irlanda, trouxe comigo o gosto de fazer as coisas com as minhas próprias mãos. Se o meu nome está num trabalho, quero poder olhar-te nos olhos e explicar cada escolha que fiz.</p>
+          <h2 class="founderTitle" id="founderTitle"><span class="founderLine" data-pt="Quem é o Matheus?" data-en="Meet Matheus">Meet Matheus</span><span class="founderInk" aria-hidden="true"></span></h2>
+          <p class="founderIntro" data-pt="Comecei a empreender aos nove anos, no Brasil. Quando vim para a Irlanda, trouxe comigo o gosto de fazer as coisas com as minhas próprias mãos. Se o meu nome está num trabalho, quero poder olhar-te nos olhos e explicar cada escolha que fiz." data-en="I started my first business in Brazil when I was nine. Years later, I moved to Ireland. One thing hasn’t changed. If I put my name on something, I want to be able to look you in the eye and explain every decision I made.">I started my first business in Brazil when I was nine. Years later, I moved to Ireland. One thing hasn’t changed. If I put my name on something, I want to be able to look you in the eye and explain every decision I made.</p>
           <details class="founderStory">
-            <summary><span class="whenClosed" data-pt="Ver mais" data-en="Read more">Ver mais</span><span class="whenOpen" data-pt="Ver menos" data-en="Read less">Ver menos</span></summary>
-            <p data-pt="Sou fotógrafo. Também faço yakisoba e moldo docinhos brasileiros, um a um, em forma de maçã, pera ou morango. A minha vida na Irlanda também tem espaço para essas coisas que me ligam ao Brasil. E acho graça que, para me conheceres bem, seja preciso ver-me tanto na cozinha como atrás de uma câmara ou ao teclado." data-en="I’m a photographer. I also cook yakisoba and make Brazilian sweets by hand, shaping each one into a tiny apple, pear or strawberry. Those are some of the ways Brazil is still part of my everyday life in Ireland. To get to know me properly, you’d have to spend a little time in my kitchen, behind the camera and at my keyboard.">Sou fotógrafo. Também faço yakisoba e moldo docinhos brasileiros, um a um, em forma de maçã, pera ou morango. A minha vida na Irlanda também tem espaço para essas coisas que me ligam ao Brasil. E acho graça que, para me conheceres bem, seja preciso ver-me tanto na cozinha como atrás de uma câmara ou ao teclado.</p>
-            <p data-pt="Sei o que é pôr dinheiro do próprio bolso numa ideia. Por isso, quando alguém me confia a sua, começo por ouvir. Explico o que está incluído, o que vai custar manter e o que a pessoa poderá gerir sozinha. Depois mostro o trabalho, ponho-o nas suas mãos e pergunto o que mudaria. É assim que gosto de ganhar a confiança de quem trabalha comigo." data-en="I know what it feels like to put your own money into an idea. When someone trusts me with theirs, I listen first. I explain what’s included, what it will cost to keep things running and what they’ll be able to manage themselves. Then I put the work in their hands and ask what they’d change. That’s how I like to earn someone’s trust.">Sei o que é pôr dinheiro do próprio bolso numa ideia. Por isso, quando alguém me confia a sua, começo por ouvir. Explico o que está incluído, o que vai custar manter e o que a pessoa poderá gerir sozinha. Depois mostro o trabalho, ponho-o nas suas mãos e pergunto o que mudaria. É assim que gosto de ganhar a confiança de quem trabalha comigo.</p>
+            <summary><span class="whenClosed" data-pt="Ver mais" data-en="Read more">Read more</span><span class="whenOpen" data-pt="Ver menos" data-en="Read less">Read less</span></summary>
+            <p data-pt="Sou fotógrafo. Também faço yakisoba e moldo docinhos brasileiros, um a um, em forma de maçã, pera ou morango. A minha vida na Irlanda também tem espaço para essas coisas que me ligam ao Brasil. E acho graça que, para me conheceres bem, seja preciso ver-me tanto na cozinha como atrás de uma câmara ou ao teclado." data-en="Away from my keyboard, you’ll often find me behind a camera or in the kitchen. I cook yakisoba and make Brazilian sweets by hand, shaping each one into a little apple, pear or strawberry. It’s one way I keep a bit of Brazil with me here in Ireland.">Away from my keyboard, you’ll often find me behind a camera or in the kitchen. I cook yakisoba and make Brazilian sweets by hand, shaping each one into a little apple, pear or strawberry. It’s one way I keep a bit of Brazil with me here in Ireland.</p>
+            <p data-pt="Sei o que é pôr dinheiro do próprio bolso numa ideia. Por isso, quando alguém me confia a sua, começo por ouvir. Explico o que está incluído, o que vai custar manter e o que a pessoa poderá gerir sozinha. Depois mostro o trabalho, ponho-o nas suas mãos e pergunto o que mudaria. É assim que gosto de ganhar a confiança de quem trabalha comigo." data-en="I know what it feels like to put your own money into an idea. So before I write any code, I listen. I explain what’s included, what it’ll cost to run and what you’ll be able to change yourself. Then I put a working version in your hands and ask what you’d do differently.">I know what it feels like to put your own money into an idea. So before I write any code, I listen. I explain what’s included, what it’ll cost to run and what you’ll be able to change yourself. Then I put a working version in your hands and ask what you’d do differently.</p>
           </details>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer"><strong>Go Viral</strong> — <span data-pt="tecnologia para negócios que querem crescer." data-en="technology for businesses ready to grow.">tecnologia para negócios que querem crescer.</span></footer>
+  <footer class="footer"><strong>Go Viral</strong> — <span data-pt="tecnologia para negócios que querem crescer." data-en="Websites, apps and automation for businesses.">Websites, apps and automation for businesses.</span></footer>
 
   <dialog id="projectModal" class="projectModal" aria-labelledby="modalProjectTitle">
     <div class="modalFrame">
       <header class="modalHeader">
-        <div class="modalHeadText"><p class="modalKicker" data-pt="APRESENTAÇÃO DO PROJETO" data-en="PROJECT PRESENTATION">APRESENTAÇÃO DO PROJETO</p><h2 id="modalProjectTitle"></h2></div>
+        <div class="modalHeadText"><p class="modalKicker" data-pt="APRESENTAÇÃO DO PROJETO" data-en="PROJECT GALLERY">PROJECT GALLERY</p><h2 id="modalProjectTitle"></h2></div>
         <button id="modalClose" class="modalIconButton" type="button" aria-label="Fechar apresentação"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
       </header>
       <div id="modalViewport" class="modalViewport" tabindex="0" role="group" aria-label="Imagem ampliada da apresentação" aria-describedby="modalCounter"><img id="modalProjectImage" alt="" draggable="false"></div>
@@ -1380,70 +1449,71 @@
         realbrazil: {
           title:'Real Brasil Foods',
           site:'https://www.realbrasilfoods.ie/',
-          type:{pt:'E-commerce, aplicativo e logística',en:'E-commerce, app and logistics'},
-          description:{pt:'E-commerce e aplicativo de produtos brasileiros na Irlanda com catálogo bilíngue, gestão de produtos, pedidos, clientes e logística em um painel administrativo. Os dados operacionais da apresentação são fictícios.',en:'Brazilian grocery e-commerce and app in Ireland, with a bilingual catalogue and an admin dashboard for products, orders, customers and logistics. Operational data shown in this presentation is fictional.'},
-          features:{pt:['Site e aplicativo','Catálogo PT/EN','Publicação de produtos','Controle de estoque','Pedidos e logística','Gestão de clientes','Promoções e cupons'],en:['Website and app','PT/EN catalogue','Product publishing','Inventory management','Orders and logistics','Customer management','Promotions and coupons']},
+          type:{pt:'E-commerce, aplicativo e logística',en:"Online shop, app and deliveries"},
+          description:{pt:'E-commerce e aplicativo de produtos brasileiros na Irlanda com catálogo bilíngue, gestão de produtos, pedidos, clientes e logística em um painel administrativo. Os dados operacionais da apresentação são fictícios.',en:"Customers in Ireland can browse Brazilian groceries in English or Portuguese. The shop team manages products, orders and deliveries from one dashboard. The screens shown here use sample data."},
+          features:{pt:['Site e aplicativo','Catálogo PT/EN','Publicação de produtos','Controle de estoque','Pedidos e logística','Gestão de clientes','Promoções e cupons'],en:["Website and app","Bilingual catalogue","Product listings","Stock control","Orders and deliveries","Customer records","Offers and discount codes"]},
           images:['assets/portfolio/real-brazil-portfolio/01-capa-real-brazil.png','assets/portfolio/real-brazil-portfolio/02-vitrine-bilingue.png','assets/portfolio/real-brazil-portfolio/03-detalhes-produto.png','assets/portfolio/real-brazil-portfolio/04-sacola.png','assets/portfolio/real-brazil-portfolio/05-painel-administrador.png','assets/portfolio/real-brazil-portfolio/06-publicar-produtos.png','assets/portfolio/real-brazil-portfolio/07-catalogo-estoque.png','assets/portfolio/real-brazil-portfolio/08-promocoes.png','assets/portfolio/real-brazil-portfolio/09-cupons.png','assets/portfolio/real-brazil-portfolio/10-detalhes-pedido.png','assets/portfolio/real-brazil-portfolio/11-logistica-entrega.png','assets/portfolio/real-brazil-portfolio/12-gerenciar-clientes.png','assets/portfolio/real-brazil-portfolio/13-clientes-historico.png','assets/portfolio/real-brazil-portfolio/14-atividade-estoque.png','assets/portfolio/real-brazil-portfolio/15-projeto-go-viral.png']
         },
         brazilian: {
           title: 'Brazilian Day Gort',
-          type: {pt:'Plataforma de eventos',en:'Event management platform'},
-          description:{pt:'Plataforma multicultural que conecta organização, público, artistas, expositores, patrocinadores e voluntários, com acesso e painel do participante, mapa 2D/3D, comunidade, pagamentos e marketing.',en:'A multicultural event platform connecting organisers, the public, artists, exhibitors, sponsors and volunteers, with sign-in and a participant dashboard, 2D/3D mapping, community, payments and marketing.'},
-          features:{pt:['Artistas e expositores','Patrocinadores e voluntários','Acesso e painel do participante','Mapa interativo 2D/3D','Vitrine da comunidade','Pagamentos','Timeline e marketing'],en:['Artists and exhibitors','Sponsors and volunteers','Sign-in and participant dashboard','Interactive 2D/3D map','Community showcase','Payments','Timeline and marketing']},
+          type: {pt:'Plataforma de eventos',en:"Event management"},
+          description:{pt:'Plataforma multicultural que conecta organização, público, artistas, expositores, patrocinadores e voluntários, com acesso e painel do participante, mapa 2D/3D, comunidade, pagamentos e marketing.',en:"Artists, stallholders, sponsors and volunteers can sign in to manage their participation. Visitors can explore the event map, while organisers coordinate payments, updates and promotion."},
+          features:{pt:['Artistas e expositores','Patrocinadores e voluntários','Acesso e painel do participante','Mapa interativo 2D/3D','Vitrine da comunidade','Pagamentos','Timeline e marketing'],en:["Artists and stallholders","Sponsors and volunteers","Participant accounts","Interactive event map","Community listings","Payments","Event updates"]},
           images:['assets/portfolio/brazilian-day-cover.png','assets/portfolio/brazilian-device-01.png','assets/portfolio/brazilian-device-02.png','assets/portfolio/brazilian-day-expansion/brazilian-update-01.png','assets/portfolio/brazilian-day-expansion/brazilian-update-02.png','assets/portfolio/brazilian-day-expansion/brazilian-update-03.png','assets/portfolio/brazilian-day-expansion/brazilian-update-04.png','assets/portfolio/brazilian-day-expansion/brazilian-update-05.png','assets/portfolio/brazilian-day-expansion/brazilian-update-06.png','assets/portfolio/brazilian-day-expansion/brazilian-update-07.png','assets/portfolio/brazilian-day-expansion/brazilian-update-08.png','assets/portfolio/brazilian-device-03.png','assets/portfolio/brazilian-device-04.png','assets/portfolio/brazilian-day-02.png','assets/portfolio/brazilian-day-03.png']
         },
         craic: {
           title: 'Craic Barber Shop',
-          type:{pt:'Agendamento e gestão',en:'Booking and management'},
-          description:{pt:'Experiência digital completa para o cliente escolher serviço, dia e horário, com gestão administrativa e notificações.',en:'A complete digital experience for choosing a service, date and time, with admin management and notifications.'},
-          features:{pt:['Serviços','Agenda online','Painel administrativo','Notificações','Como chegar pelo Google Maps'],en:['Services','Online booking','Admin dashboard','Notifications','Google Maps directions']},
+          type:{pt:'Agendamento e gestão',en:"Online bookings"},
+          description:{pt:'Experiência digital completa para o cliente escolher serviço, dia e horário, com gestão administrativa e notificações.',en:"Customers choose a service and a time that suits them. The barber can see upcoming appointments in one place and keep customers informed."},
+          features:{pt:['Serviços','Agenda online','Painel administrativo','Notificações','Como chegar pelo Google Maps'],en:["Service list","Online booking","Booking dashboard","Notifications","Directions"]},
           images:['assets/portfolio/craic-barber-cover.png','assets/portfolio/craic-barber-02.png','assets/portfolio/craic-barber-03.png','assets/portfolio/craic-barber-04.png']
         },
         nextride: {
           title:'NextRide',
-          type:{pt:'Plataforma de veículos',en:'Vehicle sales platform'},
-          description:{pt:'Vitrine de carros com busca, página individual, compartilhamento, WhatsApp e painel de gestão de estoque.',en:'A car storefront with search, individual pages, sharing, WhatsApp and an inventory management dashboard.'},
-          features:{pt:['Busca de veículos','Página individual','WhatsApp','Gestão de estoque'],en:['Vehicle search','Individual page','WhatsApp','Inventory management']},
+          type:{pt:'Plataforma de veículos',en:"Vehicle listings"},
+          description:{pt:'Vitrine de carros com busca, página individual, compartilhamento, WhatsApp e painel de gestão de estoque.',en:"Buyers can search the cars in stock, share a listing and ask about a specific vehicle on WhatsApp. The dealer can update stock without editing the website."},
+          features:{pt:['Busca de veículos','Página individual','WhatsApp','Gestão de estoque'],en:["Vehicle search","Individual listings","WhatsApp enquiries","Stock control"]},
           images:['assets/portfolio/nextride-slide-01.png','assets/portfolio/nextride-slide-02.png','assets/portfolio/nextride-slide-03.png','assets/portfolio/nextride-slide-04.png','assets/portfolio/nextride-slide-05.png','assets/portfolio/nextride-slide-06.png','assets/portfolio/nextride-slide-07.png','assets/portfolio/nextride-slide-08.png']
         },
         marluy: {
           title:'Marluy Lavecchia',
-          type:{pt:'Landing pages e captação',en:'Landing pages and lead capture'},
-          description:{pt:'Ecossistema de páginas para ofertas, eventos, redes sociais e formulários de captação qualificada.',en:'A page ecosystem for offers, events, social traffic and qualified lead capture forms.'},
-          features:{pt:['Múltiplas ofertas','Eventos','Formulários','Captação de leads'],en:['Multiple offers','Events','Forms','Lead capture']},
+          type:{pt:'Landing pages e captação',en:"Landing pages for events and offers"},
+          description:{pt:'Ecossistema de páginas para ofertas, eventos, redes sociais e formulários de captação qualificada.',en:"Each promotion has its own page, so someone arriving from social media can see the details and send an enquiry straight away."},
+          features:{pt:['Múltiplas ofertas','Eventos','Formulários','Captação de leads'],en:["Special offers","Events","Enquiry forms","Social media links"]},
           images:['assets/portfolio/marluy-slide-01.png','assets/portfolio/marluy-slide-02.png','assets/portfolio/marluy-slide-03.png','assets/portfolio/marluy-slide-04.png','assets/portfolio/marluy-slide-05.png','assets/portfolio/marluy-slide-06.png','assets/portfolio/marluy-slide-07.png','assets/portfolio/marluy-slide-08.png']
         },
         faella: {
           title:'Faella Crafts',
-          type:{pt:'E-commerce personalizado',en:'Custom e-commerce'},
-          description:{pt:'Loja online criada para valorizar a identidade artesanal da marca, com catálogo, carrinho, campanhas e administração.',en:'An online store built around the brand’s handmade identity, with catalogue, cart, campaigns and administration.'},
-          features:{pt:['Catálogo de produtos','Carrinho','Campanhas','Painel administrativo'],en:['Product catalogue','Shopping cart','Campaigns','Admin dashboard']},
+          type:{pt:'E-commerce personalizado',en:"Online craft shop"},
+          description:{pt:'Loja online criada para valorizar a identidade artesanal da marca, com catálogo, carrinho, campanhas e administração.',en:"The shop gives each handmade piece room to shine. Customers can browse and add items to their basket, while the maker manages product listings and promotions."},
+          features:{pt:['Catálogo de produtos','Carrinho','Campanhas','Painel administrativo'],en:["Product catalogue","Shopping basket","Promotions","Shop dashboard"]},
           images:['assets/portfolio/faella-slide-01.png','assets/portfolio/faella-slide-02.png','assets/portfolio/faella-slide-03.png','assets/portfolio/faella-slide-04.png','assets/portfolio/faella-slide-05.png','assets/portfolio/faella-slide-06.png','assets/portfolio/faella-slide-07.png','assets/portfolio/faella-slide-08.png','assets/portfolio/faella-slide-09.png','assets/portfolio/faella-slide-10.png','assets/portfolio/faella-slide-11.png','assets/portfolio/faella-slide-12.png','assets/portfolio/faella-slide-13.png','assets/portfolio/faella-slide-14.png','assets/portfolio/faella-slide-15.png','assets/portfolio/faella-slide-16.png','assets/portfolio/faella-slide-17.png','assets/portfolio/faella-slide-18.png','assets/portfolio/faella-slide-19.png','assets/portfolio/faella-slide-20.png']
         },
         hs: {
           title:'HS Nutrition',
-          type:{pt:'E-commerce de suplementos',en:'Supplement e-commerce'},
-          description:{pt:'Vitrine profissional de suplementos com detalhes de produto, carrinho, checkout e gestão de estoque.',en:'A professional supplement storefront with product details, cart, checkout and inventory management.'},
-          features:{pt:['Produtos','Categorias','Checkout','Gestão de estoque'],en:['Products','Categories','Checkout','Inventory management']},
+          type:{pt:'E-commerce de suplementos',en:"Online supplement shop"},
+          description:{pt:'Vitrine profissional de suplementos com detalhes de produto, carrinho, checkout e gestão de estoque.',en:"Customers can browse by category, check product details and pay online. The team can manage stock from the shop dashboard."},
+          features:{pt:['Produtos','Categorias','Checkout','Gestão de estoque'],en:["Product details","Categories","Checkout","Stock control"]},
           images:['assets/portfolio/hs-slide-01.png','assets/portfolio/hs-slide-02.png','assets/portfolio/hs-slide-03.png','assets/portfolio/hs-slide-04.png','assets/portfolio/hs-slide-05.png','assets/portfolio/hs-slide-06.png','assets/portfolio/hs-slide-07.png','assets/portfolio/hs-slide-08.png','assets/portfolio/hs-slide-09.png','assets/portfolio/hs-slide-10.png']
         },
         vintage: {
           title:'Vintage Clothes Shop',
-          type:{pt:'E-commerce de moda',en:'Fashion e-commerce'},
-          description:{pt:'Loja de moda com identidade própria, catálogo responsivo, carrinho, área do cliente, fidelização e gestão administrativa.',en:'A fashion store with its own identity, responsive catalogue, cart, customer area, loyalty features and admin management.'},
-          features:{pt:['Catálogo responsivo','Carrinho','Área do cliente','Painel administrativo'],en:['Responsive catalogue','Shopping cart','Customer area','Admin dashboard']},
+          type:{pt:'E-commerce de moda',en:"Online fashion shop"},
+          description:{pt:'Loja de moda com identidade própria, catálogo responsivo, carrinho, área do cliente, fidelização e gestão administrativa.',en:"Customers can browse on their phones, save items in their basket and return to their account. The team manages the collection and customer rewards."},
+          features:{pt:['Catálogo responsivo','Carrinho','Área do cliente','Painel administrativo'],en:["Mobile catalogue","Shopping basket","Customer accounts","Loyalty rewards","Shop dashboard"]},
           images:['assets/portfolio/vintage-slide-01.png','assets/portfolio/vintage-slide-02.png','assets/portfolio/vintage-slide-03.png','assets/portfolio/vintage-slide-04.png','assets/portfolio/vintage-slide-05.png','assets/portfolio/vintage-slide-06.png','assets/portfolio/vintage-slide-07.png','assets/portfolio/vintage-slide-08.png','assets/portfolio/vintage-slide-09.png','assets/portfolio/vintage-slide-10.png','assets/portfolio/vintage-slide-11.png','assets/portfolio/vintage-slide-12.png','assets/portfolio/vintage-slide-13.png','assets/portfolio/vintage-slide-14.png','assets/portfolio/vintage-slide-15.png','assets/portfolio/vintage-slide-16.png','assets/portfolio/vintage-slide-17.png','assets/portfolio/vintage-slide-18.png','assets/portfolio/vintage-slide-19.png','assets/portfolio/vintage-slide-20.png']
         },
         caetano: {
           title:'Caetano.exe',
-          type:{pt:'Hub pessoal interativo',en:'Interactive personal hub'},
-          description:{pt:'Identidade, redes sociais, projetos de tecnologia e fotografia conectados em uma experiência responsiva.',en:'Identity, social media, technology projects and photography connected in a responsive experience.'},
-          features:{pt:['Identidade pessoal','Atalhos sociais','Efeitos interativos','Portfólio fotográfico'],en:['Personal identity','Social shortcuts','Interactive effects','Photography portfolio']},
+          type:{pt:'Hub pessoal interativo',en:"Personal portfolio"},
+          description:{pt:'Identidade, redes sociais, projetos de tecnologia e fotografia conectados em uma experiência responsiva.',en:"One page brings together Matheus’s photography, web projects and social profiles, with a layout that adapts to phones and larger screens."},
+          features:{pt:['Identidade pessoal','Atalhos sociais','Efeitos interativos','Portfólio fotográfico'],en:["Personal branding","Social links","Interactive design","Photography portfolio"]},
           images:['assets/portfolio/caetano-slide-01.png','assets/portfolio/caetano-slide-02.png','assets/portfolio/caetano-slide-03.png','assets/portfolio/caetano-slide-04.png','assets/portfolio/caetano-slide-05.png','assets/portfolio/caetano-slide-06.png','assets/portfolio/caetano-slide-07.png']
         }
       };
 
-      let language = 'pt';
+      const whatsapp = message => 'https://wa.me/353877954824?text='+encodeURIComponent(message);
+      let language = 'en';
       let currentProject = 'realbrazil';
       let currentSlide = 0;
       const image = document.getElementById('projectImage');
@@ -1478,8 +1548,8 @@
         const isPt=language==='pt';
         for(const card of serviceCards){
           const subject=card.dataset[isPt?'servicePt':'serviceEn'];const link=card.querySelector('.serviceCta');
-          const message=isPt?'Olá! Gostaria de saber mais sobre '+subject+' com a Go Viral.':'Hello! I would like to learn more about '+subject+' with Go Viral.';
-          link.href='https://wa.me/353877954824?text='+encodeURIComponent(message);
+          const message=isPt?'Olá! Gostaria de saber mais sobre '+subject+' com a Go Viral.':'Hi Go Viral, could you tell me more about '+subject+'?';
+          link.href=whatsapp(message);
           link.setAttribute('aria-label',isPt?'Falar sobre '+subject+' no WhatsApp':'Ask about '+subject+' on WhatsApp');
         }
         serviceRail.setAttribute('aria-label',isPt?'Serviços Go Viral':'Go Viral services');
@@ -1542,8 +1612,8 @@
 
       const staticTranslations = {
         processHeading:{pt:'Como funciona',en:'How it works'},
-        processIntro:{pt:'Um processo claro desde a primeira conversa até a entrega da solução.',en:'A clear process from the first conversation to delivery.'},
-        steps:{pt:['Você apresenta seu negócio, sua necessidade e o objetivo.','A Go Viral demonstra a solução adequada ou desenha um projeto personalizado.','Escopo, prazo e investimento são definidos antes do desenvolvimento.','O sistema é entregue com orientação para sua equipe começar a usar.'],en:['You present your business, needs and goals.','Go Viral demonstrates the right solution or designs a custom project.','Scope, timeline and investment are defined before development.','The system is delivered with guidance so your team can start using it.']}
+        processIntro:{pt:'Um processo claro desde a primeira conversa até a entrega da solução.',en:'From our first conversation to the day your team starts using the site.'},
+        steps:{pt:['Você apresenta seu negócio, sua necessidade e o objetivo.','A Go Viral demonstra a solução adequada ou desenha um projeto personalizado.','Escopo, prazo e investimento são definidos antes do desenvolvimento.','O sistema é entregue com orientação para sua equipe começar a usar.'],en:["Tell us what you sell and which tasks take up most of your time.","We show you a similar project or sketch how your idea could work.","You get a written scope, a timeline and a quote before we start.","We launch your site and show your team how to use it."]}
       };
 
       function renderProject(){
@@ -1552,6 +1622,9 @@
         image.src = project.images[currentSlide];
         image.alt = `${project.title} — ${currentSlide+1}`;
         title.textContent = project.title;
+        document.getElementById('projectCta').href = whatsapp(language==='pt'
+          ? 'Olá! Vi o projeto '+project.title+' e gostaria de conversar sobre algo parecido.'
+          : 'Hi Go Viral, I saw your work for '+project.title+' and would like to discuss a similar project.');
         type.textContent = project.type[language];
         description.textContent = project.description[language];
         features.innerHTML = project.features[language].map(item=>`<span>${item}</span>`).join('');
@@ -1563,20 +1636,30 @@
 
       function setLanguage(lang){
         language = lang;
-        const heroMessage=lang==='pt'?'Olá! Gostaria de solicitar uma proposta da Go Viral.':'Hello! I would like to request a quote from Go Viral.';
-        document.getElementById('heroContact').href='https://wa.me/353877954824?text='+encodeURIComponent(heroMessage);
-        document.documentElement.lang = lang === 'pt' ? 'pt-br' : 'en-ie';
-        document.querySelectorAll('.langBtn').forEach(btn=>btn.classList.toggle('active',btn.dataset.lang===lang));
+        const isPt = lang === 'pt';
+        document.documentElement.lang = isPt ? 'pt-BR' : 'en-IE';
+        document.title = isPt ? 'Go Viral | Sites, lojas online e automação' : 'Go Viral Digital Solutions | Websites, apps and online shops';
+        document.querySelectorAll('.langBtn').forEach(btn=>{
+          const active=btn.dataset.lang===lang;
+          btn.classList.toggle('active',active);
+          btn.setAttribute('aria-pressed',String(active));
+        });
         document.querySelectorAll('[data-pt][data-en]').forEach(el=>el.textContent=el.dataset[lang]);
-        document.querySelectorAll('[data-html-pt][data-html-en]').forEach(el=>el.innerHTML=el.dataset[`html${lang==='pt'?'Pt':'En'}`]);
-        document.getElementById('pt').hidden = lang !== 'pt';
-        document.getElementById('recursos-pt').hidden = lang !== 'pt';
-        document.getElementById('en').hidden = lang !== 'en';
-        document.getElementById('recursos-en').hidden = lang !== 'en';
-        const planLink=document.querySelector('[data-plan-link]'); if(planLink) planLink.href=lang==='pt'?'#pt':'#en';
+        document.querySelectorAll('[data-html-pt][data-html-en]').forEach(el=>el.innerHTML=isPt?el.dataset.htmlPt:el.dataset.htmlEn);
+        document.querySelectorAll('[data-label-pt][data-label-en]').forEach(el=>el.setAttribute('aria-label',isPt?el.dataset.labelPt:el.dataset.labelEn));
+        for(const code of ['pt','en']){
+          document.getElementById(code).hidden=code!==lang;
+          document.getElementById('recursos-'+code).hidden=code!==lang;
+        }
+        const quoteUrl = whatsapp(isPt ? 'Olá! Gostaria de pedir um orçamento à Go Viral.' : 'Hi Go Viral, could I get a quote for my project?');
+        document.getElementById('heroContact').href=quoteUrl;
+        document.getElementById('closingContact').href=quoteUrl;
+        document.getElementById('marketingContact').href=whatsapp(isPt
+          ? 'Olá! Gostaria de conversar sobre uma campanha para divulgar meu negócio.'
+          : 'Hi Go Viral, could we discuss a marketing campaign for my business?');
         const process=document.querySelector('#processo'); process.querySelector('h2').innerHTML=lang==='pt'?"Como <span class='red'>funciona</span>":"How it <span class='red'>works</span>";process.querySelector('.sectionHead p').textContent=staticTranslations.processIntro[lang];process.querySelectorAll('.step').forEach((step,index)=>step.querySelector('.stepText').textContent=staticTranslations.steps[lang][index]);
         rail.setAttribute('aria-label',lang==='pt'?'Projetos Go Viral':'Go Viral projects');
-        document.querySelector('.projectVisual').setAttribute('aria-label',lang==='pt'?'Abrir apresentação ampliada':'Open enlarged presentation');
+        document.querySelector('.projectVisual').setAttribute('aria-label',lang==='pt'?'Abrir apresentação ampliada':'View full-size images');
         document.querySelector('.galleryNav').setAttribute('aria-label',lang==='pt'?'Navegação da apresentação':'Presentation navigation');
         document.querySelector('.projectStage').setAttribute('aria-label',lang==='pt'?'Apresentação do projeto':'Project presentation');
         document.querySelector('.galleryControl.prev').setAttribute('aria-label',lang==='pt'?'Tela anterior':'Previous slide');document.querySelector('.galleryControl.next').setAttribute('aria-label',lang==='pt'?'Próxima tela':'Next slide');
@@ -1585,7 +1668,6 @@
           previousFounderLanguage = lang;
           prepareFounderTitle();
         }
-        localStorage.setItem('goviral-language',lang);
       }
 
       document.querySelectorAll('.langBtn').forEach(btn=>btn.addEventListener('click',()=>setLanguage(btn.dataset.lang)));
@@ -1637,10 +1719,10 @@
       let modalZoomed=false,modalOpener=null,modalDrag=null;
       function updateModalLanguage(){
         const pt=language==='pt';
-        modalViewport.setAttribute('aria-label',pt?'Imagem ampliada da apresentação':'Enlarged presentation image');
+        modalViewport.setAttribute('aria-label',pt?'Imagem ampliada da apresentação':'Full-size project image');
         modalClose.setAttribute('aria-label',pt?'Fechar apresentação':'Close presentation');
         modalPrev.setAttribute('aria-label',pt?'Tela anterior':'Previous slide');modalNext.setAttribute('aria-label',pt?'Próxima tela':'Next slide');
-        modalZoom.setAttribute('aria-label',modalZoomed?(pt?'Reduzir imagem ao tamanho da tela':'Fit image to the screen'):(pt?'Aumentar zoom da imagem':'Zoom into the image'));
+        modalZoom.setAttribute('aria-label',modalZoomed?(pt?'Reduzir imagem ao tamanho da tela':'Fit to screen'):(pt?'Aumentar zoom da imagem':'Zoom in'));
         document.getElementById('modalZoomVertical').style.display=modalZoomed?'none':'';
       }
       function setModalZoom(value){
@@ -1731,7 +1813,7 @@
         founderObserver.observe(founderTitle);
       }
       lessTerminalMotion.addEventListener('change', stopFounderTitle);
-      setLanguage(localStorage.getItem('goviral-language')==='en'?'en':'pt');
+      setLanguage(new URLSearchParams(location.search).get('lang')==='pt' ? 'pt' : 'en');
     })();
   </script>
 </body>
